@@ -929,7 +929,7 @@ async def _get_app_version_async(reg: str) -> str:
 
 async def version_config(region='ID'):
     reg = str(region or 'BD').upper()
-    fallback = ('OB55', '1.132.21', 'https://loginbp.ppmainecoonghj.com/', 'https://ffmconnect.ppmainecoonghj.com', '1.132.21')
+    fallback = ('OB56', '1.135.3', 'https://loginbp.ppmainecoonghj.com/', 'https://ffmconnect.ppmainecoonghj.com', '1.135.3')
     _VER_CACHE[reg] = (fallback, time.time())
     return fallback
 

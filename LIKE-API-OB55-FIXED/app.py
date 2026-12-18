@@ -69,14 +69,14 @@ TOKEN_EXPIRY_HOURS      = 5
 # ============================================================
 MajorLoginHost  = "loginbp.ppmainecoonghj.com"
 MajorLoginPath  = "/MajorLogin"
-FreeFireVersion = "OB55"
+FreeFireVersion = "OB56"
 
 GUEST_URL     = "https://ffmconnect.live.gop.garenanow.com/api/v2/oauth/guest/token:grant"
 CLIENT_ID     = 100067
 CLIENT_SECRET = "2ee44819e9b4598845141067b281621874d0d5d7af9d8f7e00c1e54715b7d1e3"
 
-AES_KEY = bytes([89, 103, 38, 116, 99, 37, 68, 69, 117, 104, 54, 37, 90, 99, 94, 56])
-AES_IV  = bytes([54, 111, 121, 90, 68, 114, 50, 50, 69, 51, 121, 99, 104, 106, 77, 37])
+AES_KEY = b"4>!?DMF*4U+:T$.4"
+AES_IV  = b"tru1*eN!tIC.b}j~"
 
 RESPONSE_HEADER_LEN = 64
 DEFAULT_REGION      = "BD"
@@ -280,7 +280,7 @@ def decode_jwt(token: str) -> dict:
 def build_major_login_body(access_token, open_id, region=DEFAULT_REGION, lang=DEFAULT_LANG) -> bytes:
     fields = {
         3: datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M:%S"),
-        4: "free fire", 5: 1, 7: "1.132.21",
+        4: "free fire", 5: 1, 7: "1.135.3",
         8: "Android OS 15 / API-35 (AP3A.240905.015.A2/A15.0.33.0.VGWMIXM)",
         9: "Handheld", 10: "Robi", 11: "WIFI",
         12: 1639, 13: 720, 14: "320", 15: "ARM64 FP ASIMD AES | 1820 | 8",
@@ -295,7 +295,7 @@ def build_major_login_body(access_token, open_id, region=DEFAULT_REGION, lang=DE
         73: 2, 74: "/data/app/~~OzuwJyb-yMDTzeAAgAnMSQ==/com.dts.freefireth-T86yvy51mxKWTW0ZF6A5bQ==/lib/arm64",
         76: 1,
         77: "b8e0cd5e295eee42f5860d3c86e483dd|/data/app/~~OzuwJyb-yMDTzeAAgAnMSQ==/com.dts.freefireth-T86yvy51mxKWTW0ZF6A5bQ==/base.apk",
-        78: 3, 79: 2, 81: "64", 83: "2019121229", 85: 3, 86: "OpenGLES2", 87: 8191, 88: 4, 92: 10524,
+        78: 3, 79: 2, 81: "64", 83: "2019121489", 85: 3, 86: "OpenGLES2", 87: 8191, 88: 4, 92: 10524,
         93: "android",
         94: "KqsHT1hX/Cv0aukSA+i7dtXMaoAhsdGJM7Q/1SnuOvzmTztgbgFBduYuRhN2BnVWpseYRgW9zyONGzRxpfhAA6m/BSJkPxcX/l0IYiD+uZSYQXsf",
         95: 111207, 96: '{"cur_rate":[60,90,120],"support_etc2":false}', 97: 1, 98: 1, 99: "4", 100: "4",
@@ -656,8 +656,8 @@ def get_valid_token_sync(uid):
 # AES / PROTOBUF (like system)
 # ============================================================
 def encrypt_message(plaintext):
-    key = b'Yg&tc%DEuh6%Zc^8'
-    iv = b'6oyZDr22E3ychjM%'
+    key = AES_KEY
+    iv = AES_IV
     cipher = AES.new(key, AES.MODE_CBC, iv)
     padded = pad(plaintext, AES.block_size)
     return binascii.hexlify(cipher.encrypt(padded)).decode('utf-8')

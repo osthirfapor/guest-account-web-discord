@@ -1,0 +1,9 @@
+{
+  "supported_abis": [
+    "arm64-v8a",
+    "armeabi-v7a",
+    "x86_64",
+    "x86"
+  ],
+  "module_count": 0
+}

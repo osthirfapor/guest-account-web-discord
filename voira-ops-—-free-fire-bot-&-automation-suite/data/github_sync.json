@@ -1,0 +1,68 @@
+{
+  "repo_url": "https://github.com/osthirfapor/guest-account-web-discord.git",
+  "branch": "main",
+  "auto_sync_enabled": true,
+  "auto_sync_interval_min": 15,
+  "last_status": "UP_TO_DATE",
+  "last_checked_at_utc": "2026-12-18 10:26:15 UTC",
+  "last_synced_at_utc": "2026-12-18 10:26:11 UTC",
+  "last_commit_sha": "8735f0467dc004c553653b702e3db20fe24733e3",
+  "last_commit_short": "8735f04",
+  "last_commit_message": "Auto sync Fri 12/18/2026 15:48:48.30",
+  "last_commit_author": "osthirfapor",
+  "last_commit_date_utc": "2026-12-18 15:48:48 +0600",
+  "last_error": "",
+  "changed_files": [
+    {
+      "status": "A",
+      "path": "JWT-API-SRC/FreeFire_pb2.py"
+    },
+    {
+      "status": "A",
+      "path": "JWT-API-SRC/app.py"
+    },
+    {
+      "status": "A",
+      "path": "JWT-API-SRC/requirements.txt"
+    },
+    {
+      "status": "A",
+      "path": "JWT-API-SRC/vercel.json"
+    },
+    {
+      "status": "A",
+      "path": "Star-bio-main/README.md"
+    },
+    {
+      "status": "A",
+      "path": "Star-bio-main/app.py"
+    },
+    {
+      "status": "A",
+      "path": "Star-bio-main/output_pb2.py"
+    },
+    {
+      "status": "A",
+      "path": "Star-bio-main/requirements.txt"
+    }
+  ],
+  "tracked_scripts_count": 47,
+  "history": [
+    {
+      "at_utc": "2026-12-18 10:26:15 UTC",
+      "status": "UP_TO_DATE",
+      "commit_sha": "8735f04",
+      "commit_message": "Auto sync Fri 12/18/2026 15:48:48.30",
+      "changed_count": 0,
+      "summary": "No new commits (8735f04)"
+    },
+    {
+      "at_utc": "2026-12-18 10:26:11 UTC",
+      "status": "UPDATED",
+      "commit_sha": "8735f04",
+      "commit_message": "Auto sync Fri 12/18/2026 15:48:48.30",
+      "changed_count": 8,
+      "summary": "Synced 8735f04: 8 file(s), +0 account(s)"
+    }
+  ]
+}

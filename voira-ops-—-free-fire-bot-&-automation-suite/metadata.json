@@ -1,0 +1,6 @@
+{
+  "name": "VOIRA Ops — Free Fire Bot & Automation Suite",
+  "description": "Unified web control center for Free Fire OB56 squad bot, team code lobby, live UDP match telemetry, guest account generator, likes, visits, and account manager.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -46,8 +46,8 @@ DEFAULT_DISCORD_CHANNEL_ID = "1582262845624549467" # <-- (ঐচ্ছিক) �
 DEFAULT_GUEST_UID = ""
 DEFAULT_GUEST_PASS = ""
 
-AES_KEY = b"Yg&tc%DEuh6%Zc^8"
-AES_IV = b"6oyZDr22E3ychjM%"
+AES_KEY = b"4>!?DMF*4U+:T$.4"
+AES_IV = b"tru1*eN!tIC.b}j~"
 
 GARENA_GUEST_GRANT_V2_URLS = [
     "https://ffmconnect.live.gop.garenanow.com/api/v2/oauth/guest/token:grant",
@@ -64,9 +64,9 @@ LOGIN_BASE_URLS = [
     "https://loginbp.ggblueshark.com",
 ]
 
-RELEASE_VERSION = "OB55"
-CLIENT_VERSION = "1.132.21"
-CLIENT_VERSION_CODE = "2019121229"
+RELEASE_VERSION = "OB56"
+CLIENT_VERSION = "1.135.3"
+CLIENT_VERSION_CODE = "2019121489"
 SIGNATURE_MD5 = "7428b253defc164018c604a1ebbfebdf"
 DEVICE_MODEL = "Xiaomi 25028RN03A"
 OS_INFO = "Android OS 15 / API-35 (AP3A.240905.015.A2/A15.0.33.0.VGWMIXM)"

@@ -1,0 +1,1916 @@
+[2026-12-15 05:08:00 UTC] [DC] Discord Bot @FREE FIRE BOT started! Admin ID=940166114896404541
+[2026-12-15 05:08:01 UTC] [DC] POST /channels/1582262845624549467/messages HTTP 403: {"message": "Missing Access", "code": 50001}
+[2026-12-15 05:11:34 UTC] [DC] Discord bot stopped by Ctrl+C.
+[2026-12-15 05:18:25 UTC] [DC] Discord Bot @FREE FIRE BOT started! Admin ID=940166114896404541
+[2026-12-15 05:18:29 UTC] [DC] POST /channels/1582262845624549467/messages HTTP 403: {"message": "Missing Access", "code": 50001}
+[2026-12-15 05:19:12 UTC] [DC] Discord bot stopped by Ctrl+C.
+[2026-12-15 05:19:46 UTC] [DC] Discord Bot @FREE FIRE BOT started! Admin ID=940166114896404541
+[2026-12-15 05:19:50 UTC] [DC] POST /channels/1582262845624549467/messages HTTP 403: {"message": "Missing Access", "code": 50001}
+[2026-12-15 05:22:03 UTC] [DC] Discord Bot @FREE FIRE BOT started! Admin ID=940166114896404541
+[2026-12-15 05:22:13 UTC] [DC] POST /channels/1582262845624549467/messages HTTP 403: {"message": "Missing Access", "code": 50001}
+[2026-12-16 14:49:09 UTC] [DC] Discord Bot @FREE FIRE BOT started! Admin ID=940166114896404541
+[2026-12-16 14:49:10 UTC] [DC] POST /channels/1582262845624549467/messages HTTP 403: {"message": "Missing Access", "code": 50001}
+[2026-12-16 14:49:11 UTC] [DC] POST /channels/1582771578817749174/messages HTTP 403: {"message": "Cannot send messages to this user due to having no mutual guilds", "code": 50278}
+[2026-12-16 14:51:23 UTC] [DC] Discord Bot @FREE FIRE BOT started! Admin ID=940166114896404541
+[2026-12-16 14:51:23 UTC] [DC] POST /channels/1582262845624549467/messages HTTP 403: {"message": "Missing Access", "code": 50001}
+[2026-12-16 14:51:24 UTC] [DC] POST /channels/1582771578817749174/messages HTTP 403: {"message": "Cannot send messages to this user due to having no mutual guilds", "code": 50278}
+[2026-12-16 14:53:52 UTC] [DC] Gateway reconnect in 2.0s (Discord Gateway closed connection)
+[2026-12-16 14:53:56 UTC] [DC] Gateway reconnect in 2.0s (Discord Gateway closed connection)
+[2026-12-16 14:53:59 UTC] [DC] Gateway reconnect in 2.0s (Discord Gateway closed connection)
+[2026-12-16 14:54:02 UTC] [DC] Gateway reconnect in 2.0s (Discord Gateway requested reconnect (op=9))
+[2026-12-16 14:54:05 UTC] [DC] Gateway reconnect in 2.0s (Discord Gateway closed connection)
+[2026-12-16 14:54:08 UTC] [DC] Gateway reconnect in 2.0s (Discord Gateway closed connection)
+[2026-12-16 14:54:12 UTC] [DC] Gateway reconnect in 2.0s (Discord Gateway requested reconnect (op=9))
+[2026-12-16 14:54:16 UTC] [DC] Gateway reconnect in 2.0s (Discord Gateway closed connection)
+[2026-12-16 14:54:20 UTC] [DC] Gateway reconnect in 2.0s (Discord Gateway closed connection)
+[2026-12-16 14:54:23 UTC] [DC] Gateway reconnect in 2.0s (Discord Gateway closed connection)
+[2026-12-16 14:54:27 UTC] [DC] Gateway reconnect in 2.0s (Discord Gateway requested reconnect (op=9))
+[2026-12-16 14:54:30 UTC] [DC] Gateway reconnect in 2.0s (Discord Gateway closed connection)
+[2026-12-16 14:54:33 UTC] [DC] Gateway reconnect in 2.0s (Discord Gateway closed connection)
+[2026-12-16 14:54:37 UTC] [DC] Gateway reconnect in 2.0s (Discord Gateway requested reconnect (op=9))
+[2026-12-16 14:54:39 UTC] [DC] Discord bot stopped by Ctrl+C.
+[2026-12-16 14:54:51 UTC] [DC] MESSAGE_CONTENT intent (4014) disabled in Developer Portal; falling back to Buttons/Slash Commands/DM mode.
+[2026-12-16 14:54:51 UTC] [DC] Gateway reconnect in 2.0s (Discord Gateway closed connection (code=4014 Disallowed intent(s).))
+[2026-12-16 14:54:54 UTC] [DC] Discord Bot @lv_bot started! Admin ID=940166114896404541
+[2026-12-16 15:03:21 UTC] [DC] MESSAGE_CONTENT intent (4014) disabled in Developer Portal; falling back to Buttons/Slash Commands/DM mode.
+[2026-12-16 15:03:21 UTC] [DC] Gateway reconnect in 2.0s (Discord Gateway closed connection (code=4014 Disallowed intent(s).))
+[2026-12-16 15:03:25 UTC] [DC] Discord Bot @lv_bot started! Admin ID=940166114896404541
+[2026-12-16 15:04:07 UTC] [DC] Starting FF bot UID=8577688331 mode=br ...
+[2026-12-16 15:04:11 UTC] Bot ONLINE | UID=19452770422 | TEAM_CODE=5490322 | Auto-Start=ON (Battle Royale (Bermuda)) — join via Team Code!
+[2026-12-16 15:04:24 UTC] [AUTO-START] Squad ready (1 players)! Starting Battle Royale (Bermuda) WITH SQUAD (0x0519 sub=72 -> sub=9) ...
+[2026-12-16 15:04:25 UTC] SQUAD_MATCH_ACK [sub=10] Members (1): Fig9k5G8W3Q (Lv.50)
+[2026-12-16 15:04:39 UTC] [AUTO-START] No QUEUE_ENTERED after 15s — retrying Squad Match Start (0x0519 sub=9) ...
+[2026-12-16 15:04:39 UTC] [AUTO-START] Squad ready (1 players)! Starting Battle Royale (Bermuda) WITH SQUAD (0x0519 sub=72 -> sub=9) ...
+[2026-12-16 15:04:39 UTC] [SQUAD] Server notice error_code=9 (sub=0)
+[2026-12-16 15:04:49 UTC] SQUAD_MATCH_ACK [sub=10] Members (1): Fig9k5G8W3Q (Lv.50)
+[2026-12-16 15:04:49 UTC] [MATCH] Squad entered matchmaking queue! (m=1/s=1/q=1) Waiting for MATCH_FOUND ...
+[2026-12-16 15:04:49 UTC] [MATCH FOUND] id=2133216788180781056 | udp=59.153.158.227:10016 | mask=02143 | mates=[]
+[2026-12-16 15:04:50 UTC] [UDP] Connecting 59.153.158.227:10016 | match_id=2133216788180781056 | mask=02143
+[2026-12-16 15:04:50 UTC] [UDP] HELLO accepted -> sending MATCH_PROCESS & MATCH_LOADING ...
+[2026-12-16 15:04:50 UTC] [UDP] Match active! Waiting for server spawn slot_id, then moving @ 10Hz.
+[2026-12-16 15:05:00 UTC] [UDP] In-Match | t=10s | slot=None | xyz=(0,15000,0) | mode=WAIT_SPAWN | lock=None | ents=31 | zone=(0,0) | dmg=0(0) | moves=0 | s2c=1475 | acks=11
+[2026-12-16 15:05:10 UTC] [UDP] In-Match | t=20s | slot=None | xyz=(0,15000,0) | mode=WAIT_SPAWN | lock=None | ents=31 | zone=(0,0) | dmg=0(0) | moves=0 | s2c=2838 | acks=13
+[2026-12-16 15:05:20 UTC] [UDP] In-Match | t=30s | slot=None | xyz=(0,15000,0) | mode=WAIT_SPAWN | lock=None | ents=31 | zone=(0,0) | dmg=0(0) | moves=0 | s2c=4206 | acks=14
+[2026-12-16 15:05:30 UTC] [UDP] In-Match | t=40s | slot=None | xyz=(0,15000,0) | mode=WAIT_SPAWN | lock=None | ents=35 | zone=(0,0) | dmg=0(0) | moves=0 | s2c=5617 | acks=16
+[2026-12-16 15:05:36 UTC] [UDP] Spawn synced: slot=1 signed_pos=(1290330, 350000, 833638)
+[2026-12-16 15:05:36 UTC] [UDP] Plane ride started at xyz=(1290330,350000,833638)
+[2026-12-16 15:05:40 UTC] [UDP] In-Match | t=50s | slot=1 | xyz=(1164663,350000,716452) | mode=PLANE_RIDE | lock=None | ents=30 | zone=(0,0) | dmg=0(0) | moves=0 | s2c=7195 | acks=16
+[2026-12-16 15:05:46 UTC] [UDP] Jumping from plane! grounded_refs=0
+[2026-12-16 15:05:48 UTC] [UDP] Re-synced to plane xyz=(982329,316209,595424)
+[2026-12-16 15:05:50 UTC] [UDP] In-Match | t=60s | slot=1 | xyz=(998245,292636,539181) | mode=PLANE_RIDE | lock=None | ents=9 | zone=(0,0) | dmg=0(0) | moves=18 | s2c=8283 | acks=16
+[2026-12-16 15:05:53 UTC] [UDP] Jumping from plane! grounded_refs=0
+[2026-12-16 15:06:00 UTC] [UDP] In-Match | t=70s | slot=1 | xyz=(900000,176178,482242) | mode=SKYDIVING | lock=None | ents=13 | zone=(0,0) | dmg=0(0) | moves=78 | s2c=9411 | acks=18
+[2026-12-16 15:06:10 UTC] [UDP] Server landed sync: xyz=(872006,64488,500594)
+[2026-12-16 15:06:10 UTC] [UDP] In-Match | t=80s | slot=1 | xyz=(873638,63159,499973) | mode=APPROACH_ENEMY | lock=50 | ents=11 | zone=(873729,496960) | dmg=0(0) | moves=163 | s2c=10598 | acks=18
+[2026-12-16 15:06:13 UTC] [UDP] Unfroze blocked pos (876639,60359,499148) -> detouring
+[2026-12-16 15:06:14 UTC] [UDP] Unfroze blocked pos (875187,54694,503048) -> detouring
+[2026-12-16 15:06:16 UTC] [UDP] Unfroze blocked pos (874736,54694,499850) -> detouring
+[2026-12-16 15:06:17 UTC] [UDP] Unfroze blocked pos (872501,54694,502181) -> detouring
+[2026-12-16 15:06:19 UTC] [UDP] Unfroze blocked pos (875433,54694,500827) -> detouring
+[2026-12-16 15:06:20 UTC] [UDP] In-Match | t=90s | slot=1 | xyz=(871603,61894,498877) | mode=OBSTACLE_DETOUR | lock=50 | ents=10 | zone=(885298,484947) | dmg=0(0) | moves=250 | s2c=11823 | acks=18
+[2026-12-16 15:06:21 UTC] [UDP] Unfroze blocked pos (872552,54694,499369) -> detouring
+[2026-12-16 15:06:22 UTC] [UDP] Unfroze blocked pos (873136,54694,502546) -> detouring
+[2026-12-16 15:06:24 UTC] [UDP] Unfroze blocked pos (875985,54694,501023) -> detouring
+[2026-12-16 15:06:25 UTC] [UDP] Unfroze blocked pos (873136,54694,499502) -> detouring
+[2026-12-16 15:06:27 UTC] [UDP] Unfroze blocked pos (875157,54694,497978) -> detouring
+[2026-12-16 15:06:28 UTC] [UDP] Unfroze blocked pos (872048,54694,498854) -> detouring
+[2026-12-16 15:06:30 UTC] [UDP] Unfroze blocked pos (872680,54694,496112) -> detouring
+[2026-12-16 15:06:30 UTC] [UDP] In-Match | t=100s | slot=1 | xyz=(871112,58294,496820) | mode=OBSTACLE_DETOUR | lock=50 | ents=10 | zone=(898605,492000) | dmg=0(0) | moves=333 | s2c=13096 | acks=20
+[2026-12-16 15:06:32 UTC] [UDP] Unfroze blocked pos (869736,54694,497439) -> detouring
+[2026-12-16 15:06:33 UTC] [UDP] Unfroze blocked pos (869541,54694,494215) -> detouring
+[2026-12-16 15:06:35 UTC] [UDP] Unfroze blocked pos (872242,54694,495985) -> detouring
+[2026-12-16 15:06:36 UTC] [UDP] Server resync (4079u) -> turning around obstacle
+[2026-12-16 15:06:36 UTC] [UDP] Server resync (4043u) -> turning around obstacle
+[2026-12-16 15:06:37 UTC] [UDP] Unfroze blocked pos (866580,54694,491463) -> detouring
+[2026-12-16 15:06:37 UTC] [UDP] Unfroze blocked pos (866580,54694,491463) -> detouring
+[2026-12-16 15:06:38 UTC] [UDP] Unfroze blocked pos (866580,54694,491463) -> detouring
+[2026-12-16 15:06:40 UTC] [UDP] Unfroze blocked pos (869737,54694,493850) -> detouring
+[2026-12-16 15:06:40 UTC] [UDP] In-Match | t=110s | slot=1 | xyz=(869335,56494,493090) | mode=OBSTACLE_DETOUR | lock=50 | ents=10 | zone=(898076,487902) | dmg=0(0) | moves=419 | s2c=14395 | acks=20
+[2026-12-16 15:06:40 UTC] [UDP] Unfroze blocked pos (869836,54694,493924) -> detouring
+[2026-12-16 15:06:41 UTC] [UDP] Unfroze blocked pos (869836,54694,493924) -> detouring
+[2026-12-16 15:06:42 UTC] [UDP] Unfroze blocked pos (869836,54694,493924) -> detouring
+[2026-12-16 15:06:43 UTC] [UDP] Unfroze blocked pos (872107,54694,495635) -> detouring
+[2026-12-16 15:06:44 UTC] [UDP] Unfroze blocked pos (869555,54694,493672) -> detouring
+[2026-12-16 15:06:45 UTC] [UDP] Unfroze blocked pos (871668,54694,495314) -> detouring
+[2026-12-16 15:06:46 UTC] [UDP] Unfroze blocked pos (869614,54694,493775) -> detouring
+[2026-12-16 15:06:48 UTC] [UDP] Unfroze blocked pos (867514,54694,496230) -> detouring
+[2026-12-16 15:06:49 UTC] [UDP] Unfroze blocked pos (866542,54694,493150) -> detouring
+[2026-12-16 15:06:50 UTC] [UDP] In-Match | t=120s | slot=1 | xyz=(869545,60994,493311) | mode=OBSTACLE_DETOUR | lock=50 | ents=8 | zone=(889711,492751) | dmg=0(0) | moves=506 | s2c=15710 | acks=20
+[2026-12-16 15:06:51 UTC] [UDP] Unfroze blocked pos (869492,54694,493678) -> detouring
+[2026-12-16 15:06:52 UTC] [UDP] Unfroze blocked pos (867845,54694,496456) -> detouring
+[2026-12-16 15:06:54 UTC] [UDP] Unfroze blocked pos (867750,54694,493228) -> detouring
+[2026-12-16 15:07:00 UTC] [UDP] In-Match | t=130s | slot=1 | xyz=(865409,54795,512132) | mode=APPROACH_ENEMY | lock=49 | ents=8 | zone=(896435,500639) | dmg=0(0) | moves=592 | s2c=17063 | acks=22
+[2026-12-16 15:07:02 UTC] [UDP] Unfroze blocked pos (866958,54694,515069) -> detouring
+[2026-12-16 15:07:07 UTC] [UDP] Server resync (4159u) -> turning around obstacle
+[2026-12-16 15:07:10 UTC] [UDP] Server resync (5086u) -> turning around obstacle
+[2026-12-16 15:07:10 UTC] [UDP] In-Match | t=140s | slot=1 | xyz=(863071,54774,504001) | mode=OBSTACLE_DETOUR | lock=49 | ents=7 | zone=(873590,493212) | dmg=0(0) | moves=677 | s2c=18332 | acks=22
+[2026-12-16 15:07:13 UTC] [UDP] Server resync (4528u) -> turning around obstacle
+[2026-12-16 15:07:16 UTC] [UDP] Unfroze blocked pos (852680,56764,507971) -> detouring
+[2026-12-16 15:07:17 UTC] [UDP] Unfroze blocked pos (852680,56764,507971) -> detouring
+[2026-12-16 15:07:17 UTC] [UDP] Unfroze blocked pos (852680,56764,507971) -> detouring
+[2026-12-16 15:07:20 UTC] [UDP] In-Match | t=150s | slot=1 | xyz=(843041,59418,510639) | mode=APPROACH_ENEMY | lock=51 | ents=7 | zone=(874615,492879) | dmg=0(0) | moves=764 | s2c=19602 | acks=22
+[2026-12-16 15:07:21 UTC] [UDP] Unfroze blocked pos (841450,59828,511624) -> detouring
+[2026-12-16 15:07:24 UTC] [UDP] Server resync (4390u) -> turning around obstacle
+[2026-12-16 15:07:25 UTC] [UDP] Unfroze blocked pos (833138,56245,522548) -> detouring
+[2026-12-16 15:07:28 UTC] [UDP] Unfroze blocked pos (838116,55184,529016) -> detouring
+[2026-12-16 15:07:28 UTC] [UDP] Unfroze blocked pos (838200,55141,529124) -> detouring
+[2026-12-16 15:07:29 UTC] [UDP] Unfroze blocked pos (838200,55141,529124) -> detouring
+[2026-12-16 15:07:30 UTC] [UDP] In-Match | t=160s | slot=1 | xyz=(842776,54774,532335) | mode=OBSTACLE_DETOUR | lock=51 | ents=8 | zone=(852692,489293) | dmg=0(0) | moves=853 | s2c=20975 | acks=24
+[2026-12-16 15:07:33 UTC] [UDP] Server resync (5103u) -> turning around obstacle
+[2026-12-16 15:07:34 UTC] [UDP] Unfroze blocked pos (852108,51328,535961) -> detouring
+[2026-12-16 15:07:35 UTC] [UDP] Unfroze blocked pos (850954,51952,534533) -> detouring
+[2026-12-16 15:07:37 UTC] [UDP] Unfroze blocked pos (852247,50365,538972) -> detouring
+[2026-12-16 15:07:39 UTC] [UDP] Unfroze blocked pos (855002,50328,537286) -> detouring
+[2026-12-16 15:07:40 UTC] [UDP] In-Match | t=170s | slot=1 | xyz=(856354,54799,542707) | mode=OBSTACLE_DETOUR | lock=51 | ents=6 | zone=(871354,504853) | dmg=0(0) | moves=938 | s2c=22281 | acks=24
+[2026-12-16 15:07:41 UTC] [UDP] Unfroze blocked pos (856113,48858,541774) -> detouring
+[2026-12-16 15:07:42 UTC] [UDP] Unfroze blocked pos (858076,48969,539664) -> detouring
+[2026-12-16 15:07:44 UTC] [UDP] Unfroze blocked pos (860857,47000,543785) -> detouring
+[2026-12-16 15:07:45 UTC] [UDP] Unfroze blocked pos (859174,47694,543052) -> detouring
+[2026-12-16 15:07:47 UTC] [UDP] Unfroze blocked pos (862918,46820,541869) -> detouring
+[2026-12-16 15:07:48 UTC] [UDP] Unfroze blocked pos (861077,46815,544523) -> detouring
+[2026-12-16 15:07:50 UTC] [UDP] Unfroze blocked pos (861686,47157,542065) -> detouring
+[2026-12-16 15:07:50 UTC] [UDP] In-Match | t=180s | slot=1 | xyz=(863216,52557,544141) | mode=OBSTACLE_DETOUR | lock=51 | ents=6 | zone=(898181,508556) | dmg=0(0) | moves=1026 | s2c=23589 | acks=24
+[2026-12-16 15:07:51 UTC] [UDP] Unfroze blocked pos (864205,45855,545519) -> detouring
+[2026-12-16 15:07:53 UTC] [UDP] Unfroze blocked pos (862206,46511,544639) -> detouring
+[2026-12-16 15:07:54 UTC] [UDP] Unfroze blocked pos (866099,45625,544126) -> detouring
+[2026-12-16 15:07:56 UTC] [UDP] Unfroze blocked pos (865022,45294,547538) -> detouring
+[2026-12-16 15:07:58 UTC] [UDP] Unfroze blocked pos (868574,44759,547106) -> detouring
+[2026-12-16 15:07:59 UTC] [UDP] Unfroze blocked pos (867564,45142,544784) -> detouring
+[2026-12-16 15:08:00 UTC] [UDP] In-Match | t=190s | slot=1 | xyz=(872205,54825,547891) | mode=OBSTACLE_DETOUR | lock=51 | ents=6 | zone=(897926,492435) | dmg=0(0) | moves=1112 | s2c=24875 | acks=26
+[2026-12-16 15:08:00 UTC] [UDP] Unfroze blocked pos (870531,44694,546784) -> detouring
+[2026-12-16 15:08:02 UTC] [UDP] Unfroze blocked pos (869639,44979,544045) -> detouring
+[2026-12-16 15:08:03 UTC] [UDP] Unfroze blocked pos (868340,44780,547001) -> detouring
+[2026-12-16 15:08:05 UTC] [UDP] Unfroze blocked pos (867279,45228,544702) -> detouring
+[2026-12-16 15:08:06 UTC] [UDP] Unfroze blocked pos (870827,44905,544235) -> detouring
+[2026-12-16 15:08:08 UTC] [UDP] Unfroze blocked pos (868343,44842,546299) -> detouring
+[2026-12-16 15:08:09 UTC] [UDP] Unfroze blocked pos (868946,45062,543481) -> detouring
+[2026-12-16 15:08:10 UTC] [UDP] In-Match | t=200s | slot=1 | xyz=(870162,52262,546697) | mode=OBSTACLE_DETOUR | lock=51 | ents=5 | zone=(875384,484998) | dmg=0(0) | moves=1200 | s2c=26159 | acks=26
+[2026-12-16 15:08:11 UTC] [UDP] Unfroze blocked pos (870196,44705,546833) -> detouring
+[2026-12-16 15:08:12 UTC] [UDP] Unfroze blocked pos (867439,44960,545999) -> detouring
+[2026-12-16 15:08:14 UTC] [UDP] Unfroze blocked pos (870476,44863,544901) -> detouring
+[2026-12-16 15:08:15 UTC] [UDP] Unfroze blocked pos (868777,45148,543023) -> detouring
+[2026-12-16 15:08:17 UTC] [UDP] Unfroze blocked pos (871953,44906,543608) -> detouring
+[2026-12-16 15:08:18 UTC] [UDP] Unfroze blocked pos (870913,45194,540921) -> detouring
+[2026-12-16 15:08:20 UTC] [UDP] Unfroze blocked pos (873632,44857,543248) -> detouring
+[2026-12-16 15:08:20 UTC] [UDP] In-Match | t=210s | slot=1 | xyz=(873480,48457,541536) | mode=OBSTACLE_DETOUR | lock=51 | ents=6 | zone=(874722,490579) | dmg=0(0) | moves=1284 | s2c=27455 | acks=26
+[2026-12-16 15:08:21 UTC] [UDP] Unfroze blocked pos (873374,45124,540379) -> detouring
+[2026-12-16 15:08:23 UTC] [UDP] Unfroze blocked pos (875334,44765,543373) -> detouring
+[2026-12-16 15:08:24 UTC] [UDP] Unfroze blocked pos (877062,44886,541067) -> detouring
+[2026-12-16 15:08:25 UTC] [UDP] Unfroze blocked pos (874315,45094,540198) -> detouring
+[2026-12-16 15:08:27 UTC] [UDP] Unfroze blocked pos (877486,44997,539583) -> detouring
+[2026-12-16 15:08:29 UTC] [UDP] Unfroze blocked pos (875031,44929,541683) -> detouring
+[2026-12-16 15:08:30 UTC] [UDP] Unfroze blocked pos (874716,45197,538819) -> detouring
+[2026-12-16 15:08:30 UTC] [UDP] In-Match | t=220s | slot=1 | xyz=(874005,47897,539896) | mode=OBSTACLE_DETOUR | lock=51 | ents=6 | zone=(871022,500876) | dmg=0(0) | moves=1372 | s2c=28795 | acks=28
+[2026-12-16 15:08:32 UTC] [UDP] Unfroze blocked pos (872932,45045,541512) -> detouring
+[2026-12-16 15:08:33 UTC] [UDP] Unfroze blocked pos (871140,45330,539256) -> detouring
+[2026-12-16 15:08:35 UTC] [UDP] Unfroze blocked pos (872283,44975,542647) -> detouring
+[2026-12-16 15:08:36 UTC] [UDP] Unfroze blocked pos (869616,45200,541558) -> detouring
+[2026-12-16 15:08:37 UTC] [UDP] Unfroze blocked pos (872333,45224,539811) -> detouring
+[2026-12-16 15:08:39 UTC] [UDP] Unfroze blocked pos (869970,45575,538899) -> detouring
+[2026-12-16 15:08:40 UTC] [UDP] Unfroze blocked pos (871654,45058,542056) -> detouring
+[2026-12-16 15:08:40 UTC] [UDP] In-Match | t=230s | slot=1 | xyz=(871250,45958,541910) | mode=OBSTACLE_DETOUR | lock=51 | ents=6 | zone=(855906,508805) | dmg=0(0) | moves=1460 | s2c=30127 | acks=28
+[2026-12-16 15:08:42 UTC] [UDP] Unfroze blocked pos (869273,45346,541195) -> detouring
+[2026-12-16 15:08:43 UTC] [UDP] Unfroze blocked pos (871459,44893,544028) -> detouring
+[2026-12-16 15:08:45 UTC] [UDP] Unfroze blocked pos (868783,45158,542962) -> detouring
+[2026-12-16 15:08:46 UTC] [UDP] Unfroze blocked pos (868353,44822,546514) -> detouring
+[2026-12-16 15:08:47 UTC] [UDP] Unfroze blocked pos (866964,45361,544396) -> detouring
+[2026-12-16 15:08:49 UTC] [UDP] Unfroze blocked pos (870537,44889,544574) -> detouring
+[2026-12-16 15:08:50 UTC] [UDP] In-Match | t=240s | slot=1 | xyz=(868051,54789,548600) | mode=OBSTACLE_DETOUR | lock=51 | ents=6 | zone=(840243,510425) | dmg=0(0) | moves=1547 | s2c=31489 | acks=28
+[2026-12-16 15:08:51 UTC] [UDP] Unfroze blocked pos (868830,44728,547316) -> detouring
+[2026-12-16 15:08:52 UTC] [UDP] Unfroze blocked pos (867240,45125,545345) -> detouring
+[2026-12-16 15:08:53 UTC] [UDP] Unfroze blocked pos (870767,44863,544739) -> detouring
+[2026-12-16 15:08:55 UTC] [UDP] Unfroze blocked pos (869411,45153,542197) -> detouring
+[2026-12-16 15:08:56 UTC] [UDP] Unfroze blocked pos (868018,44971,545111) -> detouring
+[2026-12-16 15:08:58 UTC] [UDP] Unfroze blocked pos (871234,44782,545402) -> detouring
+[2026-12-16 15:08:59 UTC] [UDP] Unfroze blocked pos (870255,45069,542692) -> detouring
+[2026-12-16 15:09:00 UTC] [DC] Discord bot stopped by Ctrl+C.
+[2026-12-16 15:21:43 UTC] [DC] MESSAGE_CONTENT intent (4014) disabled in Developer Portal; falling back to Buttons/Slash Commands/DM mode.
+[2026-12-16 15:21:43 UTC] [DC] Gateway reconnect in 2.0s (Discord Gateway closed connection (code=4014 Disallowed intent(s).))
+[2026-12-16 15:21:46 UTC] [DC] Discord Bot @lv_bot started! Admin ID=940166114896404541
+[2026-12-16 15:23:10 UTC] [DC] Discord bot stopped by Ctrl+C.
+[2026-12-16 15:51:07 UTC] [DC] MESSAGE_CONTENT intent (4014) disabled in Developer Portal; falling back to Buttons/Slash Commands/DM mode.
+[2026-12-16 15:51:07 UTC] [DC] Gateway reconnect in 2.0s (Discord Gateway closed connection (code=4014 Disallowed intent(s).))
+[2026-12-16 15:51:10 UTC] [DC] Discord Bot @lv_bot started! Admin ID=940166114896404541
+[2026-12-16 15:51:19 UTC] [DC] Starting FF bot UID=8577688331 mode=br ...
+[2026-12-16 15:51:22 UTC] Bot ONLINE | UID=19452770422 | TEAM_CODE=7605522 | Auto-Start=ON (Battle Royale (Bermuda)) — join via Team Code!
+[2026-12-16 15:52:36 UTC] [AUTO-START] Squad ready (1 players)! Starting Battle Royale (Bermuda) WITH SQUAD (0x0519 sub=72 -> sub=9) ...
+[2026-12-16 15:52:37 UTC] SQUAD_MATCH_ACK [sub=10] Members (1): Fig9k5G8W3Q (Lv.50)
+[2026-12-16 15:52:51 UTC] [AUTO-START] No QUEUE_ENTERED after 15s — retrying Squad Match Start (0x0519 sub=9) ...
+[2026-12-16 15:52:51 UTC] [AUTO-START] Squad ready (1 players)! Starting Battle Royale (Bermuda) WITH SQUAD (0x0519 sub=72 -> sub=9) ...
+[2026-12-16 15:52:52 UTC] [SQUAD] Server notice error_code=9 (sub=0)
+[2026-12-16 15:52:55 UTC] SQUAD_MATCH_ACK [sub=10] Members (1): Fig9k5G8W3Q (Lv.50)
+[2026-12-16 15:52:55 UTC] [MATCH] Squad entered matchmaking queue! (m=1/s=1/q=1) Waiting for MATCH_FOUND ...
+[2026-12-16 15:52:55 UTC] [MATCH FOUND] id=2133228889976752128 | udp=162.128.249.165:10016 | mask=31420 | mates=[]
+[2026-12-16 15:52:56 UTC] [UDP] Connecting 162.128.249.165:10016 | match_id=2133228889976752128 | mask=31420
+[2026-12-16 15:52:56 UTC] [UDP] HELLO accepted -> sending MATCH_PROCESS & MATCH_LOADING ...
+[2026-12-16 15:52:56 UTC] [UDP] Match active! Waiting for server spawn slot_id, then moving @ 10Hz.
+[2026-12-16 15:53:06 UTC] [UDP] In-Match | t=10s | slot=None | xyz=(0,15000,0) | mode=WAIT_SPAWN | lock=None | ents=29 | zone=(0,0) | dmg=0(0) | moves=0 | s2c=1427 | acks=10
+[2026-12-16 15:53:16 UTC] [UDP] In-Match | t=20s | slot=None | xyz=(0,15000,0) | mode=WAIT_SPAWN | lock=None | ents=29 | zone=(0,0) | dmg=0(0) | moves=0 | s2c=2773 | acks=13
+[2026-12-16 15:53:26 UTC] [UDP] In-Match | t=30s | slot=None | xyz=(0,15000,0) | mode=WAIT_SPAWN | lock=None | ents=33 | zone=(0,0) | dmg=0(0) | moves=0 | s2c=4239 | acks=14
+[2026-12-16 15:53:36 UTC] [UDP] In-Match | t=40s | slot=None | xyz=(0,15000,0) | mode=WAIT_SPAWN | lock=None | ents=36 | zone=(0,0) | dmg=0(0) | moves=0 | s2c=5715 | acks=16
+[2026-12-16 15:53:42 UTC] [UDP] Spawn synced: slot=1 signed_pos=(-543201, 350000, 230805)
+[2026-12-16 15:53:42 UTC] [UDP] Plane ride started at xyz=(-543201,350000,230805)
+[2026-12-16 15:53:46 UTC] [UDP] In-Match | t=50s | slot=1 | xyz=(-372810,350000,206858) | mode=PLANE_RIDE | lock=None | ents=30 | zone=(0,0) | dmg=0(0) | moves=0 | s2c=7321 | acks=16
+[2026-12-16 15:53:52 UTC] [UDP] Jumping from plane! grounded_refs=0
+[2026-12-16 15:53:54 UTC] [UDP] Re-synced to plane xyz=(-73303,352000,168344)
+[2026-12-16 15:53:56 UTC] [UDP] In-Match | t=60s | slot=1 | xyz=(781,352000,157932) | mode=PLANE_RIDE | lock=None | ents=4 | zone=(0,0) | dmg=0(0) | moves=19 | s2c=8427 | acks=16
+[2026-12-16 15:53:59 UTC] [UDP] Jumping from plane! grounded_refs=0
+[2026-12-16 15:54:01 UTC] [UDP] Re-synced to plane xyz=(165114,343029,131253)
+[2026-12-16 15:54:06 UTC] [UDP] In-Match | t=70s | slot=1 | xyz=(288870,286038,113860) | mode=PLANE_RIDE | lock=None | ents=14 | zone=(0,0) | dmg=0(0) | moves=37 | s2c=9557 | acks=18
+[2026-12-16 15:54:06 UTC] [UDP] Jumping from plane! grounded_refs=0
+[2026-12-16 15:54:16 UTC] [UDP] In-Match | t=80s | slot=1 | xyz=(572839,163209,73352) | mode=SKYDIVING | lock=None | ents=16 | zone=(0,0) | dmg=0(0) | moves=121 | s2c=10693 | acks=18
+[2026-12-16 15:54:26 UTC] [UDP] In-Match | t=90s | slot=1 | xyz=(600424,50506,96780) | mode=PARACHUTE | lock=None | ents=8 | zone=(0,0) | dmg=0(0) | moves=206 | s2c=11912 | acks=18
+[2026-12-16 15:54:36 UTC] [UDP] In-Match | t=100s | slot=1 | xyz=(599950,50284,97264) | mode=PARACHUTE | lock=None | ents=7 | zone=(0,0) | dmg=0(0) | moves=292 | s2c=13152 | acks=20
+[2026-12-16 15:54:46 UTC] [UDP] In-Match | t=110s | slot=1 | xyz=(600424,51284,97341) | mode=PARACHUTE | lock=None | ents=7 | zone=(0,0) | dmg=0(0) | moves=380 | s2c=14521 | acks=20
+[2026-12-16 15:54:56 UTC] [UDP] In-Match | t=120s | slot=1 | xyz=(600424,51284,97341) | mode=PARACHUTE | lock=None | ents=6 | zone=(0,0) | dmg=0(0) | moves=468 | s2c=15925 | acks=20
+[2026-12-16 15:55:06 UTC] [UDP] In-Match | t=130s | slot=1 | xyz=(600424,51284,97341) | mode=PARACHUTE | lock=None | ents=6 | zone=(0,0) | dmg=0(0) | moves=555 | s2c=17363 | acks=22
+[2026-12-16 15:55:16 UTC] [UDP] In-Match | t=140s | slot=1 | xyz=(600424,51284,97341) | mode=PARACHUTE | lock=None | ents=6 | zone=(0,0) | dmg=0(0) | moves=642 | s2c=18848 | acks=22
+[2026-12-16 15:55:26 UTC] [UDP] In-Match | t=150s | slot=1 | xyz=(600898,52284,97418) | mode=PARACHUTE | lock=None | ents=6 | zone=(0,0) | dmg=0(0) | moves=728 | s2c=20336 | acks=22
+[2026-12-16 15:55:36 UTC] [UDP] In-Match | t=160s | slot=1 | xyz=(601846,54284,97572) | mode=PARACHUTE | lock=None | ents=6 | zone=(0,0) | dmg=0(0) | moves=813 | s2c=21839 | acks=24
+[2026-12-16 15:55:46 UTC] [UDP] In-Match | t=170s | slot=1 | xyz=(601846,54284,97572) | mode=PARACHUTE | lock=None | ents=6 | zone=(0,0) | dmg=0(0) | moves=902 | s2c=23253 | acks=24
+[2026-12-16 15:55:56 UTC] [UDP] In-Match | t=180s | slot=1 | xyz=(602794,56284,97726) | mode=PARACHUTE | lock=None | ents=6 | zone=(0,0) | dmg=0(0) | moves=990 | s2c=24564 | acks=24
+[2026-12-16 15:55:59 UTC] [UDP] Landed safely on ground: xyz=(602672,55000,97926)
+[2026-12-16 15:55:59 UTC] [UDP] Server resync (7049u) -> turning around obstacle
+[2026-12-16 15:56:00 UTC] [UDP] Unfroze blocked pos (609662,55000,98840) -> detouring
+[2026-12-16 15:56:00 UTC] [UDP] Unfroze blocked pos (609662,55000,98840) -> detouring
+[2026-12-16 15:56:01 UTC] [UDP] Unfroze blocked pos (609662,55000,98840) -> detouring
+[2026-12-16 15:56:01 UTC] [UDP] Unfroze blocked pos (609662,55000,98840) -> detouring
+[2026-12-16 15:56:02 UTC] [UDP] Unfroze blocked pos (609662,55000,98840) -> detouring
+[2026-12-16 15:56:02 UTC] [UDP] Unfroze blocked pos (609662,55000,98840) -> detouring
+[2026-12-16 15:56:03 UTC] [UDP] Unfroze blocked pos (609662,55000,98840) -> detouring
+[2026-12-16 15:56:04 UTC] [UDP] Unfroze blocked pos (609662,55000,98840) -> detouring
+[2026-12-16 15:56:04 UTC] [UDP] Unfroze blocked pos (609662,55000,98840) -> detouring
+[2026-12-16 15:56:05 UTC] [UDP] Unfroze blocked pos (609662,55000,98840) -> detouring
+[2026-12-16 15:56:05 UTC] [UDP] Unfroze blocked pos (609662,55000,98840) -> detouring
+[2026-12-16 15:56:06 UTC] [UDP] Unfroze blocked pos (609662,55000,98840) -> detouring
+[2026-12-16 15:56:06 UTC] [UDP] In-Match | t=190s | slot=1 | xyz=(609898,55000,98012) | mode=OBSTACLE_DETOUR | lock=None | ents=8 | zone=(274347,44478) | dmg=0(0) | moves=1075 | s2c=25837 | acks=26
+[2026-12-16 15:56:07 UTC] [UDP] Unfroze blocked pos (609662,55000,98840) -> detouring
+[2026-12-16 15:56:07 UTC] [UDP] Unfroze blocked pos (609662,55000,98840) -> detouring
+[2026-12-16 15:56:08 UTC] [UDP] Unfroze blocked pos (609662,55000,98840) -> detouring
+[2026-12-16 15:56:08 UTC] [UDP] Unfroze blocked pos (609662,55000,98840) -> detouring
+[2026-12-16 15:56:09 UTC] [UDP] Unfroze blocked pos (609662,55000,98840) -> detouring
+[2026-12-16 15:56:10 UTC] [UDP] Unfroze blocked pos (609662,55000,98840) -> detouring
+[2026-12-16 15:56:10 UTC] [UDP] Unfroze blocked pos (609662,55000,98840) -> detouring
+[2026-12-16 15:56:11 UTC] [UDP] Unfroze blocked pos (609662,55000,98840) -> detouring
+[2026-12-16 15:56:11 UTC] [UDP] Unfroze blocked pos (609662,55000,98840) -> detouring
+[2026-12-16 15:56:12 UTC] [UDP] Unfroze blocked pos (609662,55000,98840) -> detouring
+[2026-12-16 15:56:13 UTC] [UDP] Unfroze blocked pos (609662,55000,98840) -> detouring
+[2026-12-16 15:56:13 UTC] [UDP] Unfroze blocked pos (609662,55000,98840) -> detouring
+[2026-12-16 15:56:14 UTC] [UDP] Unfroze blocked pos (609662,55000,98840) -> detouring
+[2026-12-16 15:56:14 UTC] [UDP] Unfroze blocked pos (609662,55000,98840) -> detouring
+[2026-12-16 15:56:15 UTC] [UDP] Unfroze blocked pos (609662,55000,98840) -> detouring
+[2026-12-16 15:56:16 UTC] [UDP] Unfroze blocked pos (609662,55000,98840) -> detouring
+[2026-12-16 15:56:16 UTC] [UDP] Unfroze blocked pos (609662,55000,98840) -> detouring
+[2026-12-16 15:56:16 UTC] [UDP] In-Match | t=200s | slot=1 | xyz=(609166,55000,98136) | mode=OBSTACLE_DETOUR | lock=None | ents=8 | zone=(274347,44478) | dmg=0(0) | moves=1162 | s2c=27116 | acks=26
+[2026-12-16 15:56:17 UTC] [UDP] Unfroze blocked pos (609662,55000,98840) -> detouring
+[2026-12-16 15:56:17 UTC] [UDP] Unfroze blocked pos (609662,55000,98840) -> detouring
+[2026-12-16 15:56:18 UTC] [UDP] Unfroze blocked pos (609662,55000,98840) -> detouring
+[2026-12-16 15:56:19 UTC] [UDP] Unfroze blocked pos (609662,55000,98840) -> detouring
+[2026-12-16 15:56:19 UTC] [UDP] Unfroze blocked pos (609662,55000,98840) -> detouring
+[2026-12-16 15:56:20 UTC] [UDP] Unfroze blocked pos (609662,55000,98840) -> detouring
+[2026-12-16 15:56:20 UTC] [UDP] Unfroze blocked pos (609662,55000,98840) -> detouring
+[2026-12-16 15:56:21 UTC] [UDP] Unfroze blocked pos (609662,55000,98840) -> detouring
+[2026-12-16 15:56:21 UTC] [UDP] Unfroze blocked pos (609662,55000,98840) -> detouring
+[2026-12-16 15:56:22 UTC] [UDP] Unfroze blocked pos (609662,55000,98840) -> detouring
+[2026-12-16 15:56:23 UTC] [UDP] Unfroze blocked pos (609662,55000,98840) -> detouring
+[2026-12-16 15:56:23 UTC] [UDP] Unfroze blocked pos (609662,55000,98840) -> detouring
+[2026-12-16 15:56:24 UTC] [UDP] Unfroze blocked pos (609662,55000,98840) -> detouring
+[2026-12-16 15:56:24 UTC] [UDP] Unfroze blocked pos (609662,55000,98840) -> detouring
+[2026-12-16 15:56:25 UTC] [UDP] Unfroze blocked pos (609662,55000,98840) -> detouring
+[2026-12-16 15:56:26 UTC] [UDP] Unfroze blocked pos (609662,55000,98840) -> detouring
+[2026-12-16 15:56:26 UTC] [UDP] Unfroze blocked pos (609662,55000,98840) -> detouring
+[2026-12-16 15:56:26 UTC] [UDP] In-Match | t=210s | slot=1 | xyz=(609200,55000,99566) | mode=OBSTACLE_DETOUR | lock=None | ents=8 | zone=(513632,121378) | dmg=0(0) | moves=1249 | s2c=28482 | acks=26
+[2026-12-16 15:56:27 UTC] [UDP] Unfroze blocked pos (609662,55000,98840) -> detouring
+[2026-12-16 15:56:27 UTC] [UDP] Unfroze blocked pos (609662,55000,98840) -> detouring
+[2026-12-16 15:56:28 UTC] [UDP] Unfroze blocked pos (609662,55000,98840) -> detouring
+[2026-12-16 15:56:29 UTC] [UDP] Unfroze blocked pos (609662,55000,98840) -> detouring
+[2026-12-16 15:56:29 UTC] [UDP] Unfroze blocked pos (609662,55000,98840) -> detouring
+[2026-12-16 15:56:30 UTC] [UDP] Unfroze blocked pos (609662,55000,98840) -> detouring
+[2026-12-16 15:56:30 UTC] [UDP] Unfroze blocked pos (609662,55000,98840) -> detouring
+[2026-12-16 15:56:31 UTC] [UDP] Unfroze blocked pos (609662,55000,98840) -> detouring
+[2026-12-16 15:56:32 UTC] [UDP] Unfroze blocked pos (609662,55000,98840) -> detouring
+[2026-12-16 15:56:32 UTC] [UDP] Unfroze blocked pos (609662,55000,98840) -> detouring
+[2026-12-16 15:56:33 UTC] [UDP] Unfroze blocked pos (609662,55000,98840) -> detouring
+[2026-12-16 15:56:33 UTC] [UDP] Unfroze blocked pos (609662,55000,98840) -> detouring
+[2026-12-16 15:56:34 UTC] [UDP] Unfroze blocked pos (609662,55000,98840) -> detouring
+[2026-12-16 15:56:35 UTC] [UDP] Unfroze blocked pos (609662,55000,98840) -> detouring
+[2026-12-16 15:56:35 UTC] [UDP] Unfroze blocked pos (609662,55000,98840) -> detouring
+[2026-12-16 15:56:36 UTC] [UDP] Unfroze blocked pos (609662,55000,98840) -> detouring
+[2026-12-16 15:56:36 UTC] [UDP] Unfroze blocked pos (609662,55000,98840) -> detouring
+[2026-12-16 15:56:36 UTC] [UDP] In-Match | t=220s | slot=1 | xyz=(609522,55000,98433) | mode=OBSTACLE_DETOUR | lock=None | ents=7 | zone=(513632,121378) | dmg=0(0) | moves=1337 | s2c=29912 | acks=28
+[2026-12-16 15:56:37 UTC] [UDP] Unfroze blocked pos (609662,55000,98840) -> detouring
+[2026-12-16 15:56:38 UTC] [UDP] Unfroze blocked pos (609662,55000,98840) -> detouring
+[2026-12-16 15:56:38 UTC] [UDP] Unfroze blocked pos (609662,55000,98840) -> detouring
+[2026-12-16 15:56:39 UTC] [UDP] Unfroze blocked pos (609662,55000,98840) -> detouring
+[2026-12-16 15:56:39 UTC] [UDP] Unfroze blocked pos (609662,55000,98840) -> detouring
+[2026-12-16 15:56:40 UTC] [UDP] Unfroze blocked pos (609662,55000,98840) -> detouring
+[2026-12-16 15:56:40 UTC] [UDP] Unfroze blocked pos (609662,55000,98840) -> detouring
+[2026-12-16 15:56:41 UTC] [UDP] Unfroze blocked pos (609662,55000,98840) -> detouring
+[2026-12-16 15:56:42 UTC] [UDP] Unfroze blocked pos (609662,55000,98840) -> detouring
+[2026-12-16 15:56:42 UTC] [UDP] Unfroze blocked pos (609662,55000,98840) -> detouring
+[2026-12-16 15:56:43 UTC] [UDP] Unfroze blocked pos (609662,55000,98840) -> detouring
+[2026-12-16 15:56:44 UTC] [UDP] Unfroze blocked pos (609662,55000,98840) -> detouring
+[2026-12-16 15:56:44 UTC] [UDP] Unfroze blocked pos (609662,55000,98840) -> detouring
+[2026-12-16 15:56:45 UTC] [UDP] Unfroze blocked pos (609662,55000,98840) -> detouring
+[2026-12-16 15:56:45 UTC] [UDP] Unfroze blocked pos (609662,55000,98840) -> detouring
+[2026-12-16 15:56:46 UTC] [UDP] Unfroze blocked pos (609662,55000,98840) -> detouring
+[2026-12-16 15:56:46 UTC] [UDP] In-Match | t=230s | slot=1 | xyz=(608597,55000,99566) | mode=OBSTACLE_DETOUR | lock=None | ents=7 | zone=(513632,121378) | dmg=0(0) | moves=1423 | s2c=31360 | acks=28
+[2026-12-16 15:56:47 UTC] [UDP] Unfroze blocked pos (609662,55000,98840) -> detouring
+[2026-12-16 15:56:47 UTC] [UDP] Unfroze blocked pos (609662,55000,98840) -> detouring
+[2026-12-16 15:56:48 UTC] [UDP] Unfroze blocked pos (609662,55000,98840) -> detouring
+[2026-12-16 15:56:48 UTC] [UDP] Unfroze blocked pos (609662,55000,98840) -> detouring
+[2026-12-16 15:56:49 UTC] [UDP] Unfroze blocked pos (609662,55000,98840) -> detouring
+[2026-12-16 15:56:50 UTC] [UDP] Unfroze blocked pos (609662,55000,98840) -> detouring
+[2026-12-16 15:56:50 UTC] [UDP] Unfroze blocked pos (609662,55000,98840) -> detouring
+[2026-12-16 15:56:51 UTC] [UDP] Unfroze blocked pos (609662,55000,98840) -> detouring
+[2026-12-16 15:56:51 UTC] [UDP] Unfroze blocked pos (609662,55000,98840) -> detouring
+[2026-12-16 15:56:52 UTC] [UDP] Unfroze blocked pos (609662,55000,98840) -> detouring
+[2026-12-16 15:56:53 UTC] [UDP] Unfroze blocked pos (609662,55000,98840) -> detouring
+[2026-12-16 15:56:53 UTC] [UDP] Unfroze blocked pos (609662,55000,98840) -> detouring
+[2026-12-16 15:56:54 UTC] [UDP] Unfroze blocked pos (609662,55000,98840) -> detouring
+[2026-12-16 15:56:54 UTC] [UDP] Unfroze blocked pos (609662,55000,98840) -> detouring
+[2026-12-16 15:56:55 UTC] [UDP] Unfroze blocked pos (609662,55000,98840) -> detouring
+[2026-12-16 15:56:56 UTC] [UDP] Unfroze blocked pos (609662,55000,98840) -> detouring
+[2026-12-16 15:56:56 UTC] [UDP] Unfroze blocked pos (609662,55000,98840) -> detouring
+[2026-12-16 15:56:56 UTC] [UDP] In-Match | t=240s | slot=1 | xyz=(608806,55000,98762) | mode=OBSTACLE_DETOUR | lock=None | ents=6 | zone=(513632,121378) | dmg=0(0) | moves=1508 | s2c=32740 | acks=28
+[2026-12-16 15:56:57 UTC] [UDP] Unfroze blocked pos (609662,55000,98840) -> detouring
+[2026-12-16 15:56:57 UTC] [UDP] Unfroze blocked pos (609662,55000,98840) -> detouring
+[2026-12-16 15:56:58 UTC] [UDP] Unfroze blocked pos (609662,55000,98840) -> detouring
+[2026-12-16 15:56:59 UTC] [UDP] Unfroze blocked pos (609662,55000,98840) -> detouring
+[2026-12-16 15:56:59 UTC] [UDP] Unfroze blocked pos (609662,55000,98840) -> detouring
+[2026-12-16 15:57:00 UTC] [UDP] Unfroze blocked pos (609662,55000,98840) -> detouring
+[2026-12-16 15:57:00 UTC] [UDP] Unfroze blocked pos (609662,55000,98840) -> detouring
+[2026-12-16 15:57:01 UTC] [UDP] Unfroze blocked pos (609662,55000,98840) -> detouring
+[2026-12-16 15:57:02 UTC] [UDP] Unfroze blocked pos (609662,55000,98840) -> detouring
+[2026-12-16 15:57:02 UTC] [UDP] Unfroze blocked pos (609662,55000,98840) -> detouring
+[2026-12-16 15:57:03 UTC] [UDP] Unfroze blocked pos (609662,55000,98840) -> detouring
+[2026-12-16 15:57:03 UTC] [UDP] Unfroze blocked pos (609662,55000,98840) -> detouring
+[2026-12-16 15:57:04 UTC] [UDP] Unfroze blocked pos (609662,55000,98840) -> detouring
+[2026-12-16 15:57:05 UTC] [UDP] Unfroze blocked pos (609662,55000,98840) -> detouring
+[2026-12-16 15:57:05 UTC] [UDP] Unfroze blocked pos (609662,55000,98840) -> detouring
+[2026-12-16 15:57:06 UTC] [UDP] Unfroze blocked pos (609662,55000,98840) -> detouring
+[2026-12-16 15:57:06 UTC] [UDP] Unfroze blocked pos (609662,55000,98840) -> detouring
+[2026-12-16 15:57:07 UTC] [UDP] In-Match | t=250s | slot=1 | xyz=(609317,55000,99096) | mode=OBSTACLE_DETOUR | lock=None | ents=7 | zone=(513632,121378) | dmg=0(0) | moves=1598 | s2c=34261 | acks=30
+[2026-12-16 15:57:07 UTC] [UDP] Unfroze blocked pos (609662,55000,98840) -> detouring
+[2026-12-16 15:57:08 UTC] [UDP] Unfroze blocked pos (609662,55000,98840) -> detouring
+[2026-12-16 15:57:08 UTC] [UDP] Unfroze blocked pos (609662,55000,98840) -> detouring
+[2026-12-16 15:57:09 UTC] [UDP] Unfroze blocked pos (609662,55000,98840) -> detouring
+[2026-12-16 15:57:09 UTC] [UDP] Unfroze blocked pos (609662,55000,98840) -> detouring
+[2026-12-16 15:57:10 UTC] [UDP] Unfroze blocked pos (609662,55000,98840) -> detouring
+[2026-12-16 15:57:11 UTC] [UDP] Unfroze blocked pos (609662,55000,98840) -> detouring
+[2026-12-16 15:57:11 UTC] [UDP] Unfroze blocked pos (609662,55000,98840) -> detouring
+[2026-12-16 15:57:12 UTC] [UDP] Unfroze blocked pos (609662,55000,98840) -> detouring
+[2026-12-16 15:57:12 UTC] [UDP] Unfroze blocked pos (609662,55000,98840) -> detouring
+[2026-12-16 15:57:13 UTC] [UDP] Unfroze blocked pos (609662,55000,98840) -> detouring
+[2026-12-16 15:57:14 UTC] [UDP] Unfroze blocked pos (609662,55000,98840) -> detouring
+[2026-12-16 15:57:14 UTC] [UDP] Unfroze blocked pos (609662,55000,98840) -> detouring
+[2026-12-16 15:57:15 UTC] [UDP] Unfroze blocked pos (609662,55000,98840) -> detouring
+[2026-12-16 15:57:15 UTC] [UDP] Unfroze blocked pos (609662,55000,98840) -> detouring
+[2026-12-16 15:57:16 UTC] [UDP] Unfroze blocked pos (609662,55000,98840) -> detouring
+[2026-12-16 15:57:17 UTC] [UDP] In-Match | t=260s | slot=1 | xyz=(608862,55000,100364) | mode=OBSTACLE_DETOUR | lock=None | ents=8 | zone=(577964,208321) | dmg=0(0) | moves=1683 | s2c=35629 | acks=30
+[2026-12-16 15:57:17 UTC] [UDP] Unfroze blocked pos (609662,55000,98840) -> detouring
+[2026-12-16 15:57:17 UTC] [UDP] Unfroze blocked pos (609662,55000,98840) -> detouring
+[2026-12-16 15:57:18 UTC] [UDP] Unfroze blocked pos (609662,55000,98840) -> detouring
+[2026-12-16 15:57:18 UTC] [UDP] Unfroze blocked pos (609662,55000,98840) -> detouring
+[2026-12-16 15:57:19 UTC] [UDP] Unfroze blocked pos (609662,55000,98840) -> detouring
+[2026-12-16 15:57:19 UTC] [UDP] Unfroze blocked pos (609662,55000,98840) -> detouring
+[2026-12-16 15:57:20 UTC] [UDP] Unfroze blocked pos (609662,55000,98840) -> detouring
+[2026-12-16 15:57:20 UTC] [UDP] Unfroze blocked pos (609662,55000,98840) -> detouring
+[2026-12-16 15:57:21 UTC] [UDP] Unfroze blocked pos (609662,55000,98840) -> detouring
+[2026-12-16 15:57:22 UTC] [UDP] Unfroze blocked pos (609662,55000,98840) -> detouring
+[2026-12-16 15:57:22 UTC] [UDP] Unfroze blocked pos (609662,55000,98840) -> detouring
+[2026-12-16 15:57:23 UTC] [UDP] Unfroze blocked pos (609662,55000,98840) -> detouring
+[2026-12-16 15:57:23 UTC] [UDP] Unfroze blocked pos (609662,55000,98840) -> detouring
+[2026-12-16 15:57:24 UTC] [UDP] Unfroze blocked pos (609662,55000,98840) -> detouring
+[2026-12-16 15:57:25 UTC] [UDP] Unfroze blocked pos (609662,55000,98840) -> detouring
+[2026-12-16 15:57:25 UTC] [UDP] Unfroze blocked pos (609662,55000,98840) -> detouring
+[2026-12-16 15:57:26 UTC] [UDP] Unfroze blocked pos (609662,55000,98840) -> detouring
+[2026-12-16 15:57:26 UTC] [UDP] Unfroze blocked pos (609662,55000,98840) -> detouring
+[2026-12-16 15:57:27 UTC] [UDP] In-Match | t=270s | slot=1 | xyz=(609662,55000,98840) | mode=OBSTACLE_DETOUR | lock=None | ents=8 | zone=(650315,260523) | dmg=0(0) | moves=1767 | s2c=37004 | acks=30
+[2026-12-16 15:57:27 UTC] [UDP] Unfroze blocked pos (609662,55000,98840) -> detouring
+[2026-12-16 15:57:28 UTC] [UDP] Unfroze blocked pos (609662,55000,98840) -> detouring
+[2026-12-16 15:57:28 UTC] [UDP] Unfroze blocked pos (609662,55000,98840) -> detouring
+[2026-12-16 15:57:29 UTC] [UDP] Unfroze blocked pos (609662,55000,98840) -> detouring
+[2026-12-16 15:57:29 UTC] [UDP] Unfroze blocked pos (609662,55000,98840) -> detouring
+[2026-12-16 15:57:30 UTC] [UDP] Unfroze blocked pos (609662,55000,98840) -> detouring
+[2026-12-16 15:57:31 UTC] [UDP] Unfroze blocked pos (609662,55000,98840) -> detouring
+[2026-12-16 15:57:31 UTC] [UDP] Unfroze blocked pos (609662,55000,98840) -> detouring
+[2026-12-16 15:57:32 UTC] [UDP] Unfroze blocked pos (609662,55000,98840) -> detouring
+[2026-12-16 15:57:33 UTC] [UDP] Unfroze blocked pos (609662,55000,98840) -> detouring
+[2026-12-16 15:57:33 UTC] [UDP] Unfroze blocked pos (609662,55000,98840) -> detouring
+[2026-12-16 15:57:34 UTC] [UDP] Unfroze blocked pos (609662,58390,98840) -> detouring
+[2026-12-16 15:57:34 UTC] [UDP] Unfroze blocked pos (609662,58867,98840) -> detouring
+[2026-12-16 15:57:35 UTC] [UDP] Unfroze blocked pos (609662,59770,98840) -> detouring
+[2026-12-16 15:57:36 UTC] [UDP] Unfroze blocked pos (609662,60017,98840) -> detouring
+[2026-12-16 15:57:36 UTC] [UDP] Unfroze blocked pos (609662,60842,98840) -> detouring
+[2026-12-16 15:57:37 UTC] [UDP] In-Match | t=280s | slot=1 | xyz=(610946,61493,98948) | mode=OBSTACLE_DETOUR | lock=None | ents=7 | zone=(646927,159162) | dmg=0(0) | moves=1852 | s2c=38327 | acks=32
+[2026-12-16 15:57:38 UTC] [UDP] Unfroze blocked pos (612259,62344,99048) -> detouring
+[2026-12-16 15:57:38 UTC] [UDP] Unfroze blocked pos (612259,61837,99048) -> detouring
+[2026-12-16 15:57:39 UTC] [UDP] Unfroze blocked pos (612259,62346,99048) -> detouring
+[2026-12-16 15:57:39 UTC] [UDP] Unfroze blocked pos (612259,62346,99048) -> detouring
+[2026-12-16 15:57:40 UTC] [UDP] Unfroze blocked pos (612259,61831,99048) -> detouring
+[2026-12-16 15:57:41 UTC] [UDP] Unfroze blocked pos (612311,61831,101652) -> detouring
+[2026-12-16 15:57:42 UTC] [UDP] Unfroze blocked pos (612311,62345,101652) -> detouring
+[2026-12-16 15:57:42 UTC] [UDP] Unfroze blocked pos (612311,61844,101652) -> detouring
+[2026-12-16 15:57:43 UTC] [UDP] Unfroze blocked pos (612311,62343,101652) -> detouring
+[2026-12-16 15:57:43 UTC] [UDP] Unfroze blocked pos (612311,61848,101652) -> detouring
+[2026-12-16 15:57:45 UTC] [UDP] Unfroze blocked pos (614450,62923,100165) -> detouring
+[2026-12-16 15:57:45 UTC] [UDP] Unfroze blocked pos (614450,62226,100165) -> detouring
+[2026-12-16 15:57:46 UTC] [UDP] Unfroze blocked pos (614450,62226,100165) -> detouring
+[2026-12-16 15:57:47 UTC] [UDP] In-Match | t=290s | slot=1 | xyz=(614250,62226,101873) | mode=OBSTACLE_DETOUR | lock=None | ents=7 | zone=(651660,166300) | dmg=0(0) | moves=1938 | s2c=39624 | acks=32
+[2026-12-16 15:57:47 UTC] [UDP] Unfroze blocked pos (614450,61776,100165) -> detouring
+[2026-12-16 15:57:47 UTC] [UDP] Unfroze blocked pos (614634,62786,99998) -> detouring
+[2026-12-16 15:57:48 UTC] [UDP] Server resync (4099u) -> turning around obstacle
+[2026-12-16 15:57:48 UTC] [UDP] Unfroze blocked pos (616131,62780,98643) -> detouring
+[2026-12-16 15:57:49 UTC] [UDP] Unfroze blocked pos (616131,62780,98643) -> detouring
+[2026-12-16 15:57:49 UTC] [UDP] Unfroze blocked pos (616131,63437,98643) -> detouring
+[2026-12-16 15:57:50 UTC] [UDP] Unfroze blocked pos (616131,62215,98643) -> detouring
+[2026-12-16 15:57:51 UTC] [UDP] Unfroze blocked pos (616131,63438,98643) -> detouring
+[2026-12-16 15:57:52 UTC] [UDP] Unfroze blocked pos (616812,62215,101157) -> detouring
+[2026-12-16 15:57:53 UTC] [UDP] Unfroze blocked pos (616812,63440,101157) -> detouring
+[2026-12-16 15:57:53 UTC] [UDP] Unfroze blocked pos (616812,62216,101157) -> detouring
+[2026-12-16 15:57:54 UTC] [UDP] Unfroze blocked pos (616812,63440,101157) -> detouring
+[2026-12-16 15:57:54 UTC] [UDP] Unfroze blocked pos (616812,62214,101157) -> detouring
+[2026-12-16 15:57:56 UTC] [UDP] Unfroze blocked pos (617283,62215,103719) -> detouring
+[2026-12-16 15:57:56 UTC] [UDP] Unfroze blocked pos (617283,62788,103719) -> detouring
+[2026-12-16 15:57:57 UTC] [UDP] In-Match | t=300s | slot=1 | xyz=(615999,62222,103842) | mode=OBSTACLE_DETOUR | lock=None | ents=9 | zone=(608661,161831) | dmg=0(0) | moves=2024 | s2c=40879 | acks=32
+[2026-12-16 15:57:57 UTC] [UDP] Unfroze blocked pos (617283,61772,103719) -> detouring
+[2026-12-16 15:57:57 UTC] [UDP] Unfroze blocked pos (617283,62217,103719) -> detouring
+[2026-12-16 15:57:58 UTC] [UDP] Unfroze blocked pos (617283,62789,103719) -> detouring
+[2026-12-16 15:57:59 UTC] [UDP] Unfroze blocked pos (618215,62217,105788) -> detouring
+[2026-12-16 15:58:00 UTC] [UDP] Unfroze blocked pos (618215,62789,105788) -> detouring
+[2026-12-16 15:58:00 UTC] [UDP] Unfroze blocked pos (618215,61772,105788) -> detouring
+[2026-12-16 15:58:01 UTC] [UDP] Unfroze blocked pos (618215,62788,105788) -> detouring
+[2026-12-16 15:58:01 UTC] [UDP] Unfroze blocked pos (618215,62220,105788) -> detouring
+[2026-12-16 15:58:03 UTC] [UDP] Unfroze blocked pos (619701,62789,107927) -> detouring
+[2026-12-16 15:58:03 UTC] [UDP] Unfroze blocked pos (619701,62789,107927) -> detouring
+[2026-12-16 15:58:04 UTC] [UDP] Unfroze blocked pos (619701,61766,107927) -> detouring
+[2026-12-16 15:58:04 UTC] [UDP] Unfroze blocked pos (619701,62212,107927) -> detouring
+[2026-12-16 15:58:05 UTC] [UDP] Unfroze blocked pos (619701,62212,107927) -> detouring
+[2026-12-16 15:58:06 UTC] [UDP] Unfroze blocked pos (622195,63444,107173) -> detouring
+[2026-12-16 15:58:07 UTC] [UDP] In-Match | t=310s | slot=1 | xyz=(622195,63444,107173) | mode=OBSTACLE_DETOUR | lock=None | ents=9 | zone=(660559,208305) | dmg=0(0) | moves=2112 | s2c=42166 | acks=34
+[2026-12-16 15:58:07 UTC] [UDP] Unfroze blocked pos (622195,63444,107173) -> detouring
+[2026-12-16 15:58:08 UTC] [UDP] Unfroze blocked pos (622195,63444,107173) -> detouring
+[2026-12-16 15:58:08 UTC] [UDP] Unfroze blocked pos (622195,62783,107173) -> detouring
+[2026-12-16 15:58:10 UTC] [UDP] Unfroze blocked pos (625115,64613,107527) -> detouring
+[2026-12-16 15:58:10 UTC] [UDP] Unfroze blocked pos (625115,63439,107527) -> detouring
+[2026-12-16 15:58:11 UTC] [UDP] Unfroze blocked pos (625115,63935,107527) -> detouring
+[2026-12-16 15:58:11 UTC] [UDP] Unfroze blocked pos (625115,63772,107527) -> detouring
+[2026-12-16 15:58:13 UTC] [UDP] Unfroze blocked pos (625531,63440,110099) -> detouring
+[2026-12-16 15:58:13 UTC] [UDP] Unfroze blocked pos (625531,63769,110099) -> detouring
+[2026-12-16 15:58:14 UTC] [UDP] Unfroze blocked pos (625531,63936,110099) -> detouring
+[2026-12-16 15:58:15 UTC] [UDP] Unfroze blocked pos (625531,63769,110099) -> detouring
+[2026-12-16 15:58:15 UTC] [UDP] Unfroze blocked pos (625531,64613,110099) -> detouring
+[2026-12-16 15:58:17 UTC] [UDP] Unfroze blocked pos (623392,63178,108612) -> detouring
+[2026-12-16 15:58:17 UTC] [UDP] In-Match | t=320s | slot=1 | xyz=(623392,63178,108612) | mode=OBSTACLE_DETOUR | lock=None | ents=8 | zone=(667780,213714) | dmg=0(0) | moves=2199 | s2c=43412 | acks=34
+[2026-12-16 15:58:17 UTC] [UDP] Unfroze blocked pos (623392,63443,108612) -> detouring
+[2026-12-16 15:58:18 UTC] [UDP] Unfroze blocked pos (623392,63175,108612) -> detouring
+[2026-12-16 15:58:18 UTC] [UDP] Unfroze blocked pos (623392,63442,108612) -> detouring
+[2026-12-16 15:58:19 UTC] [UDP] Unfroze blocked pos (623392,63176,108612) -> detouring
+[2026-12-16 15:58:20 UTC] [UDP] Unfroze blocked pos (625000,63934,106563) -> detouring
+[2026-12-16 15:58:21 UTC] [UDP] Unfroze blocked pos (625000,63772,106563) -> detouring
+[2026-12-16 15:58:21 UTC] [UDP] Unfroze blocked pos (625000,63934,106563) -> detouring
+[2026-12-16 15:58:22 UTC] [UDP] Unfroze blocked pos (625000,63935,106563) -> detouring
+[2026-12-16 15:58:23 UTC] [UDP] Unfroze blocked pos (625000,63934,106563) -> detouring
+[2026-12-16 15:58:24 UTC] [UDP] Unfroze blocked pos (624006,63770,108970) -> detouring
+[2026-12-16 15:58:24 UTC] [UDP] Unfroze blocked pos (624006,63770,108970) -> detouring
+[2026-12-16 15:58:25 UTC] [UDP] Unfroze blocked pos (624006,63442,108970) -> detouring
+[2026-12-16 15:58:26 UTC] [UDP] Unfroze blocked pos (624006,63170,108970) -> detouring
+[2026-12-16 15:58:26 UTC] [UDP] Unfroze blocked pos (624006,63442,108970) -> detouring
+[2026-12-16 15:58:27 UTC] [UDP] In-Match | t=330s | slot=1 | xyz=(622776,63770,109354) | mode=OBSTACLE_DETOUR | lock=None | ents=8 | zone=(667780,213714) | dmg=0(0) | moves=2283 | s2c=44636 | acks=34
+[2026-12-16 15:58:27 UTC] [UDP] Server resync (4691u) -> turning around obstacle
+[2026-12-16 15:58:27 UTC] [UDP] Unfroze blocked pos (625000,63934,106563) -> detouring
+[2026-12-16 15:58:28 UTC] [UDP] Unfroze blocked pos (625000,63773,106563) -> detouring
+[2026-12-16 15:58:29 UTC] [UDP] Unfroze blocked pos (625000,64613,106563) -> detouring
+[2026-12-16 15:58:29 UTC] [UDP] Unfroze blocked pos (625000,63773,106563) -> detouring
+[2026-12-16 15:58:31 UTC] [UDP] Unfroze blocked pos (625626,64613,104034) -> detouring
+[2026-12-16 15:58:31 UTC] [UDP] Unfroze blocked pos (625626,63775,104034) -> detouring
+[2026-12-16 15:58:32 UTC] [UDP] Unfroze blocked pos (625626,64613,104034) -> detouring
+[2026-12-16 15:58:32 UTC] [UDP] Unfroze blocked pos (625626,63439,104034) -> detouring
+[2026-12-16 15:58:33 UTC] [UDP] Unfroze blocked pos (625626,63932,104034) -> detouring
+[2026-12-16 15:58:34 UTC] [UDP] Unfroze blocked pos (628094,64613,104866) -> detouring
+[2026-12-16 15:58:35 UTC] [UDP] Unfroze blocked pos (628094,64613,104866) -> detouring
+[2026-12-16 15:58:35 UTC] [UDP] Unfroze blocked pos (628094,64613,104866) -> detouring
+[2026-12-16 15:58:36 UTC] [UDP] Unfroze blocked pos (628094,64613,104866) -> detouring
+[2026-12-16 15:58:37 UTC] [UDP] Unfroze blocked pos (628094,64613,104866) -> detouring
+[2026-12-16 15:58:37 UTC] [UDP] In-Match | t=340s | slot=1 | xyz=(628094,64613,104866) | mode=OBSTACLE_DETOUR | lock=None | ents=8 | zone=(644651,266551) | dmg=0(0) | moves=2370 | s2c=45912 | acks=36
+[2026-12-16 15:58:38 UTC] [UDP] Unfroze blocked pos (628540,64613,102299) -> detouring
+[2026-12-16 15:58:39 UTC] [UDP] Unfroze blocked pos (628540,64613,102299) -> detouring
+[2026-12-16 15:58:39 UTC] [UDP] Unfroze blocked pos (628540,64613,102299) -> detouring
+[2026-12-16 15:58:40 UTC] [UDP] Unfroze blocked pos (628540,64613,102299) -> detouring
+[2026-12-16 15:58:40 UTC] [UDP] Unfroze blocked pos (628540,64613,102299) -> detouring
+[2026-12-16 15:58:42 UTC] [UDP] Unfroze blocked pos (626017,63438,102949) -> detouring
+[2026-12-16 15:58:42 UTC] [UDP] Unfroze blocked pos (626017,64613,102949) -> detouring
+[2026-12-16 15:58:43 UTC] [UDP] Unfroze blocked pos (626017,64613,102949) -> detouring
+[2026-12-16 15:58:43 UTC] [UDP] Unfroze blocked pos (626017,63931,102949) -> detouring
+[2026-12-16 15:58:45 UTC] [UDP] Unfroze blocked pos (625233,63439,105433) -> detouring
+[2026-12-16 15:58:45 UTC] [UDP] Unfroze blocked pos (625233,64613,105433) -> detouring
+[2026-12-16 15:58:46 UTC] [UDP] Unfroze blocked pos (625233,63776,105433) -> detouring
+[2026-12-16 15:58:46 UTC] [UDP] Unfroze blocked pos (625233,64613,105433) -> detouring
+[2026-12-16 15:58:47 UTC] [UDP] In-Match | t=350s | slot=1 | xyz=(625042,64163,105818) | mode=OBSTACLE_DETOUR | lock=None | ents=7 | zone=(644651,266551) | dmg=0(0) | moves=2456 | s2c=47146 | acks=36
+[2026-12-16 15:58:47 UTC] [UDP] Unfroze blocked pos (625233,63440,105433) -> detouring
+[2026-12-16 15:58:48 UTC] [UDP] Unfroze blocked pos (623776,63778,103274) -> detouring
+[2026-12-16 15:58:49 UTC] [UDP] Unfroze blocked pos (623776,64613,103274) -> detouring
+[2026-12-16 15:58:50 UTC] [UDP] Unfroze blocked pos (623776,63778,103274) -> detouring
+[2026-12-16 15:58:50 UTC] [UDP] Unfroze blocked pos (623776,63933,103274) -> detouring
+[2026-12-16 15:58:51 UTC] [UDP] Unfroze blocked pos (623776,63776,103274) -> detouring
+[2026-12-16 15:58:52 UTC] [UDP] Unfroze blocked pos (626100,64613,104449) -> detouring
+[2026-12-16 15:58:53 UTC] [UDP] Unfroze blocked pos (626100,64613,104449) -> detouring
+[2026-12-16 15:58:53 UTC] [UDP] Unfroze blocked pos (626100,64613,104449) -> detouring
+[2026-12-16 15:58:54 UTC] [UDP] Unfroze blocked pos (626100,63033,104449) -> detouring
+[2026-12-16 15:58:55 UTC] [UDP] Unfroze blocked pos (626329,62927,104548) -> detouring
+[2026-12-16 15:58:55 UTC] [UDP] Server resync (4239u) -> turning around obstacle
+[2026-12-16 15:58:56 UTC] [UDP] Unfroze blocked pos (628489,64666,105488) -> detouring
+[2026-12-16 15:58:57 UTC] [UDP] Unfroze blocked pos (628489,64024,105488) -> detouring
+[2026-12-16 15:58:57 UTC] [UDP] In-Match | t=360s | slot=1 | xyz=(628489,64024,105488) | mode=OBSTACLE_DETOUR | lock=None | ents=7 | zone=(644651,266551) | dmg=0(0) | moves=2540 | s2c=48395 | acks=36
+[2026-12-16 15:58:57 UTC] [UDP] Unfroze blocked pos (628489,63574,105488) -> detouring
+[2026-12-16 15:58:58 UTC] [UDP] Unfroze blocked pos (628489,64023,105488) -> detouring
+[2026-12-16 15:58:59 UTC] [UDP] Server resync (4607u) -> turning around obstacle
+[2026-12-16 15:58:59 UTC] [UDP] Unfroze blocked pos (626824,63496,103485) -> detouring
+[2026-12-16 15:59:00 UTC] [UDP] Unfroze blocked pos (626824,64665,103485) -> detouring
+[2026-12-16 15:59:00 UTC] [UDP] Unfroze blocked pos (626824,63498,103485) -> detouring
+[2026-12-16 15:59:01 UTC] [UDP] Unfroze blocked pos (626824,64665,103485) -> detouring
+[2026-12-16 15:59:02 UTC] [UDP] Unfroze blocked pos (624645,63644,102058) -> detouring
+[2026-12-16 15:59:03 UTC] [UDP] Unfroze blocked pos (624645,64664,102058) -> detouring
+[2026-12-16 15:59:03 UTC] [UDP] Unfroze blocked pos (624645,63645,102058) -> detouring
+[2026-12-16 15:59:04 UTC] [UDP] Unfroze blocked pos (624645,63499,102058) -> detouring
+[2026-12-16 15:59:04 UTC] [UDP] Unfroze blocked pos (624645,63643,102058) -> detouring
+[2026-12-16 15:59:06 UTC] [UDP] Unfroze blocked pos (625115,63500,104620) -> detouring
+[2026-12-16 15:59:06 UTC] [UDP] Unfroze blocked pos (625115,63500,104620) -> detouring
+[2026-12-16 15:59:07 UTC] [UDP] In-Match | t=370s | slot=1 | xyz=(625388,63500,105880) | mode=OBSTACLE_DETOUR | lock=None | ents=6 | zone=(644651,266551) | dmg=0(0) | moves=2625 | s2c=49597 | acks=38
+[2026-12-16 15:59:07 UTC] [UDP] Unfroze blocked pos (625115,63500,104620) -> detouring
+[2026-12-16 15:59:07 UTC] [UDP] Unfroze blocked pos (625115,63500,104620) -> detouring
+[2026-12-16 15:59:08 UTC] [UDP] Unfroze blocked pos (625115,63500,104620) -> detouring
+[2026-12-16 15:59:09 UTC] [UDP] Server resync (4137u) -> turning around obstacle
+[2026-12-16 15:59:09 UTC] [UDP] Unfroze blocked pos (626944,63548,106475) -> detouring
+[2026-12-16 15:59:10 UTC] [UDP] Unfroze blocked pos (626944,64026,106475) -> detouring
+[2026-12-16 15:59:10 UTC] [UDP] Unfroze blocked pos (626944,63496,106475) -> detouring
+[2026-12-16 15:59:11 UTC] [UDP] Unfroze blocked pos (626944,63548,106475) -> detouring
+[2026-12-16 15:59:12 UTC] [UDP] Unfroze blocked pos (624785,63496,107932) -> detouring
+[2026-12-16 15:59:13 UTC] [UDP] Unfroze blocked pos (624785,63496,107932) -> detouring
+[2026-12-16 15:59:13 UTC] [UDP] Unfroze blocked pos (624785,63496,107932) -> detouring
+[2026-12-16 15:59:14 UTC] [UDP] Unfroze blocked pos (624785,63496,107932) -> detouring
+[2026-12-16 15:59:15 UTC] [UDP] Unfroze blocked pos (624717,63496,108171) -> detouring
+[2026-12-16 15:59:15 UTC] [UDP] Server resync (4289u) -> turning around obstacle
+[2026-12-16 15:59:16 UTC] [UDP] Unfroze blocked pos (624079,63496,110439) -> detouring
+[2026-12-16 15:59:16 UTC] [UDP] Unfroze blocked pos (624079,63496,110439) -> detouring
+[2026-12-16 15:59:17 UTC] [UDP] In-Match | t=380s | slot=1 | xyz=(624529,63496,111173) | mode=OBSTACLE_DETOUR | lock=None | ents=6 | zone=(644651,266551) | dmg=0(0) | moves=2712 | s2c=50785 | acks=38
+[2026-12-16 15:59:17 UTC] [UDP] Unfroze blocked pos (624079,63496,110439) -> detouring
+[2026-12-16 15:59:18 UTC] [UDP] Unfroze blocked pos (624079,63496,110439) -> detouring
+[2026-12-16 15:59:19 UTC] [UDP] Unfroze blocked pos (625584,62936,112566) -> detouring
+[2026-12-16 15:59:19 UTC] [UDP] Unfroze blocked pos (625584,63499,112566) -> detouring
+[2026-12-16 15:59:20 UTC] [UDP] Unfroze blocked pos (625584,62941,112566) -> detouring
+[2026-12-16 15:59:21 UTC] [UDP] Unfroze blocked pos (625584,63497,112566) -> detouring
+[2026-12-16 15:59:22 UTC] [UDP] Unfroze blocked pos (627221,62934,114136) -> detouring
+[2026-12-16 15:59:23 UTC] [UDP] Unfroze blocked pos (627221,63539,114136) -> detouring
+[2026-12-16 15:59:23 UTC] [UDP] Unfroze blocked pos (627221,62931,114136) -> detouring
+[2026-12-16 15:59:24 UTC] [UDP] Unfroze blocked pos (627221,63536,114136) -> detouring
+[2026-12-16 15:59:24 UTC] [UDP] Unfroze blocked pos (627221,62936,114136) -> detouring
+[2026-12-16 15:59:26 UTC] [UDP] Unfroze blocked pos (629822,63532,114292) -> detouring
+[2026-12-16 15:59:26 UTC] [UDP] Unfroze blocked pos (629822,63489,114292) -> detouring
+[2026-12-16 15:59:27 UTC] [UDP] In-Match | t=390s | slot=1 | xyz=(631112,63489,114262) | mode=OBSTACLE_DETOUR | lock=None | ents=6 | zone=(644651,266551) | dmg=0(0) | moves=2799 | s2c=52059 | acks=38
+[2026-12-16 15:59:27 UTC] [UDP] Unfroze blocked pos (629822,63297,114292) -> detouring
+[2026-12-16 15:59:27 UTC] [UDP] Unfroze blocked pos (629822,62921,114292) -> detouring
+[2026-12-16 15:59:28 UTC] [UDP] Unfroze blocked pos (629822,63531,114292) -> detouring
+[2026-12-16 15:59:29 UTC] [UDP] Unfroze blocked pos (627259,62924,114762) -> detouring
+[2026-12-16 15:59:30 UTC] [UDP] Unfroze blocked pos (627259,63490,114762) -> detouring
+[2026-12-16 15:59:30 UTC] [UDP] Unfroze blocked pos (627259,62935,114762) -> detouring
+[2026-12-16 15:59:31 UTC] [UDP] Unfroze blocked pos (627259,63534,114762) -> detouring
+[2026-12-16 15:59:32 UTC] [UDP] Unfroze blocked pos (627259,62930,114762) -> detouring
+[2026-12-16 15:59:33 UTC] [UDP] Unfroze blocked pos (624737,63498,114112) -> detouring
+[2026-12-16 15:59:34 UTC] [UDP] Unfroze blocked pos (624737,63498,114112) -> detouring
+[2026-12-16 15:59:34 UTC] [UDP] Unfroze blocked pos (624737,62951,114112) -> detouring
+[2026-12-16 15:59:35 UTC] [UDP] Unfroze blocked pos (624737,63501,114112) -> detouring
+[2026-12-16 15:59:35 UTC] [UDP] Unfroze blocked pos (624737,62950,114112) -> detouring
+[2026-12-16 15:59:37 UTC] [UDP] In-Match | t=400s | slot=1 | xyz=(622130,62968,110163) | mode=OBSTACLE_DETOUR | lock=None | ents=6 | zone=(644651,266551) | dmg=0(0) | moves=2885 | s2c=53332 | acks=40
+[2026-12-16 15:59:37 UTC] [UDP] Unfroze blocked pos (623112,62968,111660) -> detouring
+[2026-12-16 15:59:37 UTC] [UDP] Unfroze blocked pos (623112,62968,111660) -> detouring
+[2026-12-16 15:59:38 UTC] [UDP] Unfroze blocked pos (623112,62968,111660) -> detouring
+[2026-12-16 15:59:38 UTC] [UDP] Unfroze blocked pos (623112,62968,111660) -> detouring
+[2026-12-16 15:59:40 UTC] [UDP] Unfroze blocked pos (625501,63548,110621) -> detouring
+[2026-12-16 15:59:40 UTC] [UDP] Unfroze blocked pos (625501,62946,110621) -> detouring
+[2026-12-16 15:59:41 UTC] [UDP] Unfroze blocked pos (625501,63550,110621) -> detouring
+[2026-12-16 15:59:42 UTC] [UDP] Unfroze blocked pos (625501,62953,110621) -> detouring
+[2026-12-16 15:59:42 UTC] [UDP] Unfroze blocked pos (625501,63544,110621) -> detouring
+[2026-12-16 15:59:43 UTC] [UDP] Unfroze blocked pos (623808,62951,112601) -> detouring
+[2026-12-16 15:59:44 UTC] [UDP] Unfroze blocked pos (623808,62951,112601) -> detouring
+[2026-12-16 15:59:45 UTC] [UDP] Unfroze blocked pos (623808,62951,112601) -> detouring
+[2026-12-16 15:59:45 UTC] [UDP] Unfroze blocked pos (623808,62951,112601) -> detouring
+[2026-12-16 15:59:46 UTC] [UDP] Unfroze blocked pos (623691,62142,112820) -> detouring
+[2026-12-16 15:59:46 UTC] [UDP] Server resync (4103u) -> turning around obstacle
+[2026-12-16 15:59:47 UTC] [UDP] In-Match | t=410s | slot=1 | xyz=(622939,62142,115438) | mode=OBSTACLE_DETOUR | lock=None | ents=6 | zone=(644651,266551) | dmg=0(0) | moves=2972 | s2c=54590 | acks=40
+[2026-12-16 15:59:47 UTC] [UDP] Unfroze blocked pos (622739,62142,114602) -> detouring
+[2026-12-16 15:59:48 UTC] [UDP] Unfroze blocked pos (622739,62142,114602) -> detouring
+[2026-12-16 15:59:48 UTC] [UDP] Unfroze blocked pos (622739,62183,114602) -> detouring
+[2026-12-16 15:59:49 UTC] [UDP] Unfroze blocked pos (622739,62183,114602) -> detouring
+[2026-12-16 15:59:50 UTC] [UDP] Unfroze blocked pos (624634,62633,112352) -> detouring
+[2026-12-16 15:59:51 UTC] [UDP] Unfroze blocked pos (624634,62131,112352) -> detouring
+[2026-12-16 15:59:51 UTC] [UDP] Unfroze blocked pos (624634,62131,112352) -> detouring
+[2026-12-16 15:59:52 UTC] [UDP] Unfroze blocked pos (624634,62631,112352) -> detouring
+[2026-12-16 15:59:53 UTC] [UDP] Unfroze blocked pos (626227,62123,113967) -> detouring
+[2026-12-16 15:59:54 UTC] [UDP] Unfroze blocked pos (626227,62123,113967) -> detouring
+[2026-12-16 15:59:55 UTC] [UDP] Unfroze blocked pos (626227,62123,113967) -> detouring
+[2026-12-16 15:59:55 UTC] [UDP] Unfroze blocked pos (626227,62123,113967) -> detouring
+[2026-12-16 15:59:56 UTC] [UDP] Unfroze blocked pos (626227,62123,113967) -> detouring
+[2026-12-16 15:59:57 UTC] [UDP] In-Match | t=420s | slot=1 | xyz=(629235,62628,115639) | mode=OBSTACLE_DETOUR | lock=None | ents=7 | zone=(644651,266551) | dmg=0(0) | moves=3058 | s2c=55846 | acks=40
+[2026-12-16 15:59:57 UTC] [UDP] Unfroze blocked pos (628496,63304,115245) -> detouring
+[2026-12-16 15:59:58 UTC] [UDP] Unfroze blocked pos (628496,62629,115245) -> detouring
+[2026-12-16 15:59:58 UTC] [UDP] Unfroze blocked pos (628496,63304,115245) -> detouring
+[2026-12-16 15:59:59 UTC] [UDP] Unfroze blocked pos (628496,62107,115245) -> detouring
+[2026-12-16 15:59:59 UTC] [UDP] Unfroze blocked pos (628534,62107,115314) -> detouring
+[2026-12-16 16:00:00 UTC] [UDP] Unfroze blocked pos (628891,62107,115315) -> detouring
+[2026-12-16 16:00:01 UTC] [UDP] Unfroze blocked pos (628891,62107,115315) -> detouring
+[2026-12-16 16:00:01 UTC] [UDP] Unfroze blocked pos (628891,63306,115315) -> detouring
+[2026-12-16 16:00:02 UTC] [UDP] Unfroze blocked pos (628891,62115,115315) -> detouring
+[2026-12-16 16:00:02 UTC] [UDP] Unfroze blocked pos (628891,63306,115315) -> detouring
+[2026-12-16 16:00:04 UTC] [UDP] Unfroze blocked pos (630867,63303,115489) -> detouring
+[2026-12-16 16:00:04 UTC] [UDP] Unfroze blocked pos (630867,63303,115489) -> detouring
+[2026-12-16 16:00:05 UTC] [UDP] Unfroze blocked pos (630867,62104,115489) -> detouring
+[2026-12-16 16:00:05 UTC] [UDP] Unfroze blocked pos (630867,63299,115489) -> detouring
+[2026-12-16 16:00:06 UTC] [UDP] Unfroze blocked pos (630867,62625,115489) -> detouring
+[2026-12-16 16:00:07 UTC] [UDP] In-Match | t=430s | slot=1 | xyz=(633405,63301,115039) | mode=OBSTACLE_DETOUR | lock=None | ents=7 | zone=(644651,266551) | dmg=0(0) | moves=3143 | s2c=57135 | acks=42
+[2026-12-16 16:00:07 UTC] [UDP] Unfroze blocked pos (633429,63837,115019) -> detouring
+[2026-12-16 16:00:08 UTC] [UDP] Unfroze blocked pos (633429,63294,115019) -> detouring
+[2026-12-16 16:00:08 UTC] [UDP] Unfroze blocked pos (633429,63837,115019) -> detouring
+[2026-12-16 16:00:09 UTC] [UDP] Unfroze blocked pos (633429,63294,115019) -> detouring
+[2026-12-16 16:00:10 UTC] [UDP] Unfroze blocked pos (633429,63837,115019) -> detouring
+[2026-12-16 16:00:11 UTC] [UDP] Unfroze blocked pos (630882,62175,115565) -> detouring
+[2026-12-16 16:00:11 UTC] [UDP] Unfroze blocked pos (630882,63300,115565) -> detouring
+[2026-12-16 16:00:12 UTC] [UDP] Unfroze blocked pos (630882,62177,115565) -> detouring
+[2026-12-16 16:00:13 UTC] [UDP] Unfroze blocked pos (630882,63300,115565) -> detouring
+[2026-12-16 16:00:13 UTC] [UDP] Unfroze blocked pos (630882,63300,115565) -> detouring
+[2026-12-16 16:00:14 UTC] [UDP] Server resync (4354u) -> turning around obstacle
+[2026-12-16 16:00:15 UTC] [UDP] Unfroze blocked pos (630712,63303,116489) -> detouring
+[2026-12-16 16:00:16 UTC] [UDP] Unfroze blocked pos (630712,62103,116489) -> detouring
+[2026-12-16 16:00:16 UTC] [UDP] Unfroze blocked pos (630712,62619,116489) -> detouring
+[2026-12-16 16:00:17 UTC] [UDP] Unfroze blocked pos (630712,62169,116489) -> detouring
+[2026-12-16 16:00:17 UTC] [UDP] In-Match | t=440s | slot=1 | xyz=(630712,62169,116489) | mode=OBSTACLE_DETOUR | lock=None | ents=7 | zone=(644651,266551) | dmg=0(0) | moves=3229 | s2c=58402 | acks=42
+[2026-12-16 16:00:18 UTC] [UDP] Unfroze blocked pos (631183,62090,119051) -> detouring
+[2026-12-16 16:00:19 UTC] [UDP] Unfroze blocked pos (631183,63301,119051) -> detouring
+[2026-12-16 16:00:19 UTC] [UDP] Unfroze blocked pos (631183,62098,119051) -> detouring
+[2026-12-16 16:00:20 UTC] [UDP] Unfroze blocked pos (631183,63301,119051) -> detouring
+[2026-12-16 16:00:21 UTC] [UDP] Unfroze blocked pos (631936,62088,121545) -> detouring
+[2026-12-16 16:00:22 UTC] [UDP] Unfroze blocked pos (631936,62088,121545) -> detouring
+[2026-12-16 16:00:22 UTC] [UDP] Unfroze blocked pos (631936,63296,121545) -> detouring
+[2026-12-16 16:00:23 UTC] [UDP] Unfroze blocked pos (631936,62090,121545) -> detouring
+[2026-12-16 16:00:24 UTC] [UDP] Unfroze blocked pos (634314,63296,119813) -> detouring
+[2026-12-16 16:00:25 UTC] [UDP] Unfroze blocked pos (634314,63296,119813) -> detouring
+[2026-12-16 16:00:26 UTC] [UDP] Unfroze blocked pos (634314,63296,119813) -> detouring
+[2026-12-16 16:00:26 UTC] [UDP] Unfroze blocked pos (634314,63296,119813) -> detouring
+[2026-12-16 16:00:27 UTC] [UDP] In-Match | t=450s | slot=1 | xyz=(636464,63296,119818) | mode=OBSTACLE_DETOUR | lock=None | ents=7 | zone=(617467,220853) | dmg=0(0) | moves=3314 | s2c=59687 | acks=42
+[2026-12-16 16:00:27 UTC] [UDP] Unfroze blocked pos (634314,63296,119813) -> detouring
+[2026-12-16 16:00:28 UTC] [UDP] Unfroze blocked pos (633004,63296,117961) -> detouring
+[2026-12-16 16:00:29 UTC] [UDP] Unfroze blocked pos (633004,62616,117961) -> detouring
+[2026-12-16 16:00:29 UTC] [UDP] Unfroze blocked pos (633004,63296,117961) -> detouring
+[2026-12-16 16:00:30 UTC] [UDP] Unfroze blocked pos (633004,63296,117961) -> detouring
+[2026-12-16 16:00:31 UTC] [UDP] Unfroze blocked pos (633148,63296,117758) -> detouring
+[2026-12-16 16:00:31 UTC] [UDP] Server resync (4503u) -> turning around obstacle
+[2026-12-16 16:00:32 UTC] [UDP] Unfroze blocked pos (634702,64688,115560) -> detouring
+[2026-12-16 16:00:32 UTC] [UDP] Unfroze blocked pos (634702,63289,115560) -> detouring
+[2026-12-16 16:00:33 UTC] [UDP] Unfroze blocked pos (634702,63289,115560) -> detouring
+[2026-12-16 16:00:34 UTC] [UDP] Unfroze blocked pos (634702,64688,115560) -> detouring
+[2026-12-16 16:00:35 UTC] [UDP] Unfroze blocked pos (634990,63289,118149) -> detouring
+[2026-12-16 16:00:36 UTC] [UDP] Unfroze blocked pos (634990,63289,118149) -> detouring
+[2026-12-16 16:00:36 UTC] [UDP] Unfroze blocked pos (634990,63289,118149) -> detouring
+[2026-12-16 16:00:37 UTC] [UDP] Unfroze blocked pos (634990,64688,118149) -> detouring
+[2026-12-16 16:00:37 UTC] [UDP] In-Match | t=460s | slot=1 | xyz=(634990,64688,118149) | mode=OBSTACLE_DETOUR | lock=None | ents=7 | zone=(642760,175331) | dmg=0(0) | moves=3398 | s2c=60926 | acks=44
+[2026-12-16 16:00:38 UTC] [UDP] Unfroze blocked pos (635616,63288,120677) -> detouring
+[2026-12-16 16:00:39 UTC] [UDP] Unfroze blocked pos (635616,63288,120677) -> detouring
+[2026-12-16 16:00:39 UTC] [UDP] Unfroze blocked pos (635616,63288,120677) -> detouring
+[2026-12-16 16:00:40 UTC] [UDP] Unfroze blocked pos (635616,63288,120677) -> detouring
+[2026-12-16 16:00:41 UTC] [UDP] Unfroze blocked pos (638195,64688,121042) -> detouring
+[2026-12-16 16:00:42 UTC] [UDP] Unfroze blocked pos (638195,63281,121042) -> detouring
+[2026-12-16 16:00:42 UTC] [UDP] Unfroze blocked pos (638195,64688,121042) -> detouring
+[2026-12-16 16:00:43 UTC] [UDP] Unfroze blocked pos (638195,63283,121042) -> detouring
+[2026-12-16 16:00:44 UTC] [UDP] Unfroze blocked pos (638195,64688,121042) -> detouring
+[2026-12-16 16:00:45 UTC] [UDP] Unfroze blocked pos (637907,63278,123631) -> detouring
+[2026-12-16 16:00:46 UTC] [UDP] Unfroze blocked pos (637907,63278,123631) -> detouring
+[2026-12-16 16:00:46 UTC] [UDP] Unfroze blocked pos (637907,63278,123631) -> detouring
+[2026-12-16 16:00:47 UTC] [UDP] In-Match | t=470s | slot=1 | xyz=(639515,64688,121609) | mode=OBSTACLE_DETOUR | lock=None | ents=7 | zone=(642760,175331) | dmg=0(0) | moves=3486 | s2c=62254 | acks=44
+[2026-12-16 16:00:47 UTC] [UDP] Unfroze blocked pos (637907,64688,123631) -> detouring
+[2026-12-16 16:00:47 UTC] [UDP] Unfroze blocked pos (637907,63273,123631) -> detouring
+[2026-12-16 16:00:49 UTC] [UDP] Unfroze blocked pos (635423,62608,122846) -> detouring
+[2026-12-16 16:00:49 UTC] [UDP] Unfroze blocked pos (635423,63286,122846) -> detouring
+[2026-12-16 16:00:50 UTC] [UDP] Unfroze blocked pos (635423,63286,122846) -> detouring
+[2026-12-16 16:00:51 UTC] [UDP] Unfroze blocked pos (635423,63286,122846) -> detouring
+[2026-12-16 16:00:52 UTC] [UDP] Unfroze blocked pos (633162,62081,122666) -> detouring
+[2026-12-16 16:00:53 UTC] [UDP] Unfroze blocked pos (633162,63289,122666) -> detouring
+[2026-12-16 16:00:53 UTC] [UDP] Unfroze blocked pos (633162,63296,122666) -> detouring
+[2026-12-16 16:00:54 UTC] [UDP] Unfroze blocked pos (633162,63554,122666) -> detouring
+[2026-12-16 16:00:54 UTC] [UDP] Unfroze blocked pos (633409,64688,122695) -> detouring
+[2026-12-16 16:00:55 UTC] [UDP] Server resync (4670u) -> turning around obstacle
+[2026-12-16 16:00:56 UTC] [UDP] Unfroze blocked pos (636082,64905,123020) -> detouring
+[2026-12-16 16:00:56 UTC] [UDP] Unfroze blocked pos (636082,64905,123020) -> detouring
+[2026-12-16 16:00:57 UTC] [UDP] Unfroze blocked pos (636082,64905,123020) -> detouring
+[2026-12-16 16:00:57 UTC] [UDP] In-Match | t=480s | slot=1 | xyz=(636385,64905,122715) | mode=OBSTACLE_DETOUR | lock=None | ents=8 | zone=(642760,175331) | dmg=0(0) | moves=3571 | s2c=63524 | acks=44
+[2026-12-16 16:00:57 UTC] [UDP] Unfroze blocked pos (636082,64905,123020) -> detouring
+[2026-12-16 16:00:59 UTC] [UDP] Unfroze blocked pos (637121,64905,125408) -> detouring
+[2026-12-16 16:00:59 UTC] [UDP] Unfroze blocked pos (637121,64905,125408) -> detouring
+[2026-12-16 16:01:00 UTC] [UDP] Unfroze blocked pos (637121,64905,125408) -> detouring
+[2026-12-16 16:01:00 UTC] [UDP] Unfroze blocked pos (637121,64905,125408) -> detouring
+[2026-12-16 16:01:02 UTC] [UDP] Unfroze blocked pos (636235,64905,127858) -> detouring
+[2026-12-16 16:01:02 UTC] [UDP] Unfroze blocked pos (636235,64905,127858) -> detouring
+[2026-12-16 16:01:03 UTC] [UDP] Unfroze blocked pos (636235,64905,127858) -> detouring
+[2026-12-16 16:01:04 UTC] [UDP] Unfroze blocked pos (636235,64905,127858) -> detouring
+[2026-12-16 16:01:04 UTC] [UDP] Unfroze blocked pos (636235,64905,127858) -> detouring
+[2026-12-16 16:01:05 UTC] [UDP] Unfroze blocked pos (633884,64905,128981) -> detouring
+[2026-12-16 16:01:06 UTC] [UDP] Unfroze blocked pos (633884,64905,128981) -> detouring
+[2026-12-16 16:01:07 UTC] [UDP] Unfroze blocked pos (633884,64905,128981) -> detouring
+[2026-12-16 16:01:07 UTC] [UDP] In-Match | t=490s | slot=1 | xyz=(634744,64905,128947) | mode=OBSTACLE_DETOUR | lock=None | ents=8 | zone=(639971,180127) | dmg=0(0) | moves=3657 | s2c=64754 | acks=46
+[2026-12-16 16:01:07 UTC] [UDP] Unfroze blocked pos (633884,64905,128981) -> detouring
+[2026-12-16 16:01:08 UTC] [UDP] Unfroze blocked pos (633884,64905,128981) -> detouring
+[2026-12-16 16:01:09 UTC] [UDP] Unfroze blocked pos (636249,64905,130073) -> detouring
+[2026-12-16 16:01:10 UTC] [UDP] Unfroze blocked pos (636249,64905,130073) -> detouring
+[2026-12-16 16:01:10 UTC] [UDP] Unfroze blocked pos (636249,64905,130073) -> detouring
+[2026-12-16 16:01:11 UTC] [UDP] Unfroze blocked pos (636249,64905,130073) -> detouring
+[2026-12-16 16:01:11 UTC] [UDP] Unfroze blocked pos (636249,62655,130073) -> detouring
+[2026-12-16 16:01:13 UTC] [UDP] Unfroze blocked pos (634246,60950,131738) -> detouring
+[2026-12-16 16:01:13 UTC] [UDP] Unfroze blocked pos (634246,62561,131738) -> detouring
+[2026-12-16 16:01:14 UTC] [UDP] Unfroze blocked pos (634246,62122,131738) -> detouring
+[2026-12-16 16:01:14 UTC] [UDP] Unfroze blocked pos (634246,62270,131738) -> detouring
+[2026-12-16 16:01:15 UTC] [UDP] Unfroze blocked pos (634246,63033,131738) -> detouring
+[2026-12-16 16:01:15 UTC] [UDP] Server resync (4169u) -> turning around obstacle
+[2026-12-16 16:01:16 UTC] [UDP] Unfroze blocked pos (635911,63031,129734) -> detouring
+[2026-12-16 16:01:16 UTC] [UDP] Unfroze blocked pos (635911,62256,129734) -> detouring
+[2026-12-16 16:01:17 UTC] [UDP] In-Match | t=500s | slot=1 | xyz=(637523,63029,129130) | mode=OBSTACLE_DETOUR | lock=None | ents=8 | zone=(650557,180303) | dmg=0(0) | moves=3743 | s2c=66015 | acks=46
+[2026-12-16 16:01:17 UTC] [UDP] Unfroze blocked pos (635911,63029,129734) -> detouring
+[2026-12-16 16:01:18 UTC] [UDP] Unfroze blocked pos (635911,62251,129734) -> detouring
+[2026-12-16 16:01:18 UTC] [UDP] Unfroze blocked pos (635911,63029,129734) -> detouring
+[2026-12-16 16:01:19 UTC] [UDP] Unfroze blocked pos (635237,62251,132250) -> detouring
+[2026-12-16 16:01:20 UTC] [UDP] Unfroze blocked pos (635237,63033,132250) -> detouring
+[2026-12-16 16:01:21 UTC] [UDP] Unfroze blocked pos (635237,62263,132250) -> detouring
+[2026-12-16 16:01:21 UTC] [UDP] Unfroze blocked pos (635237,62263,132250) -> detouring
+[2026-12-16 16:01:22 UTC] [UDP] Unfroze blocked pos (635237,62263,132250) -> detouring
+[2026-12-16 16:01:23 UTC] [UDP] Unfroze blocked pos (637837,63033,132094) -> detouring
+[2026-12-16 16:01:24 UTC] [UDP] Unfroze blocked pos (637837,62255,132094) -> detouring
+[2026-12-16 16:01:24 UTC] [UDP] Unfroze blocked pos (637837,63921,132094) -> detouring
+[2026-12-16 16:01:25 UTC] [UDP] Unfroze blocked pos (637837,63027,132094) -> detouring
+[2026-12-16 16:01:26 UTC] [UDP] Unfroze blocked pos (638778,63927,129665) -> detouring
+[2026-12-16 16:01:27 UTC] [UDP] Unfroze blocked pos (638778,63027,129665) -> detouring
+[2026-12-16 16:01:27 UTC] [UDP] In-Match | t=510s | slot=1 | xyz=(639194,63027,129557) | mode=OBSTACLE_DETOUR | lock=None | ents=8 | zone=(650557,180303) | dmg=0(0) | moves=3828 | s2c=67298 | acks=46
+[2026-12-16 16:01:27 UTC] [UDP] Unfroze blocked pos (638778,63927,129665) -> detouring
+[2026-12-16 16:01:28 UTC] [UDP] Unfroze blocked pos (638778,63027,129665) -> detouring
+[2026-12-16 16:01:29 UTC] [UDP] Unfroze blocked pos (638778,63927,129665) -> detouring
+[2026-12-16 16:01:30 UTC] [UDP] Unfroze blocked pos (636480,62254,130892) -> detouring
+[2026-12-16 16:01:30 UTC] [UDP] Unfroze blocked pos (636480,63027,130892) -> detouring
+[2026-12-16 16:01:31 UTC] [UDP] Unfroze blocked pos (636480,62254,130892) -> detouring
+[2026-12-16 16:01:32 UTC] [UDP] Unfroze blocked pos (636480,63027,130892) -> detouring
+[2026-12-16 16:01:32 UTC] [UDP] Unfroze blocked pos (636480,62254,130892) -> detouring
+[2026-12-16 16:01:34 UTC] [UDP] Unfroze blocked pos (639037,63927,130397) -> detouring
+[2026-12-16 16:01:34 UTC] [UDP] Unfroze blocked pos (639037,63027,130397) -> detouring
+[2026-12-16 16:01:35 UTC] [UDP] Unfroze blocked pos (639037,63927,130397) -> detouring
+[2026-12-16 16:01:35 UTC] [UDP] Unfroze blocked pos (639037,63027,130397) -> detouring
+[2026-12-16 16:01:37 UTC] [UDP] Unfroze blocked pos (637221,62254,132264) -> detouring
+[2026-12-16 16:01:37 UTC] [UDP] In-Match | t=520s | slot=1 | xyz=(638045,63025,132508) | mode=OBSTACLE_DETOUR | lock=None | ents=7 | zone=(650557,180303) | dmg=0(0) | moves=3915 | s2c=68539 | acks=48
+[2026-12-16 16:01:37 UTC] [UDP] Unfroze blocked pos (637221,63025,132264) -> detouring
+[2026-12-16 16:01:38 UTC] [UDP] Unfroze blocked pos (637221,62254,132264) -> detouring
+[2026-12-16 16:01:38 UTC] [UDP] Unfroze blocked pos (637221,63026,132264) -> detouring
+[2026-12-16 16:01:39 UTC] [UDP] Unfroze blocked pos (637221,62254,132264) -> detouring
+[2026-12-16 16:01:40 UTC] [UDP] Unfroze blocked pos (639306,63925,133827) -> detouring
+[2026-12-16 16:01:41 UTC] [UDP] Unfroze blocked pos (639306,63925,133827) -> detouring
+[2026-12-16 16:01:41 UTC] [UDP] Unfroze blocked pos (639306,63025,133827) -> detouring
+[2026-12-16 16:01:42 UTC] [UDP] Unfroze blocked pos (639306,63925,133827) -> detouring
+[2026-12-16 16:01:43 UTC] [UDP] Unfroze blocked pos (637503,63025,131947) -> detouring
+[2026-12-16 16:01:44 UTC] [UDP] Unfroze blocked pos (637503,63925,131947) -> detouring
+[2026-12-16 16:01:45 UTC] [UDP] Unfroze blocked pos (637503,62579,131947) -> detouring
+[2026-12-16 16:01:45 UTC] [UDP] Unfroze blocked pos (637503,63024,131947) -> detouring
+[2026-12-16 16:01:46 UTC] [UDP] Unfroze blocked pos (637503,62255,131947) -> detouring
+[2026-12-16 16:01:47 UTC] [UDP] In-Match | t=530s | slot=1 | xyz=(639495,63923,129139) | mode=OBSTACLE_DETOUR | lock=None | ents=6 | zone=(650557,180303) | dmg=0(0) | moves=4003 | s2c=69721 | acks=48
+[2026-12-16 16:01:47 UTC] [UDP] Unfroze blocked pos (639007,63923,129820) -> detouring
+[2026-12-16 16:01:48 UTC] [UDP] Unfroze blocked pos (639007,63923,129820) -> detouring
+[2026-12-16 16:01:49 UTC] [UDP] Unfroze blocked pos (639007,63023,129820) -> detouring
+[2026-12-16 16:01:49 UTC] [UDP] Unfroze blocked pos (639007,63923,129820) -> detouring
+[2026-12-16 16:01:51 UTC] [UDP] Unfroze blocked pos (636667,62257,130964) -> detouring
+[2026-12-16 16:01:51 UTC] [UDP] Unfroze blocked pos (636667,63027,130964) -> detouring
+[2026-12-16 16:01:52 UTC] [UDP] Unfroze blocked pos (636667,62257,130964) -> detouring
+[2026-12-16 16:01:52 UTC] [UDP] Unfroze blocked pos (636667,63028,130964) -> detouring
+[2026-12-16 16:01:53 UTC] [UDP] Unfroze blocked pos (636667,62256,130964) -> detouring
+[2026-12-16 16:01:54 UTC] [UDP] Unfroze blocked pos (636042,63029,128435) -> detouring
+[2026-12-16 16:01:55 UTC] [UDP] Unfroze blocked pos (636042,62252,128435) -> detouring
+[2026-12-16 16:01:55 UTC] [UDP] Unfroze blocked pos (636042,63026,128435) -> detouring
+[2026-12-16 16:01:56 UTC] [UDP] Unfroze blocked pos (636042,62252,128435) -> detouring
+[2026-12-16 16:01:57 UTC] [UDP] Unfroze blocked pos (636042,63026,128435) -> detouring
+[2026-12-16 16:01:57 UTC] [UDP] In-Match | t=540s | slot=1 | xyz=(634642,62249,127439) | mode=OBSTACLE_DETOUR | lock=None | ents=6 | zone=(650557,180303) | dmg=0(0) | moves=4092 | s2c=70948 | acks=48
+[2026-12-16 16:01:58 UTC] [UDP] Unfroze blocked pos (633924,62249,126919) -> detouring
+[2026-12-16 16:01:58 UTC] [UDP] Unfroze blocked pos (633924,63028,126919) -> detouring
+[2026-12-16 16:01:59 UTC] [UDP] Unfroze blocked pos (633924,62259,126919) -> detouring
+[2026-12-16 16:02:00 UTC] [UDP] Unfroze blocked pos (633924,62259,126919) -> detouring
+[2026-12-16 16:02:01 UTC] [UDP] Unfroze blocked pos (633310,62259,129102) -> detouring
+[2026-12-16 16:02:02 UTC] [UDP] Unfroze blocked pos (633310,63032,129102) -> detouring
+[2026-12-16 16:02:02 UTC] [UDP] Unfroze blocked pos (633310,62271,129102) -> detouring
+[2026-12-16 16:02:03 UTC] [UDP] Unfroze blocked pos (633310,63033,129102) -> detouring
+[2026-12-16 16:02:04 UTC] [UDP] Unfroze blocked pos (631534,61627,131008) -> detouring
+[2026-12-16 16:02:05 UTC] [UDP] Unfroze blocked pos (631534,62289,131008) -> detouring
+[2026-12-16 16:02:05 UTC] [UDP] Unfroze blocked pos (631534,62044,131008) -> detouring
+[2026-12-16 16:02:06 UTC] [UDP] Unfroze blocked pos (631534,62290,131008) -> detouring
+[2026-12-16 16:02:07 UTC] [UDP] Unfroze blocked pos (631534,62290,131008) -> detouring
+[2026-12-16 16:02:07 UTC] [UDP] In-Match | t=550s | slot=1 | xyz=(631600,61624,132295) | mode=OBSTACLE_DETOUR | lock=None | ents=5 | zone=(767393,307639) | dmg=0(0) | moves=4175 | s2c=72129 | acks=50
+[2026-12-16 16:02:08 UTC] [UDP] Unfroze blocked pos (631664,61624,133610) -> detouring
+[2026-12-16 16:02:09 UTC] [UDP] Unfroze blocked pos (631664,62048,133610) -> detouring
+[2026-12-16 16:02:09 UTC] [UDP] Unfroze blocked pos (631664,62289,133610) -> detouring
+[2026-12-16 16:02:10 UTC] [UDP] Unfroze blocked pos (631664,61628,133610) -> detouring
+[2026-12-16 16:02:11 UTC] [UDP] Unfroze blocked pos (629377,61108,134857) -> detouring
+[2026-12-16 16:02:12 UTC] [UDP] Unfroze blocked pos (629377,61665,134857) -> detouring
+[2026-12-16 16:02:12 UTC] [UDP] Unfroze blocked pos (629377,61665,134857) -> detouring
+[2026-12-16 16:02:13 UTC] [UDP] Unfroze blocked pos (629377,61665,134857) -> detouring
+[2026-12-16 16:02:14 UTC] [UDP] Unfroze blocked pos (629377,61102,134857) -> detouring
+[2026-12-16 16:02:15 UTC] [UDP] Unfroze blocked pos (630573,61624,132543) -> detouring
+[2026-12-16 16:02:15 UTC] [UDP] Unfroze blocked pos (630573,61624,132543) -> detouring
+[2026-12-16 16:02:16 UTC] [UDP] Unfroze blocked pos (630573,62047,132543) -> detouring
+[2026-12-16 16:02:16 UTC] [UDP] Unfroze blocked pos (630573,62289,132543) -> detouring
+[2026-12-16 16:02:17 UTC] [UDP] In-Match | t=560s | slot=1 | xyz=(630598,61646,134693) | mode=OBSTACLE_DETOUR | lock=None | ents=6 | zone=(770253,283454) | dmg=0(0) | moves=4264 | s2c=73372 | acks=50
+[2026-12-16 16:02:17 UTC] [UDP] Unfroze blocked pos (630573,61646,132543) -> detouring
+[2026-12-16 16:02:18 UTC] [UDP] Unfroze blocked pos (632871,62290,131316) -> detouring
+[2026-12-16 16:02:19 UTC] [UDP] Unfroze blocked pos (632871,61840,131316) -> detouring
+[2026-12-16 16:02:20 UTC] [UDP] Unfroze blocked pos (632871,62278,131316) -> detouring
+[2026-12-16 16:02:20 UTC] [UDP] Unfroze blocked pos (632871,62278,131316) -> detouring
+[2026-12-16 16:02:22 UTC] [UDP] Unfroze blocked pos (631511,62040,129094) -> detouring
+[2026-12-16 16:02:22 UTC] [UDP] Unfroze blocked pos (631511,61617,129094) -> detouring
+[2026-12-16 16:02:23 UTC] [UDP] Unfroze blocked pos (631511,62043,129094) -> detouring
+[2026-12-16 16:02:23 UTC] [UDP] Unfroze blocked pos (631511,62285,129094) -> detouring
+[2026-12-16 16:02:25 UTC] [UDP] Unfroze blocked pos (628936,62088,128704) -> detouring
+[2026-12-16 16:02:25 UTC] [UDP] Unfroze blocked pos (628936,61643,128704) -> detouring
+[2026-12-16 16:02:26 UTC] [UDP] Unfroze blocked pos (628936,62056,128704) -> detouring
+[2026-12-16 16:02:27 UTC] [UDP] Unfroze blocked pos (628936,62056,128704) -> detouring
+[2026-12-16 16:02:27 UTC] [UDP] In-Match | t=570s | slot=1 | xyz=(630284,62056,127636) | mode=OBSTACLE_DETOUR | lock=None | ents=7 | zone=(751297,275843) | dmg=0(0) | moves=4350 | s2c=74599 | acks=50
+[2026-12-16 16:02:27 UTC] [UDP] Unfroze blocked pos (628936,62056,128704) -> detouring
+[2026-12-16 16:02:28 UTC] [UDP] Unfroze blocked pos (626394,62100,129274) -> detouring
+[2026-12-16 16:02:29 UTC] [UDP] Unfroze blocked pos (626394,62100,129274) -> detouring
+[2026-12-16 16:02:30 UTC] [UDP] Unfroze blocked pos (626394,62100,129274) -> detouring
+[2026-12-16 16:02:30 UTC] [UDP] Unfroze blocked pos (626394,62100,129274) -> detouring
+[2026-12-16 16:02:31 UTC] [UDP] Unfroze blocked pos (626638,62100,129224) -> detouring
+[2026-12-16 16:02:32 UTC] [UDP] Server resync (4802u) -> turning around obstacle
+[2026-12-16 16:02:32 UTC] [UDP] Unfroze blocked pos (628946,62053,128753) -> detouring
+[2026-12-16 16:02:33 UTC] [UDP] Unfroze blocked pos (628946,62053,128753) -> detouring
+[2026-12-16 16:02:33 UTC] [UDP] Unfroze blocked pos (628946,61613,128753) -> detouring
+[2026-12-16 16:02:34 UTC] [UDP] Unfroze blocked pos (628946,62062,128753) -> detouring
+[2026-12-16 16:02:35 UTC] [UDP] Unfroze blocked pos (629875,62682,128549) -> detouring
+[2026-12-16 16:02:35 UTC] [UDP] Unfroze blocked pos (629875,62057,128549) -> detouring
+[2026-12-16 16:02:42 UTC] [DC] MESSAGE_CONTENT intent (4014) disabled in Developer Portal; falling back to Buttons/Slash Commands/DM mode.
+[2026-12-16 16:02:42 UTC] [DC] Gateway reconnect in 2.0s (Discord Gateway closed connection (code=4014 Disallowed intent(s).))
+[2026-12-16 16:02:45 UTC] [DC] Discord Bot @lv_bot started! Admin ID=940166114896404541
+[2026-12-16 16:03:00 UTC] [DC] Created Guest Account (1/1): UID=8577884423 ID=19453348841 Nick=NOf7409b2126
+[2026-12-16 16:03:09 UTC] [DC] Starting FF bot UID=8577884423 mode=br ...
+[2026-12-16 16:03:13 UTC] Bot ONLINE | UID=19453348841 | TEAM_CODE=0535393 | Auto-Start=ON (Battle Royale (Bermuda)) — join via Team Code!
+[2026-12-16 16:03:15 UTC] [AUTO-START] Squad ready (1 players)! Starting Battle Royale (Bermuda) WITH SQUAD (0x0519 sub=72 -> sub=9) ...
+[2026-12-16 16:03:15 UTC] SQUAD_MATCH_ACK [sub=10] Members (1): NOf7409b2126 (Lv.50)
+[2026-12-16 16:03:26 UTC] SQUAD_MATCH_ACK [sub=10] Members (1): NOf7409b2126 (Lv.50)
+[2026-12-16 16:03:26 UTC] [MATCH] Squad entered matchmaking queue! (m=0103161d/s=1/q=1) Waiting for MATCH_FOUND ...
+[2026-12-16 16:03:28 UTC] [MATCH FOUND] id=2133231546166554624 | udp=162.128.249.177:10016 | mask=01243 | mates=[]
+[2026-12-16 16:03:29 UTC] [UDP] Connecting 162.128.249.177:10016 | match_id=2133231546166554624 | mask=01243
+[2026-12-16 16:03:29 UTC] [UDP] HELLO accepted -> sending MATCH_PROCESS & MATCH_LOADING ...
+[2026-12-16 16:03:29 UTC] [UDP] Match active! Waiting for server spawn slot_id, then moving @ 10Hz.
+[2026-12-16 16:03:39 UTC] [UDP] In-Match | t=10s | slot=None | xyz=(0,15000,0) | mode=WAIT_SPAWN | lock=None | ents=29 | zone=(0,0) | dmg=0(0) | moves=0 | s2c=1451 | acks=11
+[2026-12-16 16:03:49 UTC] [UDP] In-Match | t=20s | slot=None | xyz=(0,15000,0) | mode=WAIT_SPAWN | lock=None | ents=29 | zone=(0,0) | dmg=0(0) | moves=0 | s2c=2783 | acks=13
+[2026-12-16 16:03:59 UTC] [UDP] In-Match | t=30s | slot=None | xyz=(0,15000,0) | mode=WAIT_SPAWN | lock=None | ents=30 | zone=(0,0) | dmg=0(0) | moves=0 | s2c=4122 | acks=14
+[2026-12-16 16:04:09 UTC] [UDP] In-Match | t=40s | slot=None | xyz=(0,15000,0) | mode=WAIT_SPAWN | lock=None | ents=30 | zone=(0,0) | dmg=0(0) | moves=0 | s2c=5451 | acks=16
+[2026-12-16 16:04:14 UTC] [UDP] Spawn synced: slot=1 signed_pos=(444373, 350000, 1139292)
+[2026-12-16 16:04:14 UTC] [UDP] Plane ride started at xyz=(444373,350000,1139292)
+[2026-12-16 16:04:19 UTC] [UDP] In-Match | t=50s | slot=1 | xyz=(456380,350000,967584) | mode=PLANE_RIDE | lock=None | ents=28 | zone=(0,0) | dmg=0(0) | moves=0 | s2c=7015 | acks=16
+[2026-12-16 16:04:25 UTC] [UDP] Jumping from plane! grounded_refs=0
+[2026-12-16 16:04:27 UTC] [UDP] Re-synced to plane xyz=(474284,341727,768887)
+[2026-12-16 16:04:29 UTC] [UDP] In-Match | t=60s | slot=1 | xyz=(476467,319191,737670) | mode=PLANE_RIDE | lock=None | ents=11 | zone=(0,0) | dmg=0(0) | moves=19 | s2c=8105 | acks=16
+[2026-12-16 16:04:32 UTC] [UDP] Jumping from plane! grounded_refs=0
+[2026-12-16 16:04:39 UTC] [UDP] In-Match | t=70s | slot=1 | xyz=(409291,199423,492380) | mode=SKYDIVING | lock=None | ents=19 | zone=(0,0) | dmg=0(0) | moves=81 | s2c=9230 | acks=18
+[2026-12-16 16:04:49 UTC] [UDP] In-Match | t=80s | slot=1 | xyz=(328035,82463,549149) | mode=SKYDIVING | lock=None | ents=14 | zone=(0,0) | dmg=0(0) | moves=167 | s2c=10386 | acks=18
+[2026-12-16 16:04:50 UTC] [UDP] Server landed sync: xyz=(338945,63883,566734)
+[2026-12-16 16:04:51 UTC] [UDP] Server resync (4961u) -> turning around obstacle
+[2026-12-16 16:04:51 UTC] [UDP] Server resync (5184u) -> turning around obstacle
+[2026-12-16 16:04:52 UTC] [UDP] Server resync (4143u) -> turning around obstacle
+[2026-12-16 16:04:52 UTC] [UDP] Server resync (6247u) -> turning around obstacle
+[2026-12-16 16:04:53 UTC] [UDP] Server resync (5377u) -> turning around obstacle
+[2026-12-16 16:04:53 UTC] [UDP] Server resync (6977u) -> turning around obstacle
+[2026-12-16 16:04:55 UTC] [UDP] Unfroze blocked pos (367080,11915,568361) -> detouring
+[2026-12-16 16:04:56 UTC] [UDP] Unfroze blocked pos (366847,11781,571694) -> detouring
+[2026-12-16 16:04:58 UTC] [UDP] Unfroze blocked pos (369816,11549,570160) -> detouring
+[2026-12-16 16:04:59 UTC] [UDP] In-Match | t=90s | slot=1 | xyz=(370464,17728,573536) | mode=OBSTACLE_DETOUR | lock=50 | ents=12 | zone=(349711,563066) | dmg=0(0) | moves=254 | s2c=11635 | acks=18
+[2026-12-16 16:04:59 UTC] [UDP] Unfroze blocked pos (370451,11492,573440) -> detouring
+[2026-12-16 16:05:01 UTC] [UDP] Unfroze blocked pos (368782,11632,570972) -> detouring
+[2026-12-16 16:05:02 UTC] [UDP] Unfroze blocked pos (371887,11406,572206) -> detouring
+[2026-12-16 16:05:04 UTC] [UDP] Unfroze blocked pos (369984,11489,574497) -> detouring
+[2026-12-16 16:05:06 UTC] [UDP] Unfroze blocked pos (370652,11493,571223) -> detouring
+[2026-12-16 16:05:07 UTC] [UDP] Unfroze blocked pos (367850,11709,572235) -> detouring
+[2026-12-16 16:05:09 UTC] [UDP] Unfroze blocked pos (371486,11432,572942) -> detouring
+[2026-12-16 16:05:09 UTC] [UDP] In-Match | t=100s | slot=1 | xyz=(370774,13232,572460) | mode=OBSTACLE_DETOUR | lock=50 | ents=14 | zone=(365775,581370) | dmg=0(0) | moves=340 | s2c=12854 | acks=20
+[2026-12-16 16:05:10 UTC] [UDP] Unfroze blocked pos (369017,11616,571275) -> detouring
+[2026-12-16 16:05:11 UTC] [UDP] Unfroze blocked pos (372170,11373,570168) -> detouring
+[2026-12-16 16:05:13 UTC] [UDP] Unfroze blocked pos (371694,11410,573110) -> detouring
+[2026-12-16 16:05:14 UTC] [UDP] Unfroze blocked pos (374106,11231,570798) -> detouring
+[2026-12-16 16:05:16 UTC] [UDP] Unfroze blocked pos (371181,11454,571366) -> detouring
+[2026-12-16 16:05:17 UTC] [UDP] Unfroze blocked pos (374441,11213,572099) -> detouring
+[2026-12-16 16:05:19 UTC] [UDP] Unfroze blocked pos (371663,11410,573175) -> detouring
+[2026-12-16 16:05:19 UTC] [UDP] In-Match | t=110s | slot=1 | xyz=(371655,13210,572315) | mode=OBSTACLE_DETOUR | lock=50 | ents=13 | zone=(372217,586151) | dmg=0(0) | moves=427 | s2c=14125 | acks=20
+[2026-12-16 16:05:20 UTC] [UDP] Unfroze blocked pos (371630,11411,569834) -> detouring
+[2026-12-16 16:05:22 UTC] [UDP] Unfroze blocked pos (368762,11631,570640) -> detouring
+[2026-12-16 16:05:23 UTC] [UDP] Unfroze blocked pos (371435,11419,568635) -> detouring
+[2026-12-16 16:05:25 UTC] [UDP] Unfroze blocked pos (372072,11390,571915) -> detouring
+[2026-12-16 16:05:26 UTC] [UDP] Unfroze blocked pos (369920,11540,569854) -> detouring
+[2026-12-16 16:05:28 UTC] [UDP] Unfroze blocked pos (373609,11265,570184) -> detouring
+[2026-12-16 16:05:29 UTC] [UDP] In-Match | t=120s | slot=1 | xyz=(371365,21165,574342) | mode=OBSTACLE_DETOUR | lock=50 | ents=13 | zone=(373904,589149) | dmg=0(0) | moves=513 | s2c=15435 | acks=20
+[2026-12-16 16:05:29 UTC] [UDP] Unfroze blocked pos (372204,11383,572811) -> detouring
+[2026-12-16 16:05:30 UTC] [UDP] Unfroze blocked pos (371433,11427,569934) -> detouring
+[2026-12-16 16:05:32 UTC] [UDP] Unfroze blocked pos (374149,11234,571880) -> detouring
+[2026-12-16 16:05:33 UTC] [UDP] Unfroze blocked pos (373647,11253,568576) -> detouring
+[2026-12-16 16:05:35 UTC] [UDP] Unfroze blocked pos (376927,11010,569212) -> detouring
+[2026-12-16 16:05:39 UTC] [UDP] In-Match | t=130s | slot=1 | xyz=(378941,11922,560534) | mode=APPROACH_ENEMY | lock=50 | ents=14 | zone=(376121,585978) | dmg=0(0) | moves=599 | s2c=16763 | acks=22
+[2026-12-16 16:05:44 UTC] [UDP] Server resync (4357u) -> turning around obstacle
+[2026-12-16 16:05:48 UTC] [UDP] Server resync (4851u) -> turning around obstacle
+[2026-12-16 16:05:49 UTC] [UDP] In-Match | t=140s | slot=1 | xyz=(384893,11368,563290) | mode=OBSTACLE_DETOUR | lock=8 | ents=14 | zone=(382529,577655) | dmg=0(0) | moves=687 | s2c=18173 | acks=22
+[2026-12-16 16:05:51 UTC] [UDP] Server resync (5362u) -> turning around obstacle
+[2026-12-16 16:05:54 UTC] [UDP] Server resync (4924u) -> turning around obstacle
+[2026-12-16 16:05:59 UTC] [UDP] In-Match | t=150s | slot=1 | xyz=(361872,12170,537374) | mode=APPROACH_ENEMY | lock=49 | ents=12 | zone=(379506,580572) | dmg=0(0) | moves=776 | s2c=19544 | acks=22
+[2026-12-16 16:06:01 UTC] [UDP] Unfroze blocked pos (360064,12089,533512) -> detouring
+[2026-12-16 16:06:02 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:06:02 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:06:03 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:06:05 UTC] [UDP] Unfroze blocked pos (360007,12184,536795) -> detouring
+[2026-12-16 16:06:05 UTC] [UDP] Unfroze blocked pos (359689,12184,537064) -> detouring
+[2026-12-16 16:06:06 UTC] [UDP] Server resync (5443u) -> turning around obstacle
+[2026-12-16 16:06:06 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:06:07 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:06:08 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:06:08 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:06:09 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:06:09 UTC] [UDP] In-Match | t=160s | slot=1 | xyz=(359396,13841,533781) | mode=OBSTACLE_DETOUR | lock=49 | ents=10 | zone=(383975,578854) | dmg=0(0) | moves=863 | s2c=20881 | acks=24
+[2026-12-16 16:06:09 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:06:10 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:06:11 UTC] [UDP] Unfroze blocked pos (359847,12089,532371) -> detouring
+[2026-12-16 16:06:11 UTC] [UDP] Unfroze blocked pos (359847,12089,532371) -> detouring
+[2026-12-16 16:06:12 UTC] [UDP] Unfroze blocked pos (359847,12089,532371) -> detouring
+[2026-12-16 16:06:13 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:06:13 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:06:14 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:06:15 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:06:15 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:06:16 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:06:16 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:06:17 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:06:18 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:06:18 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:06:19 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:06:19 UTC] [UDP] In-Match | t=170s | slot=1 | xyz=(359939,12169,532757) | mode=OBSTACLE_DETOUR | lock=49 | ents=8 | zone=(371234,586948) | dmg=0(0) | moves=950 | s2c=22228 | acks=24
+[2026-12-16 16:06:19 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:06:20 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:06:21 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:06:21 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:06:22 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:06:22 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:06:23 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:06:24 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:06:24 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:06:25 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:06:25 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:06:26 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:06:27 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:06:27 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:06:28 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:06:28 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:06:29 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:06:29 UTC] [UDP] In-Match | t=180s | slot=1 | xyz=(360012,12089,533181) | mode=OBSTACLE_DETOUR | lock=49 | ents=8 | zone=(367700,576002) | dmg=0(0) | moves=1034 | s2c=23523 | acks=24
+[2026-12-16 16:06:30 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:06:30 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:06:31 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:06:31 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:06:32 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:06:32 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:06:33 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:06:34 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:06:34 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:06:35 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:06:35 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:06:36 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:06:37 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:06:37 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:06:38 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:06:38 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:06:39 UTC] [UDP] In-Match | t=190s | slot=1 | xyz=(358348,14369,532745) | mode=OBSTACLE_DETOUR | lock=49 | ents=8 | zone=(382394,576366) | dmg=0(0) | moves=1123 | s2c=24919 | acks=26
+[2026-12-16 16:06:39 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:06:40 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:06:40 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:06:41 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:06:41 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:06:42 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:06:43 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:06:43 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:06:44 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:06:44 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:06:45 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:06:46 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:06:46 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:06:47 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:06:48 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:06:48 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:06:49 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:06:49 UTC] [UDP] In-Match | t=200s | slot=1 | xyz=(359184,13889,533409) | mode=OBSTACLE_DETOUR | lock=49 | ents=7 | zone=(387413,570498) | dmg=0(0) | moves=1210 | s2c=26222 | acks=26
+[2026-12-16 16:06:49 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:06:50 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:06:51 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:06:51 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:06:52 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:06:52 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:06:53 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:06:53 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:06:54 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:06:55 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:06:55 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:06:56 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:06:56 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:06:57 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:06:58 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:06:58 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:06:59 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:06:59 UTC] [UDP] In-Match | t=210s | slot=1 | xyz=(359728,12989,533504) | mode=OBSTACLE_DETOUR | lock=49 | ents=7 | zone=(386071,558063) | dmg=0(0) | moves=1299 | s2c=27684 | acks=26
+[2026-12-16 16:07:00 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:07:00 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:07:01 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:07:01 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:07:02 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:07:03 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:07:03 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:07:04 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:07:04 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:07:05 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:07:06 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:07:06 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:07:07 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:07:07 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:07:08 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:07:09 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:07:09 UTC] [UDP] In-Match | t=220s | slot=1 | xyz=(358312,13783,533453) | mode=OBSTACLE_DETOUR | lock=49 | ents=6 | zone=(381432,574014) | dmg=0(0) | moves=1387 | s2c=29167 | acks=28
+[2026-12-16 16:07:09 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:07:10 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:07:10 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:07:11 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:07:11 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:07:12 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:07:13 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:07:13 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:07:14 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:07:14 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:07:15 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:07:16 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:07:16 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:07:17 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:07:17 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:07:18 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:07:19 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:07:19 UTC] [UDP] In-Match | t=230s | slot=1 | xyz=(360825,12169,532179) | mode=OBSTACLE_DETOUR | lock=49 | ents=6 | zone=(376397,572347) | dmg=0(0) | moves=1476 | s2c=30590 | acks=28
+[2026-12-16 16:07:19 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:07:20 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:07:20 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:07:21 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:07:22 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:07:22 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:07:23 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:07:23 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:07:24 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:07:25 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:07:25 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:07:26 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:07:26 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:07:27 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:07:28 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:07:28 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:07:29 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:07:29 UTC] [UDP] In-Match | t=240s | slot=1 | xyz=(361149,12169,532572) | mode=OBSTACLE_DETOUR | lock=49 | ents=6 | zone=(373401,568278) | dmg=0(0) | moves=1565 | s2c=31955 | acks=28
+[2026-12-16 16:07:29 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:07:30 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:07:30 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:07:31 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:07:32 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:07:32 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:07:33 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:07:33 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:07:34 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:07:35 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:07:35 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:07:36 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:07:36 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:07:37 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:07:38 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:07:38 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:07:39 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:07:39 UTC] [UDP] In-Match | t=250s | slot=1 | xyz=(359646,12989,533407) | mode=OBSTACLE_DETOUR | lock=49 | ents=6 | zone=(369192,564005) | dmg=0(0) | moves=1654 | s2c=33436 | acks=30
+[2026-12-16 16:07:39 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:07:40 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:07:41 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:07:41 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:07:42 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:07:42 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:07:43 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:07:44 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:07:44 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:07:45 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:07:45 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:07:46 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:07:47 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:07:47 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:07:48 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:07:48 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:07:49 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:07:49 UTC] [UDP] In-Match | t=260s | slot=1 | xyz=(359705,12989,533482) | mode=OBSTACLE_DETOUR | lock=49 | ents=6 | zone=(368986,562603) | dmg=0(0) | moves=1742 | s2c=34758 | acks=30
+[2026-12-16 16:07:50 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:07:50 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:07:51 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:07:51 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:07:52 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:07:52 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:07:53 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:07:54 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:07:54 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:07:55 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:07:55 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:07:56 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:07:57 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:07:57 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:07:58 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:07:59 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:07:59 UTC] [UDP] In-Match | t=270s | slot=1 | xyz=(360705,14691,534270) | mode=OBSTACLE_DETOUR | lock=49 | ents=6 | zone=(368330,550542) | dmg=0(0) | moves=1826 | s2c=35961 | acks=30
+[2026-12-16 16:07:59 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:08:00 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:08:00 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:08:01 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:08:02 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:08:02 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:08:03 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:08:03 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:08:04 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:08:05 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:08:05 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:08:06 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:08:06 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:08:07 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:08:08 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:08:08 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:08:09 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:08:09 UTC] [UDP] In-Match | t=280s | slot=1 | xyz=(361281,14599,532947) | mode=OBSTACLE_DETOUR | lock=49 | ents=5 | zone=(365507,531637) | dmg=0(0) | moves=1911 | s2c=37130 | acks=32
+[2026-12-16 16:08:09 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:08:10 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:08:10 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:08:11 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:08:12 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:08:12 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:08:13 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:08:13 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:08:14 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:08:15 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:08:15 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:08:16 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:08:16 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:08:17 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:08:18 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:08:18 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:08:19 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:08:19 UTC] [UDP] In-Match | t=290s | slot=1 | xyz=(360590,13889,532545) | mode=OBSTACLE_DETOUR | lock=49 | ents=5 | zone=(364321,515220) | dmg=0(0) | moves=1997 | s2c=38316 | acks=32
+[2026-12-16 16:08:19 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:08:20 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:08:21 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:08:21 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:08:22 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:08:22 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:08:23 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:08:24 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:08:24 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:08:25 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:08:25 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:08:26 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:08:27 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:08:27 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:08:28 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:08:28 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:08:29 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:08:29 UTC] [UDP] In-Match | t=300s | slot=1 | xyz=(360361,12989,533432) | mode=OBSTACLE_DETOUR | lock=49 | ents=5 | zone=(390897,506321) | dmg=0(0) | moves=2083 | s2c=39498 | acks=32
+[2026-12-16 16:08:29 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:08:30 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:08:31 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:08:31 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:08:32 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:08:32 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:08:33 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:08:34 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:08:34 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:08:35 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:08:35 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:08:36 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:08:37 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:08:37 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:08:38 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:08:38 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:08:39 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:08:39 UTC] [UDP] In-Match | t=310s | slot=1 | xyz=(360012,12089,533181) | mode=OBSTACLE_DETOUR | lock=49 | ents=4 | zone=(395532,532950) | dmg=0(0) | moves=2169 | s2c=40742 | acks=34
+[2026-12-16 16:08:40 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:08:40 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:08:41 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:08:41 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:08:42 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:08:43 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:08:43 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:08:44 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:08:44 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:08:45 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:08:46 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:08:46 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:08:47 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:08:47 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:08:48 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:08:49 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:08:49 UTC] [UDP] In-Match | t=320s | slot=1 | xyz=(361297,14092,531456) | mode=OBSTACLE_DETOUR | lock=49 | ents=5 | zone=(388860,513724) | dmg=0(0) | moves=2258 | s2c=42045 | acks=34
+[2026-12-16 16:08:49 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:08:50 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:08:50 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:08:51 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:08:52 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:08:52 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:08:53 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:08:54 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:08:54 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:08:55 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:08:55 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:08:56 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:08:56 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:08:57 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:08:58 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:08:58 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:08:59 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:08:59 UTC] [UDP] In-Match | t=330s | slot=1 | xyz=(360186,14789,531903) | mode=OBSTACLE_DETOUR | lock=49 | ents=6 | zone=(414446,512960) | dmg=0(0) | moves=2345 | s2c=43351 | acks=34
+[2026-12-16 16:08:59 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:09:00 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:09:01 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:09:01 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:09:02 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:09:02 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:09:03 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:09:04 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:09:04 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:09:05 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:09:05 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:09:06 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:09:07 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:09:07 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:09:08 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:09:08 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:09:09 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:09:09 UTC] [UDP] In-Match | t=340s | slot=1 | xyz=(360012,12989,533611) | mode=OBSTACLE_DETOUR | lock=49 | ents=6 | zone=(413390,491460) | dmg=0(0) | moves=2432 | s2c=44671 | acks=36
+[2026-12-16 16:09:09 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:09:10 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:09:11 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:09:11 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:09:12 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:09:12 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:09:13 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:09:13 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:09:14 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:09:15 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:09:15 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:09:16 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:09:16 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:09:17 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:09:18 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:09:18 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:09:19 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:09:19 UTC] [UDP] In-Match | t=350s | slot=1 | xyz=(360678,13889,533725) | mode=OBSTACLE_DETOUR | lock=49 | ents=7 | zone=(413981,479158) | dmg=0(0) | moves=2519 | s2c=45979 | acks=36
+[2026-12-16 16:09:19 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:09:20 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:09:21 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:09:21 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:09:22 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:09:22 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:09:23 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:09:23 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:09:24 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:09:25 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:09:25 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:09:26 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:09:26 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:09:27 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:09:28 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:09:28 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:09:29 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:09:29 UTC] [UDP] In-Match | t=360s | slot=1 | xyz=(360426,13889,533935) | mode=OBSTACLE_DETOUR | lock=49 | ents=6 | zone=(424052,483101) | dmg=0(0) | moves=2605 | s2c=47257 | acks=36
+[2026-12-16 16:09:29 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:09:30 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:09:31 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:09:31 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:09:32 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:09:32 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:09:33 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:09:34 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:09:34 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:09:35 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:09:35 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:09:36 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:09:37 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:09:37 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:09:38 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:09:38 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:09:39 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:09:39 UTC] [UDP] In-Match | t=370s | slot=1 | xyz=(360169,12989,532781) | mode=OBSTACLE_DETOUR | lock=49 | ents=5 | zone=(442220,486045) | dmg=0(0) | moves=2689 | s2c=48514 | acks=38
+[2026-12-16 16:09:40 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:09:40 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:09:41 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:09:41 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:09:42 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:09:43 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:09:43 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:09:44 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:09:44 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:09:45 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:09:46 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:09:46 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:09:47 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:09:47 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:09:48 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:09:48 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:09:49 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:09:49 UTC] [UDP] In-Match | t=380s | slot=1 | xyz=(360012,12089,533181) | mode=OBSTACLE_DETOUR | lock=49 | ents=4 | zone=(466206,499393) | dmg=0(0) | moves=2773 | s2c=49678 | acks=38
+[2026-12-16 16:09:50 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:09:50 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:09:51 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:09:51 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:09:52 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:09:53 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:09:53 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:09:54 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:09:55 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:09:55 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:09:56 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:09:56 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:09:57 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:09:58 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:09:58 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:09:59 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:09:59 UTC] [UDP] In-Match | t=390s | slot=1 | xyz=(359352,14789,532071) | mode=OBSTACLE_DETOUR | lock=49 | ents=4 | zone=(483266,499974) | dmg=0(0) | moves=2857 | s2c=50919 | acks=38
+[2026-12-16 16:09:59 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:10:00 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:10:01 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:10:01 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:10:02 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:10:02 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:10:03 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:10:04 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:10:04 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:10:05 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:10:05 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:10:06 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:10:07 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:10:07 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:10:08 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:10:08 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:10:09 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:10:09 UTC] [UDP] In-Match | t=400s | slot=1 | xyz=(360092,13889,534037) | mode=OBSTACLE_DETOUR | lock=49 | ents=4 | zone=(499657,504150) | dmg=0(0) | moves=2941 | s2c=52109 | acks=40
+[2026-12-16 16:10:09 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:10:10 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:10:11 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:10:11 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:10:12 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:10:12 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:10:13 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:10:14 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:10:14 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:10:15 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:10:15 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:10:16 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:10:17 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:10:17 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:10:18 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:10:18 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:10:19 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:10:19 UTC] [UDP] In-Match | t=410s | slot=1 | xyz=(360307,12989,533493) | mode=OBSTACLE_DETOUR | lock=49 | ents=4 | zone=(495258,502172) | dmg=0(0) | moves=3029 | s2c=53342 | acks=40
+[2026-12-16 16:10:20 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:10:20 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:10:21 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:10:21 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:10:22 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:10:23 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:10:23 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:10:24 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:10:24 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:10:25 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:10:26 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:10:26 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:10:27 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:10:27 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:10:28 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:10:28 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:10:29 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:10:29 UTC] [UDP] In-Match | t=420s | slot=1 | xyz=(360429,12989,533076) | mode=OBSTACLE_DETOUR | lock=49 | ents=4 | zone=(406984,512678) | dmg=0(0) | moves=3115 | s2c=54546 | acks=40
+[2026-12-16 16:10:30 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:10:30 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:10:31 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:10:31 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:10:32 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:10:33 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:10:33 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:10:34 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:10:34 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:10:35 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:10:36 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:10:36 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:10:37 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:10:37 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:10:38 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:10:39 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:10:39 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:10:39 UTC] [UDP] In-Match | t=430s | slot=1 | xyz=(359773,12989,533539) | mode=OBSTACLE_DETOUR | lock=49 | ents=4 | zone=(457849,504149) | dmg=0(0) | moves=3200 | s2c=55711 | acks=42
+[2026-12-16 16:10:40 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:10:40 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:10:41 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:10:42 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:10:42 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:10:43 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:10:44 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:10:44 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:10:45 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:10:45 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:10:46 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:10:47 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:10:47 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:10:48 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:10:48 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:10:49 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:10:49 UTC] [UDP] In-Match | t=440s | slot=1 | xyz=(359328,12670,532089) | mode=OBSTACLE_DETOUR | lock=49 | ents=4 | zone=(501756,495553) | dmg=0(0) | moves=3284 | s2c=56878 | acks=42
+[2026-12-16 16:10:49 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:10:50 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:10:51 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:10:51 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:10:52 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:10:52 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:10:53 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:10:54 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:10:54 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:10:55 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:10:55 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:10:56 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:10:57 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:10:57 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:10:58 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:10:58 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:10:59 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:10:59 UTC] [UDP] In-Match | t=450s | slot=1 | xyz=(359382,12312,532595) | mode=OBSTACLE_DETOUR | lock=49 | ents=6 | zone=(412249,467496) | dmg=0(0) | moves=3368 | s2c=58067 | acks=42
+[2026-12-16 16:11:00 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:11:00 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:11:01 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:11:01 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:11:02 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:11:03 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:11:03 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:11:04 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:11:04 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:11:05 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:11:06 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:11:06 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:11:07 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:11:07 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:11:08 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:11:08 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:11:09 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:11:09 UTC] [UDP] In-Match | t=460s | slot=1 | xyz=(359996,12253,532321) | mode=OBSTACLE_DETOUR | lock=49 | ents=6 | zone=(468631,483605) | dmg=0(0) | moves=3454 | s2c=59319 | acks=44
+[2026-12-16 16:11:10 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:11:10 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:11:11 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:11:11 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:11:12 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:11:13 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:11:13 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:11:14 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:11:14 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:11:15 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:11:16 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:11:16 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:11:17 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:11:17 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:11:18 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:11:19 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:11:19 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:11:19 UTC] [UDP] In-Match | t=470s | slot=1 | xyz=(360439,12252,533235) | mode=OBSTACLE_DETOUR | lock=49 | ents=5 | zone=(413544,479172) | dmg=0(0) | moves=3540 | s2c=60490 | acks=44
+[2026-12-16 16:11:20 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:11:21 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:11:21 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:11:22 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:11:22 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:11:23 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:11:24 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:11:24 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:11:25 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:11:25 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:11:26 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:11:27 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:11:27 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:11:28 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:11:28 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:11:29 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:11:29 UTC] [UDP] In-Match | t=480s | slot=1 | xyz=(361352,12252,532101) | mode=OBSTACLE_DETOUR | lock=49 | ents=5 | zone=(421833,482950) | dmg=0(0) | moves=3625 | s2c=61667 | acks=44
+[2026-12-16 16:11:29 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:11:30 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:11:31 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:11:31 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:11:32 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:11:32 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:11:33 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:11:34 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:11:34 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:11:35 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:11:35 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:11:36 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:11:37 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:11:37 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:11:38 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:11:38 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:11:39 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:11:39 UTC] [UDP] In-Match | t=490s | slot=1 | xyz=(360429,12252,534402) | mode=OBSTACLE_DETOUR | lock=49 | ents=5 | zone=(422886,471574) | dmg=0(0) | moves=3710 | s2c=62921 | acks=46
+[2026-12-16 16:11:40 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:11:40 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:11:41 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:11:41 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:11:42 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:11:43 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:11:43 UTC] [UDP] Unfroze blocked pos (360012,12089,533181) -> detouring
+[2026-12-16 16:11:43 UTC] [DC] Discord bot stopped by Ctrl+C.
+[2026-12-16 17:41:55 UTC] [DC] MESSAGE_CONTENT intent (4014) disabled in Developer Portal; falling back to Buttons/Slash Commands/DM mode.
+[2026-12-16 17:41:55 UTC] [DC] Gateway reconnect in 2.0s (Discord Gateway closed connection (code=4014 Disallowed intent(s).))
+[2026-12-16 17:41:59 UTC] [DC] Discord Bot @lv_bot started! Admin ID=940166114896404541
+[2026-12-16 17:42:11 UTC] [DC] Created Guest Account (1/1): UID=8578164416 ID=19454057607 Nick=Pop9m2c4G9
+[2026-12-16 17:42:18 UTC] [DC] Starting FF bot UID=8578164416 mode=br ...
+[2026-12-16 17:42:22 UTC] Bot ONLINE | UID=19454057607 | TEAM_CODE=5737427 | Auto-Start=ON (Battle Royale (Bermuda)) — join via Team Code!
+[2026-12-16 17:42:41 UTC] [LOBBY] Stop requested — leaving squad cleanly.
+[2026-12-16 17:42:45 UTC] [DC] Created Guest Account (1/1): UID=8578165668 ID=19454061054 Nick=Leo2N5s8j
+[2026-12-16 17:42:49 UTC] [DC] Starting FF bot UID=8578165668 mode=br ...
+[2026-12-16 17:42:53 UTC] Bot ONLINE | UID=19454061054 | TEAM_CODE=1492526 | Auto-Start=ON (Battle Royale (Bermuda)) — join via Team Code!
+[2026-12-16 17:43:25 UTC] [AUTO-START] Squad ready (1 players)! Starting Battle Royale (Bermuda) WITH SQUAD (0x0519 sub=72 -> sub=9) ...
+[2026-12-16 17:43:25 UTC] SQUAD_MATCH_ACK [sub=10] Members (1): Leo2N5s8j (Lv.50)
+[2026-12-16 17:43:35 UTC] SQUAD_MATCH_ACK [sub=10] Members (1): Leo2N5s8j (Lv.50)
+[2026-12-16 17:43:35 UTC] [MATCH] Squad entered matchmaking queue! (m=1/s=1/q=1) Waiting for MATCH_FOUND ...
+[2026-12-16 17:43:35 UTC] [MATCH FOUND] id=2133256743011633152 | udp=154.93.46.24:10016 | mask=04312 | mates=[]
+[2026-12-16 17:43:36 UTC] [UDP] Connecting 154.93.46.24:10016 | match_id=2133256743011633152 | mask=04312
+[2026-12-16 17:43:36 UTC] [UDP] HELLO accepted -> sending MATCH_PROCESS & MATCH_LOADING ...
+[2026-12-16 17:43:36 UTC] [UDP] Match active! Waiting for server spawn slot_id, then moving @ 10Hz.
+[2026-12-16 17:43:46 UTC] [UDP] In-Match | t=10s | slot=None | xyz=(0,15000,0) | mode=WAIT_SPAWN | lock=None | ents=29 | zone=(0,0) | dmg=0(0) | moves=0 | s2c=1480 | acks=11
+[2026-12-16 17:43:56 UTC] [UDP] In-Match | t=20s | slot=None | xyz=(0,15000,0) | mode=WAIT_SPAWN | lock=None | ents=30 | zone=(0,0) | dmg=0(0) | moves=0 | s2c=2853 | acks=13
+[2026-12-16 17:44:06 UTC] [UDP] In-Match | t=30s | slot=None | xyz=(0,15000,0) | mode=WAIT_SPAWN | lock=None | ents=31 | zone=(0,0) | dmg=0(0) | moves=0 | s2c=4354 | acks=14
+[2026-12-16 17:44:16 UTC] [UDP] In-Match | t=40s | slot=None | xyz=(0,15000,0) | mode=WAIT_SPAWN | lock=None | ents=33 | zone=(0,0) | dmg=0(0) | moves=0 | s2c=5822 | acks=16
+[2026-12-16 17:44:21 UTC] [UDP] Spawn synced: slot=1 signed_pos=(312980, 350000, -1012583)
+[2026-12-16 17:44:21 UTC] [UDP] Plane ride started at xyz=(312980,350000,-1012583)
+[2026-12-16 17:44:26 UTC] [UDP] In-Match | t=50s | slot=1 | xyz=(351684,350000,-844938) | mode=PLANE_RIDE | lock=None | ents=29 | zone=(0,0) | dmg=0(0) | moves=0 | s2c=7501 | acks=16
+[2026-12-16 17:44:32 UTC] [UDP] Jumping from plane! grounded_refs=0
+[2026-12-16 17:44:34 UTC] [UDP] Re-synced to plane xyz=(418030,352000,-551712)
+[2026-12-16 17:44:36 UTC] [UDP] In-Match | t=60s | slot=1 | xyz=(434858,352000,-478823) | mode=PLANE_RIDE | lock=None | ents=1 | zone=(0,0) | dmg=0(0) | moves=19 | s2c=8614 | acks=16
+[2026-12-16 17:44:39 UTC] [UDP] Jumping from plane! grounded_refs=0
+[2026-12-16 17:44:41 UTC] [UDP] Re-synced to plane xyz=(457500,321574,-343878)
+[2026-12-16 17:44:44 UTC] [DC] Discord bot stopped by Ctrl+C.
+[2026-12-16 17:45:54 UTC] [DC] MESSAGE_CONTENT intent (4014) disabled in Developer Portal; falling back to Buttons/Slash Commands/DM mode.
+[2026-12-16 17:45:54 UTC] [DC] Gateway reconnect in 2.0s (Discord Gateway closed connection (code=4014 Disallowed intent(s).))
+[2026-12-16 17:45:59 UTC] [DC] Discord Bot @lv_bot started! Admin ID=940166114896404541
+[2026-12-16 17:46:03 UTC] [DC] Starting FF bot UID=8578165668 mode=br ...
+[2026-12-16 17:46:54 UTC] [DC] Starting FF bot UID=8578165668 mode=br ...
+[2026-12-16 17:47:07 UTC] [DC] Discord bot stopped by Ctrl+C.
+[2026-12-16 17:55:54 UTC] [DC] MESSAGE_CONTENT intent (4014) disabled in Developer Portal; falling back to Buttons/Slash Commands/DM mode.
+[2026-12-16 17:55:54 UTC] [DC] Gateway reconnect in 2.0s (Discord Gateway closed connection (code=4014 Disallowed intent(s).))
+[2026-12-16 17:55:57 UTC] [DC] Discord Bot @lv_bot started! Admin ID=940166114896404541
+[2026-12-16 17:57:35 UTC] [DC] MESSAGE_CONTENT intent (4014) disabled in Developer Portal; falling back to Buttons/Slash Commands/DM mode.
+[2026-12-16 17:57:35 UTC] [DC] Gateway reconnect in 2.0s (Discord Gateway closed connection (code=4014 Disallowed intent(s).))
+[2026-12-16 17:57:38 UTC] [DC] Discord Bot @lv_bot started! Admin ID=940166114896404541
+[2026-12-16 17:57:45 UTC] [DC] Created Guest Account (1/1): UID=8578196249 ID=19454143119 Nick=VOIRA_DIBO⁰² Bio='made by fapor' (HTTP 200 (29B))
+[2026-12-16 18:00:54 UTC] [DC] MESSAGE_CONTENT intent (4014) disabled in Developer Portal; falling back to Buttons/Slash Commands/DM mode.
+[2026-12-16 18:00:54 UTC] [DC] Gateway reconnect in 2.0s (Discord Gateway closed connection (code=4014 Disallowed intent(s).))
+[2026-12-16 18:00:58 UTC] [DC] Discord Bot @lv_bot started! Admin ID=940166114896404541
+[2026-12-17 05:02:51 UTC] [DC] MESSAGE_CONTENT intent (4014) disabled in Developer Portal; falling back to Buttons/Slash Commands/DM mode.
+[2026-12-17 05:02:51 UTC] [DC] Gateway reconnect in 2.0s (Discord Gateway closed connection (code=4014 Disallowed intent(s).))
+[2026-12-17 05:02:55 UTC] [DC] Discord Bot @lv_bot started! Admin ID=940166114896404541
+[2026-12-17 05:04:04 UTC] [DC] Created Guest Account (1/1): UID=8579530786 ID=19457474588 Nick=VOIRA_DIBO⁰³ Bio='made by fapor' (HTTP 200 (29B))
+[2026-12-17 05:04:18 UTC] [DC] Discord bot stopped by Ctrl+C.
+[2026-12-17 05:04:22 UTC] [DC] MESSAGE_CONTENT intent (4014) disabled in Developer Portal; falling back to Buttons/Slash Commands/DM mode.
+[2026-12-17 05:04:22 UTC] [DC] Gateway reconnect in 2.0s (Discord Gateway closed connection (code=4014 Disallowed intent(s).))
+[2026-12-17 05:04:25 UTC] [DC] Discord Bot @lv_bot started! Admin ID=940166114896404541
+[2026-12-17 05:04:35 UTC] [DC] Created Guest Account (1/1): UID=8579532725 ID=19457478598 Nick=VOIRA_DIBO⁰⁴ Bio='made by fapor' (HTTP 200 (29B))
+[2026-12-17 05:06:34 UTC] [DC] Created Guest Account (1/1): UID=8579539931 ID=19457494239 Nick=VOIRA_DIBO⁰⁵ Bio='[b][c][FFFFFF]IG: osthir.fapor' (HTTP 200 (46B))
+[2026-12-17 05:07:23 UTC] [DC] Created Guest Account (1/5): UID=8579543047 ID=19457500623 Nick=VOIRA_DIBO⁰⁶ Bio='made by fapor' (HTTP 200 (29B))
+[2026-12-17 05:07:26 UTC] [DC] Created Guest Account (2/5): UID=8579543149 ID=19457500885 Nick=VOIRA_DIBO⁰⁷ Bio='made by fapor' (HTTP 200 (29B))
+[2026-12-17 05:07:28 UTC] [DC] Created Guest Account (3/5): UID=8579543264 ID=19457501211 Nick=VOIRA_DIBO⁰⁸ Bio='made by fapor' (HTTP 200 (29B))
+[2026-12-17 05:07:31 UTC] [DC] Created Guest Account (4/5): UID=8579543373 ID=19457501526 Nick=VOIRA_DIBO⁰⁹ Bio='made by fapor' (HTTP 200 (29B))
+[2026-12-17 05:07:33 UTC] [DC] Created Guest Account (5/5): UID=8579543503 ID=19457501953 Nick=VOIRA_DIBO¹⁰ Bio='made by fapor' (HTTP 200 (29B))
+[2026-12-17 05:08:35 UTC] [DC] Discord bot stopped by Ctrl+C.
+[2026-12-17 05:09:18 UTC] [DC] MESSAGE_CONTENT intent (4014) disabled in Developer Portal; falling back to Buttons/Slash Commands/DM mode.
+[2026-12-17 05:09:18 UTC] [DC] Gateway reconnect in 2.0s (Discord Gateway closed connection (code=4014 Disallowed intent(s).))
+[2026-12-17 05:09:21 UTC] [DC] Discord Bot @lv_bot started! Admin ID=940166114896404541
+[2026-12-17 05:09:52 UTC] [DC] Created Guest Account (1/1): UID=8579551290 ID=19457520359 Nick=VOIRA_DIBO¹¹ Bio='[b][c][FF0000] IG: osthir.fapor' (HTTP 200 (47B))
+[2026-12-17 05:13:16 UTC] [DC] MESSAGE_CONTENT intent (4014) disabled in Developer Portal; falling back to Buttons/Slash Commands/DM mode.
+[2026-12-17 05:13:16 UTC] [DC] Gateway reconnect in 2.0s (Discord Gateway closed connection (code=4014 Disallowed intent(s).))
+[2026-12-17 05:13:19 UTC] [DC] Discord Bot @lv_bot started! Admin ID=940166114896404541
+[2026-12-17 05:13:35 UTC] [DC] Created Guest Account (1/1): UID=8579562544 ID=19457550174 Nick=VOIRA_DIBO¹² Bio='[b][c][FF0000]IG: osthir.fapor' (HTTP 200 (46B))
+[2026-12-17 05:22:58 UTC] [DC] MESSAGE_CONTENT intent (4014) disabled in Developer Portal; falling back to Buttons/Slash Commands/DM mode.
+[2026-12-17 05:22:58 UTC] [DC] Gateway reconnect in 2.0s (Discord Gateway closed connection (code=4014 Disallowed intent(s).))
+[2026-12-17 05:22:58 UTC] [LIKE] LIKE-API-OB55-FIXED running on 127.0.0.1:5900
+[2026-12-17 05:23:01 UTC] [DC] Discord Bot @lv_bot started! Admin ID=940166114896404541
+[2026-12-17 05:32:43 UTC] [DC] MESSAGE_CONTENT intent (4014) disabled in Developer Portal; falling back to Buttons/Slash Commands/DM mode.
+[2026-12-17 05:32:43 UTC] [DC] Gateway reconnect in 2.0s (Discord Gateway closed connection (code=4014 Disallowed intent(s).))
+[2026-12-17 05:32:44 UTC] [LIKE] LIKE-API-OB55-FIXED running on 127.0.0.1:5900
+[2026-12-17 05:32:47 UTC] [DC] Discord Bot @lv_bot started! Admin ID=940166114896404541
+[2026-12-17 05:48:24 UTC] [DC] MESSAGE_CONTENT intent (4014) disabled in Developer Portal; falling back to Buttons/Slash Commands/DM mode.
+[2026-12-17 05:48:24 UTC] [DC] Gateway reconnect in 2.0s (Discord Gateway closed connection (code=4014 Disallowed intent(s).))
+[2026-12-17 05:48:25 UTC] [LIKE] LIKE-API-OB55-FIXED running on 127.0.0.1:5900
+[2026-12-17 05:48:28 UTC] [DC] Discord Bot @lv_bot started! Admin ID=940166114896404541
+[2026-12-17 05:49:52 UTC] [DC] Discord bot stopped by Ctrl+C.
+[2026-12-17 08:01:20 UTC] [DC] MESSAGE_CONTENT intent (4014) disabled in Developer Portal; falling back to Buttons/Slash Commands/DM mode.
+[2026-12-17 08:01:20 UTC] [DC] Gateway reconnect in 2.0s (Discord Gateway closed connection (code=4014 Disallowed intent(s).))
+[2026-12-17 08:01:20 UTC] [LIKE] LIKE-API-OB55-FIXED running on 127.0.0.1:5900
+[2026-12-17 08:01:23 UTC] [DC] Discord Bot @lv_bot started! Admin ID=940166114896404541
+[2026-12-17 08:01:43 UTC] [DC] Created Guest Account (1/5): UID=8580020169 ID=19458790484 Nick=VOIRA_DIBO¹³ Bio='[b][c][FF0000]IG: osthir.fapor' (HTTP 200 (46B))
+[2026-12-17 08:01:45 UTC] [DC] Created Guest Account (2/5): UID=8580020275 ID=19458790772 Nick=VOIRA_DIBO¹⁴ Bio='[b][c][FF0000]IG: osthir.fapor' (HTTP 200 (46B))
+[2026-12-17 08:01:48 UTC] [DC] Created Guest Account (3/5): UID=8580020376 ID=19458791050 Nick=VOIRA_DIBO¹⁵ Bio='[b][c][FF0000]IG: osthir.fapor' (HTTP 200 (46B))
+[2026-12-17 08:01:50 UTC] [DC] Created Guest Account (4/5): UID=8580020466 ID=19458791343 Nick=VOIRA_DIBO¹⁶ Bio='[b][c][FF0000]IG: osthir.fapor' (HTTP 200 (46B))
+[2026-12-17 08:01:53 UTC] [DC] Created Guest Account (5/5): UID=8580020610 ID=19458791670 Nick=VOIRA_DIBO¹⁷ Bio='[b][c][FF0000]IG: osthir.fapor' (HTTP 200 (46B))
+[2026-12-17 08:06:35 UTC] [DC] MESSAGE_CONTENT intent (4014) disabled in Developer Portal; falling back to Buttons/Slash Commands/DM mode.
+[2026-12-17 08:06:35 UTC] [DC] Gateway reconnect in 2.0s (Discord Gateway closed connection (code=4014 Disallowed intent(s).))
+[2026-12-17 08:06:35 UTC] [LIKE] LIKE-API-OB55-FIXED running on 127.0.0.1:5900
+[2026-12-17 08:06:38 UTC] [DC] Discord Bot @lv_bot started! Admin ID=940166114896404541
+[2026-12-17 08:06:49 UTC] [DC] Created Guest Account (1/1): UID=8580037261 ID=19458826516 Nick=VOIRA_DIBO¹⁸ Bio='[b][c][FF0000]IG: osthir.fapor' (HTTP 200 (46B))
+[2026-12-17 08:07:04 UTC] [DC] Created Guest Account (1/20): UID=8580038309 ID=19458828382 Nick=VOIRA_DIBO¹⁹ Bio='[b][c][FF0000]IG: osthir.fapor' (HTTP 200 (46B))
+[2026-12-17 08:07:07 UTC] [DC] Created Guest Account (2/20): UID=8580038607 ID=19458828668 Nick=VOIRA_DIBO²⁰ Bio='[b][c][FF0000]IG: osthir.fapor' (HTTP 200 (46B))
+[2026-12-17 08:07:09 UTC] [DC] Created Guest Account (3/20): UID=8580038876 ID=19458828973 Nick=VOIRA_DIBO²¹ Bio='[b][c][FF0000]IG: osthir.fapor' (HTTP 200 (46B))
+[2026-12-17 08:07:12 UTC] [DC] Created Guest Account (4/20): UID=8580039066 ID=19458829279 Nick=VOIRA_DIBO²² Bio='[b][c][FF0000]IG: osthir.fapor' (HTTP 200 (46B))
+[2026-12-17 08:07:14 UTC] [DC] Created Guest Account (5/20): UID=8580039247 ID=19458829720 Nick=VOIRA_DIBO²³ Bio='[b][c][FF0000]IG: osthir.fapor' (HTTP 200 (46B))
+[2026-12-17 08:07:17 UTC] [DC] Created Guest Account (6/20): UID=8580039374 ID=19458830029 Nick=VOIRA_DIBO²⁴ Bio='[b][c][FF0000]IG: osthir.fapor' (HTTP 200 (46B))
+[2026-12-17 08:07:20 UTC] [DC] Created Guest Account (7/20): UID=8580039551 ID=19458830468 Nick=VOIRA_DIBO²⁵ Bio='[b][c][FF0000]IG: osthir.fapor' (HTTP 200 (46B))
+[2026-12-17 08:07:23 UTC] [DC] Created Guest Account (8/20): UID=8580039692 ID=19458830775 Nick=VOIRA_DIBO²⁶ Bio='[b][c][FF0000]IG: osthir.fapor' (HTTP 200 (46B))
+[2026-12-17 08:07:26 UTC] [DC] Created Guest Account (9/20): UID=8580039834 ID=19458831143 Nick=VOIRA_DIBO²⁷ Bio='[b][c][FF0000]IG: osthir.fapor' (HTTP 200 (46B))
+[2026-12-17 08:08:43 UTC] [DC] Discord bot stopped by Ctrl+C.
+[2026-12-17 09:11:54 UTC] [DC] MESSAGE_CONTENT intent (4014) disabled in Developer Portal; falling back to Buttons/Slash Commands/DM mode.
+[2026-12-17 09:11:54 UTC] [DC] Gateway reconnect in 2.0s (Discord Gateway closed connection (code=4014 Disallowed intent(s).))
+[2026-12-17 09:11:54 UTC] [LIKE] LIKE-API-OB55-FIXED running on 127.0.0.1:5900
+[2026-12-17 09:11:57 UTC] [DC] Discord Bot @lv_bot started! Admin ID=940166114896404541
+[2026-12-17 09:13:21 UTC] [DC] Discord bot stopped by Ctrl+C.
+[2026-12-17 09:22:01 UTC] [DC] MESSAGE_CONTENT intent (4014) disabled in Developer Portal; falling back to Buttons/Slash Commands/DM mode.
+[2026-12-17 09:22:01 UTC] [DC] Gateway reconnect in 2.0s (Discord Gateway closed connection (code=4014 Disallowed intent(s).))
+[2026-12-17 09:22:01 UTC] [LIKE] LIKE-API-OB55-FIXED running on 127.0.0.1:5900
+[2026-12-17 09:22:04 UTC] [DC] Discord Bot @lv_bot started! Admin ID=940166114896404541
+[2026-12-17 09:23:58 UTC] [LIKE] LIKE-API-OB55-FIXED running on 127.0.0.1:5900
+[2026-12-17 09:23:58 UTC] [DC] MESSAGE_CONTENT intent (4014) disabled in Developer Portal; falling back to Buttons/Slash Commands/DM mode.
+[2026-12-17 09:23:58 UTC] [DC] Gateway reconnect in 2.0s (Discord Gateway closed connection (code=4014 Disallowed intent(s).))
+[2026-12-17 09:24:02 UTC] [DC] Discord Bot @lv_bot started! Admin ID=940166114896404541
+[2026-12-17 09:25:24 UTC] [DC] Created Guest Account (1/20): UID=8580262885 ID=19459418255 Nick=VOIRA_DIBO²⁸ Bio='[b][c][FF0000]IG: osthir.fapor' (HTTP 200 (46B))
+[2026-12-17 09:25:29 UTC] [DC] Created Guest Account (2/20): UID=8580263128 ID=19459418996 Nick=VOIRA_DIBO²⁹ Bio='[b][c][FF0000]IG: osthir.fapor' (HTTP 200 (46B))
+[2026-12-17 09:25:34 UTC] [DC] Created Guest Account (3/20): UID=8580263372 ID=19459419646 Nick=VOIRA_DIBO³⁰ Bio='[b][c][FF0000]IG: osthir.fapor' (HTTP 200 (46B))
+[2026-12-17 09:25:40 UTC] [DC] Created Guest Account (4/20): UID=8580263637 ID=19459420365 Nick=VOIRA_DIBO³¹ Bio='[b][c][FF0000]IG: osthir.fapor' (HTTP 200 (46B))
+[2026-12-17 09:25:45 UTC] [DC] Created Guest Account (5/20): UID=8580263876 ID=19459421073 Nick=VOIRA_DIBO³² Bio='[b][c][FF0000]IG: osthir.fapor' (HTTP 200 (46B))
+[2026-12-17 09:25:50 UTC] [DC] Created Guest Account (6/20): UID=8580264106 ID=19459421751 Nick=VOIRA_DIBO³³ Bio='[b][c][FF0000]IG: osthir.fapor' (HTTP 200 (46B))
+[2026-12-17 09:25:54 UTC] [DC] Created Guest Account (7/20): UID=8580264302 ID=19459422339 Nick=VOIRA_DIBO³⁴ Bio='[b][c][FF0000]IG: osthir.fapor' (HTTP 200 (46B))
+[2026-12-17 09:25:59 UTC] [DC] Created Guest Account (8/20): UID=8580264482 ID=19459422915 Nick=VOIRA_DIBO³⁵ Bio='[b][c][FF0000]IG: osthir.fapor' (HTTP 200 (46B))
+[2026-12-17 09:26:04 UTC] [DC] Created Guest Account (9/20): UID=8580264731 ID=19459423562 Nick=VOIRA_DIBO³⁶ Bio='[b][c][FF0000]IG: osthir.fapor' (HTTP 200 (46B))
+[2026-12-17 09:26:08 UTC] [DC] Created Guest Account (10/20): UID=8580265013 ID=19459424318 Nick=VOIRA_DIBO³⁷ Bio='[b][c][FF0000]IG: osthir.fapor' (HTTP 200 (46B))
+[2026-12-17 09:26:13 UTC] [DC] Created Guest Account (11/20): UID=8580265239 ID=19459424993 Nick=VOIRA_DIBO³⁸ Bio='[b][c][FF0000]IG: osthir.fapor' (HTTP 200 (46B))
+[2026-12-17 09:26:19 UTC] [DC] Created Guest Account (12/20): UID=8580265505 ID=19459425671 Nick=VOIRA_DIBO³⁹ Bio='[b][c][FF0000]IG: osthir.fapor' (HTTP 200 (46B))
+[2026-12-17 09:26:23 UTC] [DC] Created Guest Account (13/20): UID=8580265760 ID=19459426448 Nick=VOIRA_DIBO⁴⁰ Bio='[b][c][FF0000]IG: osthir.fapor' (HTTP 200 (46B))
+[2026-12-17 09:26:28 UTC] [DC] Created Guest Account (14/20): UID=8580265972 ID=19459427071 Nick=VOIRA_DIBO⁴¹ Bio='[b][c][FF0000]IG: osthir.fapor' (HTTP 200 (46B))
+[2026-12-17 09:26:33 UTC] [DC] Created Guest Account (15/20): UID=8580266222 ID=19459427796 Nick=VOIRA_DIBO⁴² Bio='[b][c][FF0000]IG: osthir.fapor' (HTTP 200 (46B))
+[2026-12-17 09:26:38 UTC] [DC] Created Guest Account (16/20): UID=8580266422 ID=19459428416 Nick=VOIRA_DIBO⁴³ Bio='[b][c][FF0000]IG: osthir.fapor' (HTTP 200 (46B))
+[2026-12-17 09:26:43 UTC] [DC] Created Guest Account (17/20): UID=8580266640 ID=19459429066 Nick=VOIRA_DIBO⁴⁴ Bio='[b][c][FF0000]IG: osthir.fapor' (HTTP 200 (46B))
+[2026-12-17 09:26:47 UTC] [DC] Created Guest Account (18/20): UID=8580266834 ID=19459429661 Nick=VOIRA_DIBO⁴⁵ Bio='[b][c][FF0000]IG: osthir.fapor' (HTTP 200 (46B))
+[2026-12-17 09:27:44 UTC] [DC] Created Guest Account (1/20): UID=8580269748 ID=19459437182 Nick=VOIRA_DIBO⁴⁶ Bio='[b][c][FF0000]IG: osthir.fapor' (HTTP 200 (46B))
+[2026-12-17 09:27:49 UTC] [DC] Created Guest Account (2/20): UID=8580269912 ID=19459437736 Nick=VOIRA_DIBO⁴⁷ Bio='[b][c][FF0000]IG: osthir.fapor' (HTTP 200 (46B))
+[2026-12-17 09:27:53 UTC] [DC] Created Guest Account (3/20): UID=8580270077 ID=19459438291 Nick=VOIRA_DIBO⁴⁸ Bio='[b][c][FF0000]IG: osthir.fapor' (HTTP 200 (46B))
+[2026-12-17 09:27:58 UTC] [DC] Created Guest Account (4/20): UID=8580270213 ID=19459438881 Nick=VOIRA_DIBO⁴⁹ Bio='[b][c][FF0000]IG: osthir.fapor' (HTTP 200 (46B))
+[2026-12-17 09:28:03 UTC] [DC] Created Guest Account (5/20): UID=8580270486 ID=19459439538 Nick=VOIRA_DIBO⁵⁰ Bio='[b][c][FF0000]IG: osthir.fapor' (HTTP 200 (46B))
+[2026-12-17 09:28:08 UTC] [DC] Created Guest Account (6/20): UID=8580270779 ID=19459440080 Nick=VOIRA_DIBO⁵¹ Bio='[b][c][FF0000]IG: osthir.fapor' (HTTP 200 (46B))
+[2026-12-17 09:28:13 UTC] [DC] Created Guest Account (7/20): UID=8580271069 ID=19459440715 Nick=VOIRA_DIBO⁵² Bio='[b][c][FF0000]IG: osthir.fapor' (HTTP 200 (46B))
+[2026-12-17 09:28:17 UTC] [DC] Created Guest Account (8/20): UID=8580271291 ID=19459441292 Nick=VOIRA_DIBO⁵³ Bio='[b][c][FF0000]IG: osthir.fapor' (HTTP 200 (46B))
+[2026-12-17 09:28:22 UTC] [DC] Created Guest Account (9/20): UID=8580271510 ID=19459441868 Nick=VOIRA_DIBO⁵⁴ Bio='[b][c][FF0000]IG: osthir.fapor' (HTTP 200 (46B))
+[2026-12-17 09:28:26 UTC] [DC] Created Guest Account (10/20): UID=8580271726 ID=19459442448 Nick=VOIRA_DIBO⁵⁵ Bio='[b][c][FF0000]IG: osthir.fapor' (HTTP 200 (46B))
+[2026-12-17 09:28:32 UTC] [DC] Created Guest Account (11/20): UID=8580271980 ID=19459443217 Nick=VOIRA_DIBO⁵⁶ Bio='[b][c][FF0000]IG: osthir.fapor' (HTTP 200 (46B))
+[2026-12-17 09:28:37 UTC] [DC] Created Guest Account (12/20): UID=8580272215 ID=19459443831 Nick=VOIRA_DIBO⁵⁷ Bio='[b][c][FF0000]IG: osthir.fapor' (HTTP 200 (46B))
+[2026-12-17 09:28:42 UTC] [DC] Created Guest Account (13/20): UID=8580272374 ID=19459444478 Nick=VOIRA_DIBO⁵⁸ Bio='[b][c][FF0000]IG: osthir.fapor' (HTTP 200 (46B))
+[2026-12-17 09:28:47 UTC] [DC] Created Guest Account (14/20): UID=8580272572 ID=19459445164 Nick=VOIRA_DIBO⁵⁹ Bio='[b][c][FF0000]IG: osthir.fapor' (HTTP 200 (46B))
+[2026-12-17 09:36:22 UTC] [DC] MESSAGE_CONTENT intent (4014) disabled in Developer Portal; falling back to Buttons/Slash Commands/DM mode.
+[2026-12-17 09:36:22 UTC] [DC] Gateway reconnect in 2.0s (Discord Gateway closed connection (code=4014 Disallowed intent(s).))
+[2026-12-17 09:36:22 UTC] [LIKE] LIKE-API-OB55-FIXED running on 127.0.0.1:5900
+[2026-12-17 09:36:25 UTC] [DC] Discord Bot @lv_bot started! Admin ID=940166114896404541
+[2026-12-17 09:39:52 UTC] [DC] Created Guest Account (1/10): UID=8580311623 ID=19459539132 Nick=VOIRA_DIBO⁶⁰ Bio='[b][c][FF0000]IG: osthir.fapor' (HTTP 200 (46B))
+[2026-12-17 09:39:56 UTC] [DC] Created Guest Account (2/10): UID=8580311838 ID=19459539776 Nick=VOIRA_DIBO⁶¹ Bio='[b][c][FF0000]IG: osthir.fapor' (HTTP 200 (46B))
+[2026-12-17 09:40:00 UTC] [DC] Created Guest Account (3/10): UID=8580312065 ID=19459540512 Nick=VOIRA_DIBO⁶² Bio='[b][c][FF0000]IG: osthir.fapor' (HTTP 200 (46B))
+[2026-12-17 09:40:05 UTC] [DC] Created Guest Account (4/10): UID=8580312492 ID=19459541242 Nick=VOIRA_DIBO⁶³ Bio='[b][c][FF0000]IG: osthir.fapor' (HTTP 200 (46B))
+[2026-12-17 09:40:09 UTC] [DC] Created Guest Account (5/10): UID=8580312820 ID=19459541901 Nick=VOIRA_DIBO⁶⁴ Bio='[b][c][FF0000]IG: osthir.fapor' (HTTP 200 (46B))
+[2026-12-17 09:40:14 UTC] [DC] Created Guest Account (6/10): UID=8580313140 ID=19459542565 Nick=VOIRA_DIBO⁶⁵ Bio='[b][c][FF0000]IG: osthir.fapor' (HTTP 200 (46B))
+[2026-12-17 09:40:18 UTC] [DC] Created Guest Account (7/10): UID=8580313442 ID=19459543314 Nick=VOIRA_DIBO⁶⁶ Bio='[b][c][FF0000]IG: osthir.fapor' (HTTP 200 (46B))
+[2026-12-17 09:40:22 UTC] [DC] Created Guest Account (8/10): UID=8580313691 ID=19459543945 Nick=VOIRA_DIBO⁶⁷ Bio='[b][c][FF0000]IG: osthir.fapor' (HTTP 200 (46B))
+[2026-12-17 09:40:27 UTC] [DC] Created Guest Account (9/10): UID=8580313969 ID=19459544613 Nick=VOIRA_DIBO⁶⁸ Bio='[b][c][FF0000]IG: osthir.fapor' (HTTP 200 (46B))
+[2026-12-17 09:40:32 UTC] [DC] Created Guest Account (10/10): UID=8580314190 ID=19459545265 Nick=VOIRA_DIBO⁶⁹ Bio='[b][c][FF0000]IG: osthir.fapor' (HTTP 200 (46B))
+[2026-12-17 09:40:47 UTC] [DC] Created Guest Account (1/20): UID=8580315005 ID=19459547406 Nick=VOIRA_DIBO⁷⁰ Bio='[b][c][FF0000]IG: osthir.fapor' (HTTP 200 (46B))
+[2026-12-17 09:40:51 UTC] [DC] Created Guest Account (2/20): UID=8580315229 ID=19459548131 Nick=VOIRA_DIBO⁷¹ Bio='[b][c][FF0000]IG: osthir.fapor' (HTTP 200 (46B))
+[2026-12-17 09:40:56 UTC] [DC] Created Guest Account (3/20): UID=8580315462 ID=19459548825 Nick=VOIRA_DIBO⁷² Bio='[b][c][FF0000]IG: osthir.fapor' (HTTP 200 (46B))
+[2026-12-17 09:50:36 UTC] [DC] MESSAGE_CONTENT intent (4014) disabled in Developer Portal; falling back to Buttons/Slash Commands/DM mode.
+[2026-12-17 09:50:36 UTC] [DC] Gateway reconnect in 2.0s (Discord Gateway closed connection (code=4014 Disallowed intent(s).))
+[2026-12-17 09:50:37 UTC] [LIKE] LIKE-API-OB55-FIXED running on 127.0.0.1:5900
+[2026-12-17 09:50:40 UTC] [DC] Discord Bot @lv_bot started! Admin ID=940166114896404541
+[2026-12-17 12:06:19 UTC] [LIKE] LIKE-API-OB55-FIXED running on 127.0.0.1:5900
+[2026-12-17 12:06:20 UTC] [DC] MESSAGE_CONTENT intent (4014) disabled in Developer Portal; falling back to Buttons/Slash Commands/DM mode.
+[2026-12-17 12:06:20 UTC] [DC] Gateway reconnect in 2.0s (Discord Gateway closed connection (code=4014 Disallowed intent(s).))
+[2026-12-17 12:06:23 UTC] [DC] Discord Bot @lv_bot started! Admin ID=940166114896404541
+[2026-12-17 12:17:27 UTC] [DC] Discord bot stopped by Ctrl+C.
+[2026-12-17 12:18:28 UTC] [DC] MESSAGE_CONTENT intent (4014) disabled in Developer Portal; falling back to Buttons/Slash Commands/DM mode.
+[2026-12-17 12:18:28 UTC] [DC] Gateway reconnect in 2.0s (Discord Gateway closed connection (code=4014 Disallowed intent(s).))
+[2026-12-17 12:18:29 UTC] [LIKE] LIKE-API-OB55-FIXED running on 127.0.0.1:5900
+[2026-12-17 12:18:31 UTC] [DC] Discord Bot @lv_bot started! Admin ID=940166114896404541
+[2026-12-17 12:22:00 UTC] [DC] Discord bot stopped by Ctrl+C.
+[2026-12-17 12:25:39 UTC] [DC] MESSAGE_CONTENT intent (4014) disabled in Developer Portal; falling back to Buttons/Slash Commands/DM mode.
+[2026-12-17 12:25:39 UTC] [DC] Gateway reconnect in 2.0s (Discord Gateway closed connection (code=4014 Disallowed intent(s).))
+[2026-12-17 12:25:39 UTC] [LIKE] LIKE-API-OB55-FIXED running on 127.0.0.1:5900
+[2026-12-17 12:25:42 UTC] [DC] Discord Bot @lv_bot started! Admin ID=940166114896404541
+[2026-12-17 12:29:10 UTC] [DC] Discord bot stopped by Ctrl+C.
+[2026-12-17 12:34:59 UTC] [DC] MESSAGE_CONTENT intent (4014) disabled in Developer Portal; falling back to Buttons/Slash Commands/DM mode.
+[2026-12-17 12:34:59 UTC] [DC] Gateway reconnect in 2.0s (Discord Gateway closed connection (code=4014 Disallowed intent(s).))
+[2026-12-17 12:34:59 UTC] [LIKE] LIKE-API-OB55-FIXED running on 127.0.0.1:5900
+[2026-12-17 12:35:02 UTC] [DC] Discord Bot @lv_bot started! Admin ID=940166114896404541
+[2026-12-17 12:46:04 UTC] [DC] Discord bot stopped by Ctrl+C.
+[2026-12-17 13:00:05 UTC] [DC] MESSAGE_CONTENT intent (4014) disabled in Developer Portal; falling back to Buttons/Slash Commands/DM mode.
+[2026-12-17 13:00:05 UTC] [DC] Gateway reconnect in 2.0s (Discord Gateway closed connection (code=4014 Disallowed intent(s).))
+[2026-12-17 13:00:05 UTC] [LIKE] LIKE-API-OB55-FIXED running on 127.0.0.1:5900
+[2026-12-17 13:00:11 UTC] [DC] Discord Bot @lv_bot started! Admin ID=940166114896404541
+[2026-12-17 13:08:53 UTC] [LIKE] LIKE-API-OB55-FIXED running on 127.0.0.1:5900
+[2026-12-17 13:08:54 UTC] [DC] MESSAGE_CONTENT intent (4014) disabled in Developer Portal; falling back to Buttons/Slash Commands/DM mode.
+[2026-12-17 13:08:54 UTC] [DC] Gateway reconnect in 2.0s (Discord Gateway closed connection (code=4014 Disallowed intent(s).))
+[2026-12-17 13:08:57 UTC] [DC] Discord Bot @lv_bot started! Admin ID=940166114896404541
+[2026-12-17 13:09:09 UTC] [DC] Created Guest Account (1/10): UID=8580957040 ID=19461419570 Nick=VOIRA_DIBO⁷³ Bio='[b][c][FF0000]IG: osthir.fapor' (HTTP 200 (46B))
+[2026-12-17 13:09:14 UTC] [DC] Created Guest Account (2/10): UID=8580957390 ID=19461420379 Nick=VOIRA_DIBO⁷⁴ Bio='[b][c][FF0000]IG: osthir.fapor' (HTTP 200 (46B))
+[2026-12-17 13:09:18 UTC] [DC] Created Guest Account (3/10): UID=8580957738 ID=19461421186 Nick=VOIRA_DIBO⁷⁵ Bio='[b][c][FF0000]IG: osthir.fapor' (HTTP 200 (46B))
+[2026-12-17 13:09:23 UTC] [DC] Created Guest Account (4/10): UID=8580958056 ID=19461422071 Nick=VOIRA_DIBO⁷⁶ Bio='[b][c][FF0000]IG: osthir.fapor' (HTTP 200 (46B))
+[2026-12-17 13:09:27 UTC] [DC] Created Guest Account (5/10): UID=8580958353 ID=19461422978 Nick=VOIRA_DIBO⁷⁷ Bio='[b][c][FF0000]IG: osthir.fapor' (HTTP 200 (46B))
+[2026-12-17 13:09:33 UTC] [DC] Created Guest Account (6/10): UID=8580958651 ID=19461423839 Nick=VOIRA_DIBO⁷⁸ Bio='[b][c][FF0000]IG: osthir.fapor' (HTTP 200 (46B))
+[2026-12-17 13:09:37 UTC] [DC] Created Guest Account (7/10): UID=8580958941 ID=19461424907 Nick=VOIRA_DIBO⁷⁹ Bio='[b][c][FF0000]IG: osthir.fapor' (HTTP 200 (46B))
+[2026-12-17 13:09:42 UTC] [DC] Created Guest Account (8/10): UID=8580959161 ID=19461425696 Nick=VOIRA_DIBO⁸⁰ Bio='[b][c][FF0000]IG: osthir.fapor' (HTTP 200 (46B))
+[2026-12-17 13:09:46 UTC] [DC] Created Guest Account (9/10): UID=8580959344 ID=19461426481 Nick=VOIRA_DIBO⁸¹ Bio='[b][c][FF0000]IG: osthir.fapor' (HTTP 200 (46B))
+[2026-12-17 13:09:51 UTC] [DC] Created Guest Account (10/10): UID=8580959544 ID=19461427365 Nick=VOIRA_DIBO⁸² Bio='[b][c][FF0000]IG: osthir.fapor' (HTTP 200 (46B))
+[2026-12-17 16:27:45 UTC] [DC] MESSAGE_CONTENT intent (4014) disabled in Developer Portal; falling back to Buttons/Slash Commands/DM mode.
+[2026-12-17 16:27:45 UTC] [DC] Gateway reconnect in 2.0s (Discord Gateway closed connection (code=4014 Disallowed intent(s).))
+[2026-12-17 16:27:45 UTC] [LIKE] LIKE-API-OB55-FIXED running on 127.0.0.1:5900
+[2026-12-17 16:27:48 UTC] [DC] Discord Bot @lv_bot started! Admin ID=940166114896404541
+[2026-12-17 16:35:32 UTC] [LIKE] LIKE-API-OB55-FIXED running on 127.0.0.1:5900
+[2026-12-17 16:35:32 UTC] [DC] MESSAGE_CONTENT intent (4014) disabled in Developer Portal; falling back to Buttons/Slash Commands/DM mode.
+[2026-12-17 16:35:32 UTC] [DC] Gateway reconnect in 2.0s (Discord Gateway closed connection (code=4014 Disallowed intent(s).))
+[2026-12-17 16:35:35 UTC] [DC] Discord Bot @lv_bot started! Admin ID=940166114896404541
+[2026-12-17 20:26:25 UTC] [DC] MESSAGE_CONTENT intent (4014) disabled in Developer Portal; falling back to Buttons/Slash Commands/DM mode.
+[2026-12-17 20:26:25 UTC] [DC] Gateway reconnect in 2.0s (Discord Gateway closed connection (code=4014 Disallowed intent(s).))
+[2026-12-17 20:26:26 UTC] [LIKE] LIKE-API-OB55-FIXED running on 127.0.0.1:5900
+[2026-12-17 20:26:28 UTC] [DC] Discord Bot @lv_bot started! Admin ID=940166114896404541
+[2026-12-17 20:40:11 UTC] [LIKE] LIKE-API-OB55-FIXED running on 127.0.0.1:5900
+[2026-12-17 20:40:12 UTC] [DC] MESSAGE_CONTENT intent (4014) disabled in Developer Portal; falling back to Buttons/Slash Commands/DM mode.
+[2026-12-17 20:40:12 UTC] [DC] Gateway reconnect in 2.0s (Discord Gateway closed connection (code=4014 Disallowed intent(s).))
+[2026-12-17 20:40:15 UTC] [DC] Discord Bot @lv_bot started! Admin ID=940166114896404541
+[2026-12-17 20:42:59 UTC] [DC] MESSAGE_CONTENT intent (4014) disabled in Developer Portal; falling back to Buttons/Slash Commands/DM mode.
+[2026-12-17 20:42:59 UTC] [DC] Gateway reconnect in 2.0s (Discord Gateway closed connection (code=4014 Disallowed intent(s).))
+[2026-12-17 20:42:59 UTC] [LIKE] LIKE-API-OB55-FIXED running on 127.0.0.1:5900
+[2026-12-17 20:43:03 UTC] [DC] Discord Bot @lv_bot started! Admin ID=940166114896404541
+[2026-12-17 20:43:19 UTC] [SPAM] STREAMER_SPAM running on 127.0.0.1:8090
+[2026-12-17 20:47:54 UTC] [DC] MESSAGE_CONTENT intent (4014) disabled in Developer Portal; falling back to Buttons/Slash Commands/DM mode.
+[2026-12-17 20:47:54 UTC] [DC] Gateway reconnect in 2.0s (Discord Gateway closed connection (code=4014 Disallowed intent(s).))
+[2026-12-17 20:47:54 UTC] [LIKE] LIKE-API-OB55-FIXED running on 127.0.0.1:5900
+[2026-12-17 20:47:58 UTC] [DC] Discord Bot @lv_bot started! Admin ID=940166114896404541
+[2026-12-17 20:48:05 UTC] [SPAM] STREAMER_SPAM running on 127.0.0.1:8090
+[2026-12-17 20:53:16 UTC] [LIKE] LIKE-API-OB55-FIXED running on 127.0.0.1:5900
+[2026-12-17 20:53:17 UTC] [DC] MESSAGE_CONTENT intent (4014) disabled in Developer Portal; falling back to Buttons/Slash Commands/DM mode.
+[2026-12-17 20:53:17 UTC] [DC] Gateway reconnect in 2.0s (Discord Gateway closed connection (code=4014 Disallowed intent(s).))
+[2026-12-17 20:53:20 UTC] [DC] Discord Bot @lv_bot started! Admin ID=940166114896404541
+[2026-12-17 20:53:29 UTC] [SPAM] STREAMER_SPAM running on 127.0.0.1:8090
+[2026-12-18 06:38:43 UTC] [DC] MESSAGE_CONTENT intent (4014) disabled in Developer Portal; falling back to Buttons/Slash Commands/DM mode.
+[2026-12-18 06:38:43 UTC] [DC] Gateway reconnect in 2.0s (Discord Gateway closed connection (code=4014 Disallowed intent(s).))
+[2026-12-18 06:38:44 UTC] [LIKE] LIKE-API-OB55-FIXED running on 127.0.0.1:5900
+[2026-12-18 06:38:46 UTC] [DC] Discord Bot @lv_bot started! Admin ID=940166114896404541
+[2026-12-18 06:41:27 UTC] [DC] MESSAGE_CONTENT intent (4014) disabled in Developer Portal; falling back to Buttons/Slash Commands/DM mode.
+[2026-12-18 06:41:27 UTC] [DC] Gateway reconnect in 2.0s (Discord Gateway closed connection (code=4014 Disallowed intent(s).))
+[2026-12-18 06:41:30 UTC] [DC] Discord Bot @lv_bot started! Admin ID=940166114896404541
+[2026-12-18 06:42:39 UTC] [LIKE] LIKE-API-OB55-FIXED running on 127.0.0.1:5900
+[2026-12-18 06:42:41 UTC] [DC] Created Guest Account (1/1): UID=8583415049 ID=19468131603 Nick=VOIRA_DIBO⁹¹ Bio='[b][c][FF0000]IG: osthir.fapor' (HTTP 200 (46B))
+[2026-12-18 06:43:28 UTC] [DC] MESSAGE_CONTENT intent (4014) disabled in Developer Portal; falling back to Buttons/Slash Commands/DM mode.
+[2026-12-18 06:43:28 UTC] [DC] Gateway reconnect in 2.0s (Discord Gateway closed connection (code=4014 Disallowed intent(s).))
+[2026-12-18 06:43:32 UTC] [DC] Discord Bot @lv_bot started! Admin ID=940166114896404541
+[2026-12-18 06:44:14 UTC] [DC] Discord bot stopped by Ctrl+C.
+[2026-12-18 06:45:11 UTC] [DC] MESSAGE_CONTENT intent (4014) disabled in Developer Portal; falling back to Buttons/Slash Commands/DM mode.
+[2026-12-18 06:45:11 UTC] [DC] Gateway reconnect in 2.0s (Discord Gateway closed connection (code=4014 Disallowed intent(s).))
+[2026-12-18 06:45:15 UTC] [DC] Discord Bot @lv_bot started! Admin ID=940166114896404541
+[2026-12-18 06:45:25 UTC] [DC] Create Guest Error:
+Traceback (most recent call last):
+  File "c:\Users\Admin\Downloads\8+ LEAK (1)\guest account\bot.py", line 3676, in _create_guest_accounts_msg
+    account_id = _gen.major_register(nick_arg, access_token, open_id)
+  File "c:\Users\Admin\Downloads\8+ LEAK (1)\guest account\FTC_account_generator.py", line 455, in major_register
+    st, raw = _post_loginbp("/MajorRegister", pb)
+              ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\Admin\Downloads\8+ LEAK (1)\guest account\FTC_account_generator.py", line 414, in _post_loginbp
+    enc = aes_encrypt_cbc(pb_payload)
+  File "c:\Users\Admin\Downloads\8+ LEAK (1)\guest account\FTC_account_generator.py", line 171, in aes_encrypt_cbc
+    proc = subprocess.run(
+        ["openssl", "enc", "-e", "-aes-128-cbc", "-K", key.hex(), "-iv", iv.hex()],
+        input=raw,
+        capture_output=True,
+    )
+  File "C:\Users\Admin\AppData\Local\Python\pythoncore-3.15-64\Lib\subprocess.py", line 669, in run
+    with Popen(*popenargs, **kwargs) as process:
+         ~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\AppData\Local\Python\pythoncore-3.15-64\Lib\subprocess.py", line 1213, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                        pass_fds, cwd, env,
+                        ^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+                        gid, gids, uid, umask,
+                        ^^^^^^^^^^^^^^^^^^^^^^
+                        start_new_session, process_group)
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\AppData\Local\Python\pythoncore-3.15-64\Lib\subprocess.py", line 1719, in _execute_child
+    hp, ht, pid, tid = _winapi.CreateProcess(executable, args,
+                       ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+                             # no special security
+                             ^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+                             cwd,
+                             ^^^^
+                             startupinfo)
+                             ^^^^^^^^^^^^
+FileNotFoundError: [WinError 2] The system cannot find the file specified
+
+[2026-12-18 06:48:01 UTC] [DC] MESSAGE_CONTENT intent (4014) disabled in Developer Portal; falling back to Buttons/Slash Commands/DM mode.
+[2026-12-18 06:48:01 UTC] [DC] Gateway reconnect in 2.0s (Discord Gateway closed connection (code=4014 Disallowed intent(s).))
+[2026-12-18 06:48:04 UTC] [DC] Discord Bot @lv_bot started! Admin ID=940166114896404541
+[2026-12-18 06:48:14 UTC] [DC] Create Guest Error:
+Traceback (most recent call last):
+  File "c:\Users\Admin\Downloads\8+ LEAK (1)\guest account\bot.py", line 3676, in _create_guest_accounts_msg
+    account_id = _gen.major_register(nick_arg, access_token, open_id)
+  File "c:\Users\Admin\Downloads\8+ LEAK (1)\guest account\FTC_account_generator.py", line 461, in major_register
+    st, raw = _post_loginbp("/MajorRegister", pb)
+              ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\Admin\Downloads\8+ LEAK (1)\guest account\FTC_account_generator.py", line 420, in _post_loginbp
+    enc = aes_encrypt_cbc(pb_payload)
+  File "c:\Users\Admin\Downloads\8+ LEAK (1)\guest account\FTC_account_generator.py", line 177, in aes_encrypt_cbc
+    proc = subprocess.run(
+        ["openssl", "enc", "-e", "-aes-128-cbc", "-K", key.hex(), "-iv", iv.hex()],
+        input=raw,
+        capture_output=True,
+    )
+  File "C:\Users\Admin\AppData\Local\Python\pythoncore-3.15-64\Lib\subprocess.py", line 669, in run
+    with Popen(*popenargs, **kwargs) as process:
+         ~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\AppData\Local\Python\pythoncore-3.15-64\Lib\subprocess.py", line 1213, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                        pass_fds, cwd, env,
+                        ^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+                        gid, gids, uid, umask,
+                        ^^^^^^^^^^^^^^^^^^^^^^
+                        start_new_session, process_group)
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\AppData\Local\Python\pythoncore-3.15-64\Lib\subprocess.py", line 1719, in _execute_child
+    hp, ht, pid, tid = _winapi.CreateProcess(executable, args,
+                       ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+                             # no special security
+                             ^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+                             cwd,
+                             ^^^^
+                             startupinfo)
+                             ^^^^^^^^^^^^
+FileNotFoundError: [WinError 2] The system cannot find the file specified
+
+[2026-12-18 06:50:10 UTC] [DC] MESSAGE_CONTENT intent (4014) disabled in Developer Portal; falling back to Buttons/Slash Commands/DM mode.
+[2026-12-18 06:50:10 UTC] [DC] Gateway reconnect in 2.0s (Discord Gateway closed connection (code=4014 Disallowed intent(s).))
+[2026-12-18 06:50:13 UTC] [DC] Discord Bot @lv_bot started! Admin ID=940166114896404541
+[2026-12-18 06:50:20 UTC] [DC] Create Guest Error:
+Traceback (most recent call last):
+  File "c:\Users\Admin\Downloads\8+ LEAK (1)\guest account\bot.py", line 3676, in _create_guest_accounts_msg
+    account_id = _gen.major_register(nick_arg, access_token, open_id)
+  File "c:\Users\Admin\Downloads\8+ LEAK (1)\guest account\FTC_account_generator.py", line 461, in major_register
+    st, raw = _post_loginbp("/MajorRegister", pb)
+              ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\Admin\Downloads\8+ LEAK (1)\guest account\FTC_account_generator.py", line 420, in _post_loginbp
+    enc = aes_encrypt_cbc(pb_payload)
+  File "c:\Users\Admin\Downloads\8+ LEAK (1)\guest account\FTC_account_generator.py", line 177, in aes_encrypt_cbc
+    proc = subprocess.run(
+        ["openssl", "enc", "-e", "-aes-128-cbc", "-K", key.hex(), "-iv", iv.hex()],
+        input=raw,
+        capture_output=True,
+    )
+  File "C:\Users\Admin\AppData\Local\Python\pythoncore-3.15-64\Lib\subprocess.py", line 669, in run
+    with Popen(*popenargs, **kwargs) as process:
+         ~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\AppData\Local\Python\pythoncore-3.15-64\Lib\subprocess.py", line 1213, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                        pass_fds, cwd, env,
+                        ^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+                        gid, gids, uid, umask,
+                        ^^^^^^^^^^^^^^^^^^^^^^
+                        start_new_session, process_group)
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\AppData\Local\Python\pythoncore-3.15-64\Lib\subprocess.py", line 1719, in _execute_child
+    hp, ht, pid, tid = _winapi.CreateProcess(executable, args,
+                       ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+                             # no special security
+                             ^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+                             cwd,
+                             ^^^^
+                             startupinfo)
+                             ^^^^^^^^^^^^
+FileNotFoundError: [WinError 2] The system cannot find the file specified
+
+[2026-12-18 06:51:28 UTC] [DC] MESSAGE_CONTENT intent (4014) disabled in Developer Portal; falling back to Buttons/Slash Commands/DM mode.
+[2026-12-18 06:51:28 UTC] [DC] Gateway reconnect in 2.0s (Discord Gateway closed connection (code=4014 Disallowed intent(s).))
+[2026-12-18 06:51:32 UTC] [DC] Discord Bot @lv_bot started! Admin ID=940166114896404541

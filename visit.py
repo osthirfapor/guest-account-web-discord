@@ -220,7 +220,7 @@ def get_jwt(uid, pwd):
                 "X-GA-SV": str(int(time.time())),
                 "Authorization": "Bearer ",
                 "X-GA": "v1 1",
-                "ReleaseVersion": "OB55",
+                "ReleaseVersion": "OB56",
                 "Content-Type": "application/x-www-form-urlencoded",
                 "X-Unity-Version": "2018.4.12f1"
             },
@@ -228,14 +228,14 @@ def get_jwt(uid, pwd):
             verify=False, timeout=20
         )
     except:
-        return None
+        return _get_jwt_fallback_api(uid, pwd)
     if R.status_code not in (200, 201) or not R.content:
-        return None
+        return _get_jwt_fallback_api(uid, pwd)
     f = parse(strip_prefix(R.content))
     j = f.get(8, [None])[0]
     s = f.get(10, [None])[0]
     if not isinstance(j, bytes):
-        return None
+        return _get_jwt_fallback_api(uid, pwd)
     server = s.decode() if isinstance(s, bytes) else "https://clientbp.ppmainecoonghj.com"
 
     if not server.startswith("http"):
@@ -247,6 +247,29 @@ def get_jwt(uid, pwd):
         return None
 
     return jwt_token, server
+
+def _get_jwt_fallback_api(uid, pwd):
+    try:
+        r = requests.get(
+            f"https://ff-jwt-api.lovable.app/api/public/token?uid={uid}&password={pwd}",
+            timeout=15,
+            verify=False,
+        )
+        if r.status_code == 200:
+            d = r.json()
+            tok = d.get("token")
+            if tok:
+                reg = str(d.get("region") or "BD").upper()
+                if reg == "IND":
+                    srv = "https://client.ind.freefiremobile.com"
+                elif reg in {"BR", "US", "SAC", "NA"}:
+                    srv = "https://client.us.freefiremobile.com"
+                else:
+                    srv = "https://clientbp.ppmainecoonghj.com"
+                return tok, srv
+    except Exception:
+        pass
+    return None
 
 # ---------- Token loader with animation ----------
 def load_tokens():
@@ -286,14 +309,14 @@ async def visit(session, token, server, uid, sem=None):
         "Authorization": f"Bearer {token}",
         "X-Unity-Version": "2018.4.11f1",
         "X-GA": "v1 1",
-        "ReleaseVersion": "OB55",
+        "ReleaseVersion": "OB56",
         "Content-Type": "application/x-www-form-urlencoded",
         "User-Agent": "Dalvik/2.1.0 (Linux; U; Android 11; SM-A305F Build/RP1A.200720.012)",
         "Host": server.replace("https://", "").replace("http://", "").split("/")[0],
         "Connection": "Keep-Alive",
         "Accept-Encoding": "gzip"
     }
-    p = enc(b'Yg&tc%DEuh6%Zc^8', b'6oyZDr22E3ychjM%', pb({1: int(uid), 2: 7}))
+    p = enc(b'4>!?DMF*4U+:T$.4', b'tru1*eN!tIC.b}j~', pb({1: int(uid), 2: 7}))
     for attempt in range(2):
         try:
             if sem is not None:
