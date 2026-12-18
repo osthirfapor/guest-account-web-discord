@@ -1,0 +1,20 @@
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.log
+*.pkl
+.env
+.env.*
+discord_config.json
+accounts.json
+**/accounts.json
+**/accounts.txt
+**/account_*.txt
+**/token_cache.json
+team_login_cache.json
+team_code.txt
+team_code_session.json
+discord_config.json
+guild bot/Habib-main/data/
+LIKE-API-OB55-FIXED/data/
