@@ -1,8 +1,15 @@
 
 @echo off
 setlocal
+title GitHub Auto Sync
 
 cd /d "%~dp0"
+
+if not exist ".git" (
+    echo ERROR: Git repository not found!
+    pause
+    exit /b 1
+)
 
 if not exist "%~dp0sync_github.ps1" (
     echo ERROR: sync_github.ps1 not found!
@@ -14,12 +21,12 @@ powershell.exe -NoLogo -NoProfile -ExecutionPolicy Bypass -File "%~dp0sync_githu
 
 if errorlevel 1 (
     echo.
-    echo Upload FAILED!
+    echo [FAILED] GitHub upload failed.
     pause
     exit /b 1
 )
 
 echo.
-echo Upload completed successfully!
+echo [SUCCESS] GitHub upload completed!
 pause
 exit /b 0

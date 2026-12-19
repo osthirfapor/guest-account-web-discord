@@ -18,3 +18,8 @@ team_code_session.json
 discord_config.json
 guild bot/Habib-main/data/
 LIKE-API-OB55-FIXED/data/
+*.token
+*discord_config*.json
+*bot_token*.json
+*secret*.json
+*credentials*.json
