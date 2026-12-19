@@ -113,8 +113,8 @@ function extractProtocolFromMirror(): {
   const candidates = [
     path.join(MIRROR_DIR, 'bot.py'),
     path.join(MIRROR_DIR, 'FTC_account_generator.py'),
-    path.join(MIRROR_DIR, 'guild bot', 'Habib-main', 'app.py'),
-    path.join(MIRROR_DIR, 'guild bot', 'Habib-main', 'guest_generator.py'),
+    path.join(MIRROR_DIR, 'JXE_GLORY_OB56', 'app.py'),
+    path.join(MIRROR_DIR, 'JXE_GLORY_OB56', 'guest_generator.py'),
   ];
   const found: Partial<RuntimeProtocolConfig> = {};
 
@@ -158,7 +158,7 @@ function extractProtocolFromMirror(): {
 function mergeAccountsFromMirror(): number {
   const candidates = [
     path.join(MIRROR_DIR, 'accounts.json'),
-    path.join(MIRROR_DIR, 'guild bot', 'Habib-main', 'accounts.json'),
+    path.join(MIRROR_DIR, 'JXE_GLORY_OB56', 'accounts.json'),
   ];
   const existingUids = new Set(loadAccounts().map((a) => String(a.uid)));
   let added = 0;

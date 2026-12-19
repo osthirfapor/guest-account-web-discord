@@ -1019,44 +1019,150 @@ class AccountGenerator:
         callback=None,
     ) -> List[Dict[str, Any]]:
         """
-        Generate multiple accounts concurrently (Default: 4 accounts, JXE prefix, Active mode).
+        Generate multiple accounts using FTC_account_generator.py (VOIRA_DIBO serial + bio + accounts.json sync).
         """
+        import sys as _sys
+        import json as _json
+        from datetime import datetime as _dt, timezone as _tz
+
         results: List[Dict[str, Any]] = []
-        cb_lock = threading.Lock()
 
         def _emit(msg: str):
             if callback:
-                with cb_lock:
-                    callback(msg)
-
-        mode_label = "Active" if active_mode else "Non-Active"
-        _emit(f"Initializing JXE {mode_label} Guest Generation ({count} accounts, Region: {region})...")
-
-        def _worker(idx: int) -> Optional[Dict[str, Any]]:
-            _emit(f"[Account {idx}/{count}] Generating guest credentials ({prefix}_)...")
-            acc = cls.create_one(region=region, prefix=prefix, active_mode=active_mode, callback=_emit)
-            if acc:
-                _emit(f"[OK] [Account {idx}/{count}] Created: {acc.get('name')} | UID: {acc.get('uid')} | Status: {acc.get('status')}")
-                return acc
-            _emit(f"[WARN] [Account {idx}/{count}] Generation failed, retrying...")
-            retry_acc = cls.create_one(region=region, prefix=prefix, active_mode=active_mode, callback=_emit)
-            if retry_acc:
-                _emit(f"[OK] [Account {idx}/{count}] Created: {retry_acc.get('name')} | UID: {retry_acc.get('uid')}")
-                return retry_acc
-            return None
-
-        max_workers = min(max(1, count), 4)
-        with ThreadPoolExecutor(max_workers=max_workers) as pool:
-            futures = [pool.submit(_worker, idx) for idx in range(1, count + 1)]
-            for fut in as_completed(futures):
                 try:
-                    acc = fut.result()
-                    if acc:
-                        results.append(acc)
+                    callback(msg)
                 except Exception:
                     pass
 
-        _emit(f"Generated {len(results)}/{count} JXE accounts successfully.")
+        root_dir = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
+        if root_dir not in _sys.path:
+            _sys.path.insert(0, root_dir)
+
+        try:
+            import FTC_account_generator as _gen  # type: ignore
+            import bot as _bot  # type: ignore
+        except Exception as exc:
+            _emit(f"[ERR] Failed to load FTC_account_generator/bot: {exc}")
+            return []
+
+        accounts_file = os.path.join(root_dir, "accounts.json")
+        existing: List[Dict[str, Any]] = []
+        if os.path.isfile(accounts_file):
+            try:
+                loaded = _json.loads(open(accounts_file, "r", encoding="utf-8").read())
+                if isinstance(loaded, list):
+                    existing = loaded
+            except Exception:
+                existing = []
+
+        def _next_voira_num(accs: List[Dict[str, Any]]) -> int:
+            mx = 0
+            for a in accs:
+                if isinstance(a, dict):
+                    n = str(a.get("nickname", "")).strip()
+                    if n.startswith("VOIRA_DIBO"):
+                        tail = n[len("VOIRA_DIBO"):]
+                        sup_map = {"⁰": "0", "¹": "1", "²": "2", "³": "3", "⁴": "4", "⁵": "5", "⁶": "6", "⁷": "7", "⁸": "8", "⁹": "9"}
+                        digits = "".join(sup_map.get(ch, ch) for ch in tail)
+                        if digits.isdigit():
+                            mx = max(mx, int(digits))
+            return mx + 1
+
+        def _fmt_voira(num: int) -> str:
+            sup = {"0": "⁰", "1": "¹", "2": "²", "3": "³", "4": "⁴", "5": "⁵", "6": "⁶", "7": "⁷", "8": "⁸", "9": "⁹"}
+            return "VOIRA_DIBO" + "".join(sup.get(c, c) for c in f"{num:02d}")
+
+        serial_num = _next_voira_num(existing)
+        bio_text = "[b][c][FF0000]IG: osthir.fapor"
+        _emit(f"Initializing FTC Guest Generation ({count} accounts, Region: {region})...")
+
+        for idx in range(1, count + 1):
+            try:
+                _emit(f"[Account {idx}/{count}] Generating guest credentials...")
+                uid, pw = _gen.register_garena_guest()
+                oauth = _gen.guest_oauth_grant(uid, pw)
+                access_token = oauth["access_token"]
+                open_id = oauth["open_id"]
+
+                nick_arg = _fmt_voira(serial_num)
+                account_id = 0
+                last_suggested = ""
+                for _ in range(25):
+                    try:
+                        account_id = _gen.major_register(nick_arg, access_token, open_id)
+                        break
+                    except RuntimeError as reg_err:
+                        err_s = str(reg_err)
+                        if "did not return account_id: {9:" in err_s:
+                            if "{9: b'" in err_s:
+                                last_suggested = err_s.split("{9: b'", 1)[1].split("'", 1)[0]
+                            elif '{9: b"' in err_s:
+                                last_suggested = err_s.split('{9: b"', 1)[1].split('"', 1)[0]
+                            serial_num += 1
+                            nick_arg = _fmt_voira(serial_num)
+                            continue
+                        raise
+                if not account_id and last_suggested:
+                    nick_arg = last_suggested
+                    account_id = _gen.major_register(nick_arg, access_token, open_id)
+                if not account_id:
+                    raise RuntimeError(f"/MajorRegister failed near {nick_arg}")
+
+                _gen.choose_newbie_choice(account_id, choice=1)
+                login_info = _gen.major_login(access_token, open_id)
+
+                acc_entry: Dict[str, Any] = {
+                    "uid": uid,
+                    "password": pw,
+                    "open_id": open_id,
+                    "access_token": access_token,
+                    "account_id": account_id or login_info.get("account_id", 0),
+                    "nickname": nick_arg,
+                    "region": login_info.get("region") or region or _gen.COUNTRY_CODE,
+                    "server_url": login_info.get("server_url") or "",
+                    "created_at_utc": _dt.now(tz=_tz.utc).strftime("%Y-%m-%d %H:%M:%S UTC"),
+                    "bio": bio_text,
+                    "bio_updated": False,
+                }
+                try:
+                    sess = _bot.login_account(str(uid), str(pw), fresh_login=True)
+                    pb_bio = _bot._pb_str(2, bio_text)
+                    st_bio, _ = _bot._http_post(
+                        f"{sess.server_url}/UpdateSocialBasicInfo",
+                        _bot.aes_encrypt_cbc(pb_bio),
+                        _bot.unity_headers(sess.jwt_token),
+                    )
+                    acc_entry["bio_updated"] = (st_bio == 200)
+                except Exception:
+                    pass
+
+                existing.append(acc_entry)
+                serial_num += 1
+                with open(accounts_file, "w", encoding="utf-8") as fh:
+                    _json.dump(existing, fh, indent=2, ensure_ascii=False)
+                try:
+                    _bot._sync_accounts_to_like_txt()
+                except Exception:
+                    pass
+
+                res_item: Dict[str, Any] = {
+                    "uid": str(uid),
+                    "password": str(pw),
+                    "account_id": str(acc_entry["account_id"]),
+                    "name": nick_arg,
+                    "jwt_token": str(login_info.get("jwt_token") or ""),
+                    "server_url": str(acc_entry["server_url"]),
+                    "functional_addrs": "",
+                    "informational_addrs": "",
+                    "server_time": int(time.time()),
+                    "status": "Active",
+                }
+                results.append(res_item)
+                _emit(f"[OK] [Account {idx}/{count}] Created: {nick_arg} | UID: {uid}")
+            except Exception as exc:
+                _emit(f"[WARN] [Account {idx}/{count}] Failed: {exc}")
+
+        _emit(f"Generated {len(results)}/{count} FTC accounts successfully.")
         return results
 
 
