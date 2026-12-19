@@ -1,32 +1,60 @@
 
 @echo off
-setlocal
+setlocal EnableExtensions
 title GitHub Auto Sync
 
 cd /d "%~dp0"
 
-if not exist ".git" (
-    echo ERROR: Git repository not found!
-    pause
-    exit /b 1
+echo.
+echo =====================================
+echo          GITHUB AUTO SYNC
+echo =====================================
+echo.
+
+where git >nul 2>&1
+if errorlevel 1 (
+    echo [ERROR] Git is not installed or not in PATH.
+    goto :failed
+)
+
+if not exist "%~dp0.git" (
+    echo [ERROR] Git repository not found!
+    goto :failed
 )
 
 if not exist "%~dp0sync_github.ps1" (
-    echo ERROR: sync_github.ps1 not found!
-    pause
-    exit /b 1
+    echo [ERROR] sync_github.ps1 not found!
+    goto :failed
 )
 
-powershell.exe -NoLogo -NoProfile -ExecutionPolicy Bypass -File "%~dp0sync_github.ps1" %*
+echo [INFO] Starting upload...
+echo.
 
-if errorlevel 1 (
+powershell.exe -NoLogo -NoProfile -NonInteractive -ExecutionPolicy Bypass -File "%~dp0sync_github.ps1" %*
+
+set "RESULT=%ERRORLEVEL%"
+
+if not "%RESULT%"=="0" (
     echo.
     echo [FAILED] GitHub upload failed.
-    pause
-    exit /b 1
+    echo [INFO] Exit code: %RESULT%
+    goto :failed
 )
 
 echo.
-echo [SUCCESS] GitHub upload completed!
+echo =====================================
+echo       UPLOAD SUCCESSFUL!
+echo =====================================
+goto :end
+
+:failed
+echo.
+echo =====================================
+echo             FAILED!
+echo =====================================
+pause
+exit /b 1
+
+:end
 pause
 exit /b 0
